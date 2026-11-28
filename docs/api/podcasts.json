@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:26:51.646074+00:00",
+  "generated_at": "2026-11-28T21:10:49.913165+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3194,7 +3194,7 @@
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-11-28",
-      "episode_count": 1326,
+      "episode_count": 1332,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -5320,10 +5320,34 @@
         "Podcast Addict"
       ],
       "topics": [
-        "Cybersécurité"
+        "Cybersécurité",
+        "Malware"
       ],
       "tags": [
-        "Cybersécurité"
+        "cybersécurité",
+        "risque",
+        "hacker",
+        "informatique",
+        "technologie",
+        "internet",
+        "attaque",
+        "malware",
+        "virus",
+        "ransomware",
+        "logiciel",
+        "tech",
+        "politique",
+        "entreprise",
+        "femmes",
+        "cyber",
+        "sensibilisation",
+        "expertise",
+        "IA",
+        "données",
+        "sécurité",
+        "défense",
+        "France",
+        "Technology"
       ]
     },
     {
@@ -6418,12 +6442,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-11-27",
-      "last_episode_title": "Agentic AI Workforce: Invisible and Unchecked",
-      "last_episode_url": "https://www.youtube.com/shorts/m3iuWSfNXeI",
+      "last_episode": "2026-11-28",
+      "last_episode_title": "OWASP AI Security Report 2026: From Theory to Reality",
+      "last_episode_url": "https://www.youtube.com/shorts/HIPVwVO9mYE",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "OWASP AI Security Report 2026: From Theory to Reality",
+          "published": "2026-11-28",
+          "url": "https://www.youtube.com/shorts/HIPVwVO9mYE",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "Agentic AI Workforce: Invisible and Unchecked",
           "published": "2026-11-27",
@@ -6484,13 +6515,6 @@
           "title": "OWASP Gen AI Security Framework Breakdown | Paper Breakdown #14 | OWASP AI Security | CyberPodcast",
           "published": "2026-11-23",
           "url": "https://www.youtube.com/watch?v=fFG8dkJHVys",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "Agentic AI Risks Evolve from Hypothetical to Real Threats",
-          "published": "2026-11-22",
-          "url": "https://www.youtube.com/shorts/ywzVYW5PWmc",
           "audio": null,
           "duration": null
         }
@@ -6929,7 +6953,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/les-chiens-de-garde/3588010",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://crypto.quebec/podcastgen/images/itunes_image.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg",
       "author": "Crypto.Québec",
       "description": "Cedant Arma Tagae",
       "last_episode": "2025-07-15",
@@ -7015,7 +7039,7 @@
       "updated_at": "2026-11-28",
       "episode_count": 60,
       "average_duration": 35,
-      "status": "slow",
+      "status": "archived",
       "community_rating": 4.8,
       "community_rating_count": 5,
       "platform": "autre",
@@ -7029,7 +7053,7 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Arts"
+        "Cybersécurité"
       ]
     },
     {
@@ -7630,7 +7654,7 @@
       "rss": "https://feed.ausha.co/aOeG3uNw2QrW",
       "youtube": "https://www.youtube.com/channel/UCQZ9fN69sDNl1oItZmn7dAw",
       "spotify": "https://open.spotify.com/show/0btVq1hBSKAgsLTuSFecLO",
-      "apple_podcast": "https://podcasts.apple.com/fr/podcast/la-cave/id1788778471",
+      "apple_podcast": "https://podcasts.apple.com/fr/podcast/la-cave/id1788778471?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": "https://pca.st/y1g74mgc",

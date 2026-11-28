@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T13:26:51.646074+00:00",
+  "generated_at": "2026-11-28T21:10:49.913165+00:00",
   "total": 86,
-  "total_episodes": 26023,
+  "total_episodes": 26029,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
   "rated": 65,
   "average_rating": 4.71,
   "by_status": {
-    "slow": 18,
-    "archived": 14,
+    "slow": 17,
+    "archived": 15,
     "active": 54
   },
   "by_language": {
@@ -80,6 +80,7 @@
     "Tech": 2,
     "GRC": 1,
     "Juridique": 2,
+    "Malware": 1,
     "Cryptographie": 1,
     "Pentest": 2,
     "Red Team": 2,
@@ -135,6 +136,7 @@
     "Tech": 2,
     "GRC": 1,
     "Juridique": 2,
+    "Malware": 1,
     "Cryptographie": 1,
     "Pentest": 2,
     "Red Team": 2,

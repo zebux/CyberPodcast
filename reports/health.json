@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T13:26:51.507854+00:00",
+  "generated_at": "2026-11-28T21:10:49.802146+00:00",
   "mode": "network",
-  "duration_seconds": 9.88,
+  "duration_seconds": 18.38,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",

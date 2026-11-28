@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:27:43.641418+00:00",
+  "generated_at": "2026-11-28T13:26:51.646074+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -357,7 +357,7 @@
       "updated_at": "2026-11-28",
       "episode_count": 8,
       "average_duration": 12,
-      "status": "active",
+      "status": "archived",
       "community_rating": null,
       "community_rating_count": null,
       "platform": "Spotify for Creators",
@@ -1009,7 +1009,7 @@
       "rss": "https://www.arresteddevops.com/feed/podcast",
       "youtube": null,
       "spotify": "https://open.spotify.com/show/7hHA2ZlfOmbwv96wEBaMR2",
-      "apple_podcast": "https://podcasts.apple.com/us/podcast/arrested-devops/id773888088",
+      "apple_podcast": "https://podcasts.apple.com/us/podcast/arrested-devops/id773888088?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": "https://pca.st/VqEP",
@@ -2156,15 +2156,11 @@
         "Pocket Casts"
       ],
       "topics": [
-        "Cloud",
-        "AWS",
-        "Azure",
-        "DevOps",
-        "Réseau"
+        "Cloud"
       ],
       "tags": [
-        "Azure",
-        "AWS"
+        "Cloud",
+        "Infrastructure"
       ]
     },
     {
@@ -2293,8 +2289,12 @@
         "Architecture"
       ],
       "tags": [
-        "Architecture",
-        "Cloud"
+        "Technology",
+        "CIO",
+        "CISO",
+        "CTO",
+        "strategy",
+        "leadership"
       ]
     },
     {
@@ -3194,7 +3194,7 @@
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-11-28",
-      "episode_count": 1320,
+      "episode_count": 1326,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -5538,7 +5538,7 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Cybersécurité"
+        "HarfangLab"
       ]
     },
     {
@@ -5813,7 +5813,7 @@
       "rss": "https://polysecure.ca/general_feed.xml",
       "youtube": "https://www.youtube.com/@polysecurepodcast",
       "spotify": "https://open.spotify.com/show/2Aal9u7zflmLOEpzhJ5uvu",
-      "apple_podcast": "https://podcasts.apple.com/ca/podcast/polysecure-podcast/id1561084634",
+      "apple_podcast": "https://podcasts.apple.com/fr/podcast/polys%C3%A9cure-podcast/id1561084634?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": "https://pca.st/piz8zozv",
@@ -6089,12 +6089,19 @@
       "image": "https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png",
       "author": "Marc Frédéric GOMEZ",
       "description": "Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.",
-      "last_episode": "2026-11-26",
-      "last_episode_title": "Ep.810 - KEV de la CISA, Mitel MiCollab, Xen Orchestra - Jeudi 26 novembre 2026",
-      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-810-kev-de-la-cisa-mitel-micollab-xen-orchestra-jeudi-26-novembre-2026/",
-      "last_episode_audio": "https://track.podcastics.com/7830/441119.mp3",
-      "last_episode_duration": 23,
+      "last_episode": "2026-11-27",
+      "last_episode_title": "Ep.811 - GeoServer et Drupal, Synology DSM - Flash info du vendredi 27 novembre 2026",
+      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-811-geoserver-et-drupal-synology-dsm-flash-info-du-vendredi-27-novembre-2026/",
+      "last_episode_audio": "https://track.podcastics.com/7830/441328.mp3",
+      "last_episode_duration": 17,
       "episodes": [
+        {
+          "title": "Ep.811 - GeoServer et Drupal, Synology DSM - Flash info du vendredi 27 novembre 2026",
+          "published": "2026-11-27",
+          "url": "https://www.radiocsirt.org/podcast/ep-811-geoserver-et-drupal-synology-dsm-flash-info-du-vendredi-27-novembre-2026/",
+          "audio": "https://track.podcastics.com/7830/441328.mp3",
+          "duration": 17
+        },
         {
           "title": "Ep.810 - KEV de la CISA, Mitel MiCollab, Xen Orchestra - Jeudi 26 novembre 2026",
           "published": "2026-11-26",
@@ -6157,20 +6164,13 @@
           "url": "https://www.radiocsirt.org/podcast/ep-804-oracle-cspu-de-novembre-2026-655-correctifs/",
           "audio": "https://track.podcastics.com/7830/440232.mp3",
           "duration": 44
-        },
-        {
-          "title": "Ep.803 - httpx, OPTIMJACK - Flash info du mardi 17 novembre 2026",
-          "published": "2026-11-17",
-          "url": "https://www.radiocsirt.org/podcast/ep-803-httpx-optimjack-flash-info-du-mardi-17-novembre-2026/",
-          "audio": "https://track.podcastics.com/7830/440111.mp3",
-          "duration": 12
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-11-28",
-      "episode_count": 816,
+      "episode_count": 817,
       "average_duration": 13,
       "status": "active",
       "community_rating": 4.9,
@@ -6890,7 +6890,7 @@
       "frequency_days": null,
       "first_seen": "2026-11-09",
       "updated_at": "2026-11-28",
-      "episode_count": 30,
+      "episode_count": 100,
       "average_duration": null,
       "status": "archived",
       "community_rating": 4.8,
@@ -7774,12 +7774,19 @@
       "image": "https://static.audiomeans.fr/img/podcast/6babef68-0aa0-4a2a-879a-97ff3bd55131.jpg",
       "author": "Guillaume Vendé",
       "description": "Tech Café : votre veille sur les nouvelles technologies chaque semaine",
-      "last_episode": "2026-11-25",
-      "last_episode_title": "Saint Jensen revient",
-      "last_episode_url": "https://techcafe.fr/saint-jensen-revient/",
-      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/675cbe89-6641-4b5f-ae6c-5f491ee65f76.mp3?_=1795563564",
-      "last_episode_duration": 84,
+      "last_episode": "2026-11-28",
+      "last_episode_title": "IA de la semaine, retour des navettes et disparition des étoiles",
+      "last_episode_url": "https://techcafe.fr/ia-de-la-semaine-retour-des-navettes-et-disparition-des-etoiles/",
+      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/4739f187-7767-40fa-9ff1-f197e7ac3a7e.mp3?_=1795616436",
+      "last_episode_duration": 80,
       "episodes": [
+        {
+          "title": "IA de la semaine, retour des navettes et disparition des étoiles",
+          "published": "2026-11-28",
+          "url": "https://techcafe.fr/ia-de-la-semaine-retour-des-navettes-et-disparition-des-etoiles/",
+          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/4739f187-7767-40fa-9ff1-f197e7ac3a7e.mp3?_=1795616436",
+          "duration": 80
+        },
         {
           "title": "Saint Jensen revient",
           "published": "2026-11-25",
@@ -7842,20 +7849,13 @@
           "url": "https://techcafe.fr/la-lune-non-plus-cest-pas-gagne/",
           "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/6a2def31-42ff-4e2e-be36-da209b563363.mp3?_=1792699164",
           "duration": 93
-        },
-        {
-          "title": "Gare aux recels d'iPhone",
-          "published": "2026-10-21",
-          "url": "https://techcafe.fr/gare-aux-recels-diphone/",
-          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/67eb44de-c6d9-412e-87df-d6fd061423ae.mp3?_=1792537296",
-          "duration": 97
         }
       ],
       "frequency": "weekly",
       "frequency_days": 4,
       "first_seen": "2026-11-09",
       "updated_at": "2026-11-28",
-      "episode_count": 562,
+      "episode_count": 563,
       "average_duration": 85,
       "status": "active",
       "community_rating": 4.6,

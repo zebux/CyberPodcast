@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T04:27:43.533224+00:00",
+  "generated_at": "2026-11-28T13:26:51.507854+00:00",
   "mode": "network",
-  "duration_seconds": 15.89,
+  "duration_seconds": 9.88,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/441119.mp3"
+          "url": "https://track.podcastics.com/7830/441328.mp3"
         }
       }
     },
@@ -1456,7 +1456,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/675cbe89-6641-4b5f-ae6c-5f491ee65f76.mp3?_=1795563564"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/4739f187-7767-40fa-9ff1-f197e7ac3a7e.mp3?_=1795616436"
         }
       }
     },

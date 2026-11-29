@@ -2143,12 +2143,17 @@ podcasts:
   image: http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg
   author: Late Night Linux
   description: Podcast britannique d'actualité Linux, open source et administration système.
-  last_episode: '2026-11-27'
-  last_episode_title: Hybrid Cloud Show – Episode 70
-  last_episode_url: https://latenightlinux.com/hcs70/
+  last_episode: '2026-11-29'
+  last_episode_title: Linux Dev Time – Episode 164
+  last_episode_url: https://latenightlinux.com/linux-dev-time-episode-164/
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: Linux Dev Time – Episode 164
+    published: '2026-11-29'
+    url: https://latenightlinux.com/linux-dev-time-episode-164/
+    audio: null
+    duration: null
   - title: Hybrid Cloud Show – Episode 70
     published: '2026-11-27'
     url: https://latenightlinux.com/hcs70/
@@ -2194,16 +2199,11 @@ podcasts:
     url: https://latenightlinux.com/2-5-admins-325/
     audio: null
     duration: null
-  - title: Ask The Hosts – Episode 42
-    published: '2026-11-11'
-    url: https://latenightlinux.com/ath42/
-    audio: null
-    duration: null
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
   updated_at: '2026-11-29'
-  episode_count: 1064
+  episode_count: 1065
   average_duration: null
   status: active
   community_rating: 4.6
@@ -2451,11 +2451,51 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2026-11-29'
-  last_episode_title: 'Lunettes Meta : la justice peut-elle imposer un design moins discret ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Lunettes-Meta--la-justice-peut-elle-imposer-un-design-moins-discret-e3t5rou
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130264286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F96f407fa-6686-816e-eee1-dba086bd034a.mp3
+  last_episode_title: 'Agents IA financiers : le simple statut tech suffit-il ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-financiers--le-simple-statut-tech-suffit-il-e3t5s1v
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130264575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F0aad2c69-d3b7-32b2-e145-25dfdbb5ff52.mp3
   last_episode_duration: 7
   episodes:
+  - title: 'Agents IA financiers : le simple statut tech suffit-il ?'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-financiers--le-simple-statut-tech-suffit-il-e3t5s1v
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F0aad2c69-d3b7-32b2-e145-25dfdbb5ff52.mp3
+    duration: 7
+  - title: 'GPT-5.4 et sécurité : pourquoi les tests de moniteurs trompent'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPT-5-4-et-scurit--pourquoi-les-tests-de-moniteurs-trompent-e3t5s0k
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264532/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F9b251e3a-05a5-3069-3925-8b5a73af7cba.mp3
+    duration: 7
+  - title: 'CNIL et HAS : leur guide va-t-il peser sur l''achat médical ?'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CNIL-et-HAS--leur-guide-va-t-il-peser-sur-lachat-mdical-e3t5rv8
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264488/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fbeb5ae84-6063-65d9-bee1-5c1cd37f8eb9.mp3
+    duration: 7
+  - title: 'Cyberattaque au DWP : payer suffit-il à maintenir le service ?'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cyberattaque-au-DWP--payer-suffit-il--maintenir-le-service-e3t7cq5
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130314501/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F1dafabdc-8017-377d-ec26-cb92dc5a5f63.mp3
+    duration: 7
+  - title: 'Embeddings : quand la quasi-copie fausse bat la reformulation'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Embeddings--quand-la-quasi-copie-fausse-bat-la-reformulation-e3t5rt0
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264416/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F79085bde-d3cf-fbd8-cb41-fe71d1fcc634.mp3
+    duration: 7
+  - title: 'LLM & Raisonnement : une théorie vaut-elle plus que du calcul ?'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM--Raisonnement--une-thorie-vaut-elle-plus-que-du-calcul-e3t5rre
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264366/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fec657f98-ef44-d380-2160-3d06141719a6.mp3
+    duration: 7
+  - title: 'Stable Diffusion : pourquoi dégrader la prédiction améliore l''image'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Stable-Diffusion--pourquoi-dgrader-la-prdiction-amliore-limage-e3t73tf
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130305391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F7f8ab991-6557-158e-129c-c882345cd0fa.mp3
+    duration: 7
+  - title: 'SOC et triage IA : éliminer le bruit ou effacer les attaques ?'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SOC-et-triage-IA--liminer-le-bruit-ou-effacer-les-attaques-e3t5rq8
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264328/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fdee9f86c-1657-a2a0-373c-9679765aa78f.mp3
+    duration: 7
   - title: 'Lunettes Meta : la justice peut-elle imposer un design moins discret ?'
     published: '2026-11-29'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Lunettes-Meta--la-justice-peut-elle-imposer-un-design-moins-discret-e3t5rou
@@ -2466,51 +2506,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cloud-europen-CADA--rserver-au-moins-30--du-rseau-e3t5rnf
     audio: https://anchor.fm/s/11065f6ec/podcast/play/130264239/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fe0c3b41c-4954-2866-67f9-8475c87a9d9d.mp3
     duration: 7
-  - title: 'GPT-6.2 Astra et le carnet de 1808 : piste ou preuve ?'
-    published: '2026-11-29'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPT-6-2-Astra-et-le-carnet-de-1808--piste-ou-preuve-e3t5rln
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F9adece15-8078-9d22-d46b-959e008d7fc6.mp3
-    duration: 7
-  - title: Li Bai, l'angle mort des IA
-    published: '2026-11-29'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Li-Bai--langle-mort-des-IA-e3q04nk
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/126931124/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2Fef5aaab1-5c2c-f757-1fe1-695d1e15238b.mp3
-    duration: 29
-  - title: '1Password piraté : coffres protégés, flux d''accès exposés ?'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/1Password-pirat--coffres-protgs--flux-daccs-exposs-e3t5rju
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264126/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F34eaf908-62e5-1961-6e9c-c331d9556e83.mp3
-    duration: 7
-  - title: 'Injection de prompt : filtrer le contexte protège-t-il un RAG ?'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Injection-de-prompt--filtrer-le-contexte-protge-t-il-un-RAG-e3t5ria
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F5819709e-eed3-82ac-a26a-d471e0ca29d2.mp3
-    duration: 7
-  - title: 'Copyright et RAG : faut-il payer quand l''IA lit un article ?'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Copyright-et-RAG--faut-il-payer-quand-lIA-lit-un-article-e3t5rgj
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264019/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F3dd91772-0462-0239-1f2b-cc4b655ef6c1.mp3
-    duration: 8
-  - title: 'IA multilingue : pourquoi viser 95 % réduit la couverture'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-multilingue--pourquoi-viser-95--rduit-la-couverture-e3t5rf2
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130263970/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fc379b1dd-da54-a496-af2b-7393bb1437ae.mp3
-    duration: 7
-  - title: 'Robots IA : faut-il changer de modèle ou d''interface ?'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Robots-IA--faut-il-changer-de-modle-ou-dinterface-e3t3eph
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130185457/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F933d81c9-8462-c3c7-395e-f9868890786a.mp3
-    duration: 7
-  - title: 'OpenAI et la perplexité : une métrique peut-elle borner la course ?'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-et-la-perplexit--une-mtrique-peut-elle-borner-la-course-e3t3eo6
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130185414/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F08c90e13-8286-e165-233a-c902a82ae0b8.mp3
-    duration: 8
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-11-29'
-  episode_count: 1336
+  episode_count: 1344
   average_duration: 7
   status: active
   community_rating: null
@@ -4599,12 +4599,22 @@ podcasts:
   image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg
   author: Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)
   description: Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.
-  last_episode: '2026-11-23'
-  last_episode_title: Actu - 22 novembre 2026
-  last_episode_url: https://polysecure.ca/posts/episode-0x874.html
-  last_episode_audio: https://polysecure.ca/episodes/PolySecure-0x36A.m4a
-  last_episode_duration: 67
+  last_episode: '2026-11-25'
+  last_episode_title: H'umain - La place des femmes en cyber en France (CEFCYS)
+  last_episode_url: https://polysecure.ca/posts/episode-0x876.html
+  last_episode_audio: https://polysecure.ca/episodes/PolySecure-0x36C.m4a
+  last_episode_duration: 45
   episodes:
+  - title: H'umain - La place des femmes en cyber en France (CEFCYS)
+    published: '2026-11-25'
+    url: https://polysecure.ca/posts/episode-0x876.html
+    audio: https://polysecure.ca/episodes/PolySecure-0x36C.m4a
+    duration: 45
+  - title: Teknik - Les abreuvoirs d'APT29 ciblent les appareils mobiles à l'aide d'exploits « zero-day »
+    published: '2026-11-24'
+    url: https://polysecure.ca/posts/episode-0x875.html
+    audio: https://polysecure.ca/episodes/PolySecure-0x36B.m4a
+    duration: 49
   - title: Actu - 22 novembre 2026
     published: '2026-11-23'
     url: https://polysecure.ca/posts/episode-0x874.html
@@ -4645,22 +4655,12 @@ podcasts:
     url: https://polysecure.ca/posts/episode-0x867.html
     audio: https://polysecure.ca/episodes/PolySecure-0x363.m4a
     duration: 46
-  - title: Vincetopia - Jamais deux sans trois
-    published: '2026-11-03'
-    url: https://polysecure.ca/posts/episode-0x866.html
-    audio: https://polysecure.ca/episodes/PolySecure-0x362.m4a
-    duration: 46
-  - title: Actu - 1er novembre 2026
-    published: '2026-11-02'
-    url: https://polysecure.ca/posts/episode-0x865.html
-    audio: https://polysecure.ca/episodes/PolySecure-0x361.m4a
-    duration: 49
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2026-11-29'
-  episode_count: 873
-  average_duration: 45
+  episode_count: 875
+  average_duration: 46
   status: active
   community_rating: 5.0
   community_rating_count: 7
@@ -5070,12 +5070,17 @@ podcasts:
   image: https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj
   author: CyberPodcast
   description: CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.
-  last_episode: '2026-11-28'
-  last_episode_title: 'OWASP AI Security Report 2026: From Theory to Reality'
-  last_episode_url: https://www.youtube.com/shorts/HIPVwVO9mYE
+  last_episode: '2026-11-29'
+  last_episode_title: Agentic AI Security Gains Speed in 2026
+  last_episode_url: https://www.youtube.com/shorts/9rS74f1AA0A
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: Agentic AI Security Gains Speed in 2026
+    published: '2026-11-29'
+    url: https://www.youtube.com/shorts/9rS74f1AA0A
+    audio: null
+    duration: null
   - title: 'OWASP AI Security Report 2026: From Theory to Reality'
     published: '2026-11-28'
     url: https://www.youtube.com/shorts/HIPVwVO9mYE
@@ -5119,11 +5124,6 @@ podcasts:
   - title: 53% of Agent Projects Are Coding Agents | CyberPodcast
     published: '2026-11-23'
     url: https://www.youtube.com/shorts/Yg3jVn25msI
-    audio: null
-    duration: null
-  - title: 'OWASP Gen AI Security Framework Breakdown | Paper Breakdown #14 | OWASP AI Security | CyberPodcast'
-    published: '2026-11-23'
-    url: https://www.youtube.com/watch?v=fFG8dkJHVys
     audio: null
     duration: null
   frequency: daily
@@ -6022,7 +6022,7 @@ podcasts:
   rss: https://feed.ausha.co/aOeG3uNw2QrW
   youtube: https://www.youtube.com/channel/UCQZ9fN69sDNl1oItZmn7dAw
   spotify: https://open.spotify.com/show/0btVq1hBSKAgsLTuSFecLO
-  apple_podcast: https://podcasts.apple.com/fr/podcast/la-cave/id1788778471
+  apple_podcast: https://podcasts.apple.com/fr/podcast/la-cave/id1788778471?uo=4
   linkedin: null
   deezer: null
   pocket_casts: https://pca.st/y1g74mgc
@@ -7955,7 +7955,6 @@ podcasts:
   - Spotify
   - YouTube
   topics:
-  - IA
   - LLM
   tags:
   - LLM

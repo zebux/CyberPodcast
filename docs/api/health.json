@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T02:25:49.817593+00:00",
+  "generated_at": "2026-11-29T10:46:42.443091+00:00",
   "mode": "network",
-  "duration_seconds": 15.72,
+  "duration_seconds": 7.17,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130264126/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F34eaf908-62e5-1961-6e9c-c331d9556e83.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130264286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F96f407fa-6686-816e-eee1-dba086bd034a.mp3"
         }
       }
     },
@@ -1088,7 +1088,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes/PolySecure-0x369.m4a"
+          "url": "https://polysecure.ca/episodes/PolySecure-0x36A.m4a"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",

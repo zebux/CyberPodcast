@@ -279,7 +279,7 @@ podcasts:
   updated_at: '2026-11-29'
   episode_count: 8
   average_duration: 12
-  status: active
+  status: archived
   community_rating: null
   community_rating_count: null
   platform: Spotify for Creators
@@ -1696,13 +1696,9 @@ podcasts:
   - Pocket Casts
   topics:
   - Cloud
-  - AWS
-  - Azure
-  - DevOps
-  - Réseau
   tags:
-  - Azure
-  - AWS
+  - Cloud
+  - Infrastructure
 - id: heavy-strategies
   name: Heavy Strategy
   category:
@@ -2454,12 +2450,32 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-11-28'
-  last_episode_title: '1Password piraté : coffres protégés, flux d''accès exposés ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/1Password-pirat--coffres-protgs--flux-daccs-exposs-e3t5rju
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130264126/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F34eaf908-62e5-1961-6e9c-c331d9556e83.mp3
+  last_episode: '2026-11-29'
+  last_episode_title: 'Lunettes Meta : la justice peut-elle imposer un design moins discret ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Lunettes-Meta--la-justice-peut-elle-imposer-un-design-moins-discret-e3t5rou
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130264286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F96f407fa-6686-816e-eee1-dba086bd034a.mp3
   last_episode_duration: 7
   episodes:
+  - title: 'Lunettes Meta : la justice peut-elle imposer un design moins discret ?'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Lunettes-Meta--la-justice-peut-elle-imposer-un-design-moins-discret-e3t5rou
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F96f407fa-6686-816e-eee1-dba086bd034a.mp3
+    duration: 7
+  - title: 'Cloud européen (CADA) : réserver au moins 30 % du réseau ?'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cloud-europen-CADA--rserver-au-moins-30--du-rseau-e3t5rnf
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264239/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fe0c3b41c-4954-2866-67f9-8475c87a9d9d.mp3
+    duration: 7
+  - title: 'GPT-6.2 Astra et le carnet de 1808 : piste ou preuve ?'
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPT-6-2-Astra-et-le-carnet-de-1808--piste-ou-preuve-e3t5rln
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F9adece15-8078-9d22-d46b-959e008d7fc6.mp3
+    duration: 7
+  - title: Li Bai, l'angle mort des IA
+    published: '2026-11-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Li-Bai--langle-mort-des-IA-e3q04nk
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/126931124/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2Fef5aaab1-5c2c-f757-1fe1-695d1e15238b.mp3
+    duration: 29
   - title: '1Password piraté : coffres protégés, flux d''accès exposés ?'
     published: '2026-11-28'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/1Password-pirat--coffres-protgs--flux-daccs-exposs-e3t5rju
@@ -2490,31 +2506,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-et-la-perplexit--une-mtrique-peut-elle-borner-la-course-e3t3eo6
     audio: https://anchor.fm/s/11065f6ec/podcast/play/130185414/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F08c90e13-8286-e165-233a-c902a82ae0b8.mp3
     duration: 8
-  - title: 'Essai EDITH (NHS) : faut-il remplacer le 2e radiologue ?'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Essai-EDITH-NHS--faut-il-remplacer-le-2e-radiologue-e3t3emi
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130185362/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2Fccc52131-5bfe-6aa2-b7f8-f5c5cb35b36a.mp3
-    duration: 8
-  - title: 'GoodCloud & GL.iNet : le piège des routeurs et KVM gérés dans le cloud'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GoodCloud--GL-iNet--le-pige-des-routeurs-et-KVM-grs-dans-le-cloud-e3t3ekm
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130185302/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F808b7768-6004-afe7-adbd-6e0729b8e28d.mp3
-    duration: 7
-  - title: 'SpaceX Starmind : la FCC offre-t-elle une option sur l''orbite ?'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SpaceX-Starmind--la-FCC-offre-t-elle-une-option-sur-lorbite-e3t3ej5
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130185253/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F8b1deb83-7f81-4fd2-d763-2cb41c90d1da.mp3
-    duration: 7
-  - title: 'Assistant Olivia et expulsion : un chatbot engage-t-il le bailleur ?'
-    published: '2026-11-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Assistant-Olivia-et-expulsion--un-chatbot-engage-t-il-le-bailleur-e3t3eh7
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130185191/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2Ffd2c6be2-9f10-c695-28bd-376e482fa838.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-11-29'
-  episode_count: 1332
+  episode_count: 1336
   average_duration: 7
   status: active
   community_rating: null
@@ -4603,12 +4599,17 @@ podcasts:
   image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg
   author: Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)
   description: Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.
-  last_episode: '2026-11-18'
-  last_episode_title: Teknik - Complexité à la détection du malveillant
-  last_episode_url: https://polysecure.ca/posts/episode-0x873.html
-  last_episode_audio: https://polysecure.ca/episodes/PolySecure-0x369.m4a
-  last_episode_duration: 55
+  last_episode: '2026-11-23'
+  last_episode_title: Actu - 22 novembre 2026
+  last_episode_url: https://polysecure.ca/posts/episode-0x874.html
+  last_episode_audio: https://polysecure.ca/episodes/PolySecure-0x36A.m4a
+  last_episode_duration: 67
   episodes:
+  - title: Actu - 22 novembre 2026
+    published: '2026-11-23'
+    url: https://polysecure.ca/posts/episode-0x874.html
+    audio: https://polysecure.ca/episodes/PolySecure-0x36A.m4a
+    duration: 67
   - title: Teknik - Complexité à la détection du malveillant
     published: '2026-11-18'
     url: https://polysecure.ca/posts/episode-0x873.html
@@ -4654,17 +4655,12 @@ podcasts:
     url: https://polysecure.ca/posts/episode-0x865.html
     audio: https://polysecure.ca/episodes/PolySecure-0x361.m4a
     duration: 49
-  - title: Teknik - Série l'IA dans les CtF - Team Québec
-    published: '2026-10-30'
-    url: https://polysecure.ca/posts/episode-0x864.html
-    audio: https://polysecure.ca/episodes/PolySecure-0x360.m4a
-    duration: 66
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2026-11-29'
-  episode_count: 872
-  average_duration: 44
+  episode_count: 873
+  average_duration: 45
   status: active
   community_rating: 5.0
   community_rating_count: 7
@@ -5473,7 +5469,7 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/les-chiens-de-garde/3588010
   amazon_music: null
   castbox: null
-  image: https://crypto.quebec/podcastgen/images/itunes_image.jpg
+  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg
   author: Crypto.Québec
   description: Cedant Arma Tagae
   last_episode: '2025-07-15'
@@ -5538,7 +5534,7 @@ podcasts:
   updated_at: '2026-11-29'
   episode_count: 60
   average_duration: 35
-  status: slow
+  status: archived
   community_rating: 4.8
   community_rating_count: 5
   platform: autre
@@ -5550,7 +5546,7 @@ podcasts:
   topics:
   - Cybersécurité
   tags:
-  - Arts
+  - Cybersécurité
 - id: les-minutes-cyber
   name: Les Minutes Cyber
   category:
@@ -6026,7 +6022,7 @@ podcasts:
   rss: https://feed.ausha.co/aOeG3uNw2QrW
   youtube: https://www.youtube.com/channel/UCQZ9fN69sDNl1oItZmn7dAw
   spotify: https://open.spotify.com/show/0btVq1hBSKAgsLTuSFecLO
-  apple_podcast: https://podcasts.apple.com/fr/podcast/la-cave/id1788778471?uo=4
+  apple_podcast: https://podcasts.apple.com/fr/podcast/la-cave/id1788778471
   linkedin: null
   deezer: null
   pocket_casts: https://pca.st/y1g74mgc

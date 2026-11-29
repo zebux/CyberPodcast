@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T21:10:49.802146+00:00",
+  "generated_at": "2026-11-29T02:25:49.817593+00:00",
   "mode": "network",
-  "duration_seconds": 18.38,
+  "duration_seconds": 15.72,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130185016/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2Fc30393b4-032f-d704-7db0-cbb6186f8ce1.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130264126/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F34eaf908-62e5-1961-6e9c-c331d9556e83.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
+          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1847,7 +1847,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a1f60c-1b1f-791d-ab17-93dc95925d0f/01a1f60c-1d13-7e51-8f68-58af8c020059.mp3"
+          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a21efa-24c7-769b-afbe-cd7e135e4e85/01a21efa-28a3-7145-a228-ed763afc8f37.mp3"
         }
       }
     },

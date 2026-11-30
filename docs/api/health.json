@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T18:59:17.014029+00:00",
+  "generated_at": "2026-11-30T01:05:38.591191+00:00",
   "mode": "network",
-  "duration_seconds": 7.93,
+  "duration_seconds": 8.36,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -1088,7 +1088,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes/PolySecure-0x36C.m4a"
+          "url": "https://polysecure.ca/episodes/PolySecure-0x36D.m4a"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
+          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
         },
         "audio": {
           "status": "unchecked",

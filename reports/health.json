@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T01:05:38.591191+00:00",
+  "generated_at": "2026-11-30T10:07:36.115308+00:00",
   "mode": "network",
-  "duration_seconds": 8.36,
+  "duration_seconds": 10.25,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -122,7 +122,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/549fca24-e059-4a8a-83ad-2b8d31f920e1.mp3?_=1795184487"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/bdf5b8ef-622d-4fe9-a4c3-9cc6ba54ca65.mp3?_=1794473711"
         }
       }
     },
@@ -191,7 +191,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://www.buzzsprout.com/3195/episodes/20178183-price-per-outcome-rethinking-ai-token-spend-with-vitaly-gordon.mp3"
+          "url": "https://www.buzzsprout.com/3195/episodes/20198173-stop-reading-the-diffs-building-a-robot-army-to-review-ai-code-with-conor-bronsdon.mp3"
         }
       }
     },
@@ -536,7 +536,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/41164051-4b14-4434-ae2b-4dc30085babf.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/af2b3a08-257f-4b06-a70d-767e1adce3d6.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130264575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F0aad2c69-d3b7-32b2-e145-25dfdbb5ff52.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130305898/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F55cc5b63-a599-27a9-ceba-d2f0695f4322.mp3"
         }
       }
     },
@@ -1042,7 +1042,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-559-Anti-manuel-de-cybersecurite.mp3"
+          "url": "https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-560-Triche-dans-les-jeux-video-et-cybersecurite.mp3"
         }
       }
     },

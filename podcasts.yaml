@@ -426,12 +426,17 @@ podcasts:
   image: https://static.audiomeans.fr/img/podcast/6d33de64-9124-475c-9be7-b4a249107108.jpg
   author: Expertime
   description: Les Têtes Dans Le Cloud, un condensé de news tech fortement influencé par l'écosystème Microsoft et animé par des passionnés !
-  last_episode: '2026-11-23'
-  last_episode_title: 'IGNITE 2026: Cowork, MS IQ, Autopilot, Code Agents, Business Analytics, Code 2, MAI, Perception...'
+  last_episode: '2026-11-30'
+  last_episode_title: L'IA COPIE Mes Faits Et Gestes ! (Nouveautés M365 Copilot)
   last_episode_url: null
-  last_episode_audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/549fca24-e059-4a8a-83ad-2b8d31f920e1.mp3?_=1795184487
-  last_episode_duration: 100
+  last_episode_audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/bdf5b8ef-622d-4fe9-a4c3-9cc6ba54ca65.mp3?_=1794473711
+  last_episode_duration: 25
   episodes:
+  - title: L'IA COPIE Mes Faits Et Gestes ! (Nouveautés M365 Copilot)
+    published: '2026-11-30'
+    url: null
+    audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/bdf5b8ef-622d-4fe9-a4c3-9cc6ba54ca65.mp3?_=1794473711
+    duration: 25
   - title: 'IGNITE 2026: Cowork, MS IQ, Autopilot, Code Agents, Business Analytics, Code 2, MAI, Perception...'
     published: '2026-11-23'
     url: null
@@ -477,17 +482,12 @@ podcasts:
     url: null
     audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/732ee5ab-80ee-40db-842f-ac00958cba05.mp3?_=1784707766
     duration: 25
-  - title: Mon Agent Apprend, mais Comme un Enfant de 5 Ans (Procedural Memory)
-    published: '2026-08-31'
-    url: null
-    audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/70cffc6c-2d70-4c58-8030-d1d716762ed5.mp3?_=1784707803
-    duration: 11
   frequency: weekly
-  frequency_days: 5
+  frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-11-30'
-  episode_count: 225
-  average_duration: 22
+  episode_count: 226
+  average_duration: 23
   status: active
   community_rating: 4.6
   community_rating_count: 5
@@ -699,12 +699,17 @@ podcasts:
   image: https://storage.buzzsprout.com/qy0q4u4tgdaume7dfehgpznhwhn0?.jpg
   author: Massive Studios
   description: The Enterprise AI Show explores the AI journey for Enterprise companies around the world. [formerly The Cloudcast] As the AI revolution moves from experimentation to execution, The Enterprise AI Show…
-  last_episode: '2026-11-25'
-  last_episode_title: 'Price Per Outcome: Rethinking AI Token Spend with Vitaly Gordon'
+  last_episode: '2026-11-30'
+  last_episode_title: 'Stop Reading the Diffs: Building a Robot Army to Review AI Code with Conor Bronsdon'
   last_episode_url: null
-  last_episode_audio: https://www.buzzsprout.com/3195/episodes/20178183-price-per-outcome-rethinking-ai-token-spend-with-vitaly-gordon.mp3
-  last_episode_duration: 46
+  last_episode_audio: https://www.buzzsprout.com/3195/episodes/20198173-stop-reading-the-diffs-building-a-robot-army-to-review-ai-code-with-conor-bronsdon.mp3
+  last_episode_duration: 52
   episodes:
+  - title: 'Stop Reading the Diffs: Building a Robot Army to Review AI Code with Conor Bronsdon'
+    published: '2026-11-30'
+    url: null
+    audio: https://www.buzzsprout.com/3195/episodes/20198173-stop-reading-the-diffs-building-a-robot-army-to-review-ai-code-with-conor-bronsdon.mp3
+    duration: 52
   - title: 'Price Per Outcome: Rethinking AI Token Spend with Vitaly Gordon'
     published: '2026-11-25'
     url: null
@@ -750,17 +755,12 @@ podcasts:
     url: null
     audio: https://www.buzzsprout.com/3195/episodes/20025055-openclaw-enterprise-making-ai-agents-safe-for-the-enterprise.mp3
     duration: 42
-  - title: Confidence or Con? The Psychology of Tech’s Boldest Leaders
-    published: '2026-10-25'
-    url: null
-    audio: https://www.buzzsprout.com/3195/episodes/20016596-confidence-or-con-the-psychology-of-tech-s-boldest-leaders.mp3
-    duration: 28
   frequency: weekly
-  frequency_days: 3
+  frequency_days: 4
   first_seen: '2026-11-09'
   updated_at: '2026-11-30'
-  episode_count: 1118
-  average_duration: 38
+  episode_count: 1119
+  average_duration: 39
   status: active
   community_rating: 4.6
   community_rating_count: 151
@@ -2249,12 +2249,17 @@ podcasts:
   image: https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg
   author: Jupiter Broadcasting
   description: Weekly Linux talk show with no script, no limits, surprise guests and tons of opinion.
-  last_episode: '2026-11-23'
-  last_episode_title: '694: First Class Citizen'
-  last_episode_url: https://linuxunplugged.com/694
-  last_episode_audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/41164051-4b14-4434-ae2b-4dc30085babf.mp3
+  last_episode: '2026-11-30'
+  last_episode_title: '695: Crouching Echo, Hidden Mouse'
+  last_episode_url: https://linuxunplugged.com/695
+  last_episode_audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/af2b3a08-257f-4b06-a70d-767e1adce3d6.mp3
   last_episode_duration: 81
   episodes:
+  - title: '695: Crouching Echo, Hidden Mouse'
+    published: '2026-11-30'
+    url: https://linuxunplugged.com/695
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/af2b3a08-257f-4b06-a70d-767e1adce3d6.mp3
+    duration: 81
   - title: '694: First Class Citizen'
     published: '2026-11-23'
     url: https://linuxunplugged.com/694
@@ -2300,16 +2305,11 @@ podcasts:
     url: https://linuxunplugged.com/686
     audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/f9fe9c3b-8c6f-4456-aa6e-42365a1f396b.mp3
     duration: 92
-  - title: '685: Pool Party'
-    published: '2026-09-20'
-    url: https://linuxunplugged.com/685
-    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/e25c7e3e-c949-4af9-a2cd-8513640ed208.mp3
-    duration: 61
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-11-30'
-  episode_count: 694
+  episode_count: 695
   average_duration: 80
   status: active
   community_rating: 4.5
@@ -2454,12 +2454,27 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-11-29'
-  last_episode_title: 'Agents IA financiers : le simple statut tech suffit-il ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-financiers--le-simple-statut-tech-suffit-il-e3t5s1v
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130264575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F0aad2c69-d3b7-32b2-e145-25dfdbb5ff52.mp3
-  last_episode_duration: 7
+  last_episode: '2026-11-30'
+  last_episode_title: 'ChatGPT et GPT-6.2 : quand un bug de quota réduit votre forfait'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT-et-GPT-6-2--quand-un-bug-de-quota-rduit-votre-forfait-e3t74da
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130305898/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F55cc5b63-a599-27a9-ceba-d2f0695f4322.mp3
+  last_episode_duration: 8
   episodes:
+  - title: 'ChatGPT et GPT-6.2 : quand un bug de quota réduit votre forfait'
+    published: '2026-11-30'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT-et-GPT-6-2--quand-un-bug-de-quota-rduit-votre-forfait-e3t74da
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130305898/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F55cc5b63-a599-27a9-ceba-d2f0695f4322.mp3
+    duration: 8
+  - title: 'Claude 5.5 et revue de code : le piège des tests manquants'
+    published: '2026-11-30'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-5-5-et-revue-de-code--le-pige-des-tests-manquants-e3t74bp
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130305849/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F64e7d6ff-72f1-a058-a8d0-d21a7fe469fa.mp3
+    duration: 7
+  - title: Jules Verne, l'angle mort des IA
+    published: '2026-11-30'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Jules-Verne--langle-mort-des-IA-e3q06d1
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/126932833/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F05dfe466-c5d6-223f-838f-13e878847e27.mp3
+    duration: 27
   - title: 'Agents IA financiers : le simple statut tech suffit-il ?'
     published: '2026-11-29'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-financiers--le-simple-statut-tech-suffit-il-e3t5s1v
@@ -2495,26 +2510,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Stable-Diffusion--pourquoi-dgrader-la-prdiction-amliore-limage-e3t73tf
     audio: https://anchor.fm/s/11065f6ec/podcast/play/130305391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F7f8ab991-6557-158e-129c-c882345cd0fa.mp3
     duration: 7
-  - title: 'SOC et triage IA : éliminer le bruit ou effacer les attaques ?'
-    published: '2026-11-29'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SOC-et-triage-IA--liminer-le-bruit-ou-effacer-les-attaques-e3t5rq8
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264328/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fdee9f86c-1657-a2a0-373c-9679765aa78f.mp3
-    duration: 7
-  - title: 'Lunettes Meta : la justice peut-elle imposer un design moins discret ?'
-    published: '2026-11-29'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Lunettes-Meta--la-justice-peut-elle-imposer-un-design-moins-discret-e3t5rou
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F96f407fa-6686-816e-eee1-dba086bd034a.mp3
-    duration: 7
-  - title: 'Cloud européen (CADA) : réserver au moins 30 % du réseau ?'
-    published: '2026-11-29'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cloud-europen-CADA--rserver-au-moins-30--du-rseau-e3t5rnf
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130264239/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fe0c3b41c-4954-2866-67f9-8475c87a9d9d.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-11-30'
-  episode_count: 1344
+  episode_count: 1347
   average_duration: 7
   status: active
   community_rating: null
@@ -4402,12 +4402,17 @@ podcasts:
   image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/60/ce/8f/60ce8f21-4939-c2af-6d81-7d86a460e5f2/mza_7503302632113938466.jpg/600x600bb.jpg
   author: NoLimitSecu
   description: Le podcast Francophone hebdomadaire dédié à la cybersécurité
-  last_episode: '2026-11-22'
-  last_episode_title: Anti-manuel de cybersécurité
-  last_episode_url: https://www.nolimitsecu.fr/anti-manuel-de-cybersecurite/
-  last_episode_audio: https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-559-Anti-manuel-de-cybersecurite.mp3
+  last_episode: '2026-11-29'
+  last_episode_title: Triche dans les jeux vidéo
+  last_episode_url: https://www.nolimitsecu.fr/triche-dans-les-jeux-video/
+  last_episode_audio: https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-560-Triche-dans-les-jeux-video-et-cybersecurite.mp3
   last_episode_duration: 5
   episodes:
+  - title: Triche dans les jeux vidéo
+    published: '2026-11-29'
+    url: https://www.nolimitsecu.fr/triche-dans-les-jeux-video/
+    audio: https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-560-Triche-dans-les-jeux-video-et-cybersecurite.mp3
+    duration: 5
   - title: Anti-manuel de cybersécurité
     published: '2026-11-22'
     url: https://www.nolimitsecu.fr/anti-manuel-de-cybersecurite/
@@ -4453,17 +4458,12 @@ podcasts:
     url: https://www.nolimitsecu.fr/securite-des-erp/
     audio: https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-551-Securite-ERP.mp3
     duration: 36
-  - title: De la création d’un organisme de certification
-    published: '2026-09-13'
-    url: https://www.nolimitsecu.fr/de-la-creation-dun-organisme-de-certification/
-    audio: https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-550-Centre-Evaluation.mp3
-    duration: 39
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-11-30'
   episode_count: 302
-  average_duration: 27
+  average_duration: 26
   status: active
   community_rating: 4.8
   community_rating_count: 219
@@ -4601,7 +4601,7 @@ podcasts:
   amazon_music: https://music.amazon.ca/podcasts/de3a7113-ee63-4f8e-9cd7-4f2ad8afcbdd/PolyScure-Podcast
   castbox: https://castbox.fm/ch/4501800
   image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg
-  author: Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)
+  author: Nicolas-Loïc Fortin et tous les collaborateurs
   description: Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.
   last_episode: '2026-11-26'
   last_episode_title: Teknik - Quand l'IA s'invite

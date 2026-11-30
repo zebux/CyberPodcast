@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:07:36.228271+00:00",
+  "generated_at": "2026-11-30T23:32:19.460880+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3118,11 +3118,60 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-11-30",
-      "last_episode_title": "ChatGPT et GPT-6.2 : quand un bug de quota réduit votre forfait",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT-et-GPT-6-2--quand-un-bug-de-quota-rduit-votre-forfait-e3t74da",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/130305898/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F55cc5b63-a599-27a9-ceba-d2f0695f4322.mp3",
+      "last_episode_title": "ANSM et conseils IA : huit cas suffisent-ils à restreindre ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ANSM-et-conseils-IA--huit-cas-suffisent-ils--restreindre-e3t7b0p",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/130312665/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fbf053c4b-e3ca-7e33-5edf-3f3d96d0b60a.mp3",
       "last_episode_duration": 8,
       "episodes": [
+        {
+          "title": "ANSM et conseils IA : huit cas suffisent-ils à restreindre ?",
+          "published": "2026-11-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ANSM-et-conseils-IA--huit-cas-suffisent-ils--restreindre-e3t7b0p",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130312665/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fbf053c4b-e3ca-7e33-5edf-3f3d96d0b60a.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Taïwan, nucléaire et puces : que change vraiment le référendum ?",
+          "published": "2026-11-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tawan--nuclaire-et-puces--que-change-vraiment-le-rfrendum-e3t7auh",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130312593/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F9719b1aa-25f0-3471-e05b-e76585e8c6c5.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Drones suisses : délocaliser l'usine efface-t-il la neutralité ?",
+          "published": "2026-11-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Drones-suisses--dlocaliser-lusine-efface-t-il-la-neutralit-e3t7ajf",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130312239/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F9b655854-25ea-d0da-c6a1-b281bcff40a7.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Raisonnement visuel : quand l'image générée piège le modèle",
+          "published": "2026-11-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Raisonnement-visuel--quand-limage-gnre-pige-le-modle-e3t74hs",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130306044/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F62ce109d-2763-693b-9c8b-0b867eb5380d.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Harvey LAB-AA et Ling-3.2-air : le piège du score à 87,7 %",
+          "published": "2026-11-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Harvey-LAB-AA-et-Ling-3-2-air--le-pige-du-score--87-7-e3t74gs",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130306012/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F01dc6fd3-3667-fb66-b6f9-944a575604bd.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Quantum Act : faut-il des milliards ou des premiers clients ?",
+          "published": "2026-11-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Quantum-Act--faut-il-des-milliards-ou-des-premiers-clients-e3t74fk",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130305972/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fbe6c675d-2191-a0d9-5919-710febb1a9c2.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Cloud européen (CADA) : pourquoi cibler l'eau et l'électricité ?",
+          "published": "2026-11-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cloud-europen-CADA--pourquoi-cibler-leau-et-llectricit-e3t74ej",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130305939/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fc1f38078-481d-04a5-ae67-ef16af3c7dc7.mp3",
+          "duration": 8
+        },
         {
           "title": "ChatGPT et GPT-6.2 : quand un bug de quota réduit votre forfait",
           "published": "2026-11-30",
@@ -3143,62 +3192,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Jules-Verne--langle-mort-des-IA-e3q06d1",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/126932833/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F05dfe466-c5d6-223f-838f-13e878847e27.mp3",
           "duration": 27
-        },
-        {
-          "title": "Agents IA financiers : le simple statut tech suffit-il ?",
-          "published": "2026-11-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-financiers--le-simple-statut-tech-suffit-il-e3t5s1v",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130264575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F0aad2c69-d3b7-32b2-e145-25dfdbb5ff52.mp3",
-          "duration": 7
-        },
-        {
-          "title": "GPT-5.4 et sécurité : pourquoi les tests de moniteurs trompent",
-          "published": "2026-11-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPT-5-4-et-scurit--pourquoi-les-tests-de-moniteurs-trompent-e3t5s0k",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130264532/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F9b251e3a-05a5-3069-3925-8b5a73af7cba.mp3",
-          "duration": 7
-        },
-        {
-          "title": "CNIL et HAS : leur guide va-t-il peser sur l'achat médical ?",
-          "published": "2026-11-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CNIL-et-HAS--leur-guide-va-t-il-peser-sur-lachat-mdical-e3t5rv8",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130264488/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fbeb5ae84-6063-65d9-bee1-5c1cd37f8eb9.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Cyberattaque au DWP : payer suffit-il à maintenir le service ?",
-          "published": "2026-11-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cyberattaque-au-DWP--payer-suffit-il--maintenir-le-service-e3t7cq5",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130314501/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F1dafabdc-8017-377d-ec26-cb92dc5a5f63.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Embeddings : quand la quasi-copie fausse bat la reformulation",
-          "published": "2026-11-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Embeddings--quand-la-quasi-copie-fausse-bat-la-reformulation-e3t5rt0",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130264416/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F79085bde-d3cf-fbd8-cb41-fe71d1fcc634.mp3",
-          "duration": 7
-        },
-        {
-          "title": "LLM & Raisonnement : une théorie vaut-elle plus que du calcul ?",
-          "published": "2026-11-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM--Raisonnement--une-thorie-vaut-elle-plus-que-du-calcul-e3t5rre",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130264366/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fec657f98-ef44-d380-2160-3d06141719a6.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Stable Diffusion : pourquoi dégrader la prédiction améliore l'image",
-          "published": "2026-11-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Stable-Diffusion--pourquoi-dgrader-la-prdiction-amliore-limage-e3t73tf",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130305391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F7f8ab991-6557-158e-129c-c882345cd0fa.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-11-30",
-      "episode_count": 1347,
+      "episode_count": 1354,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -4591,12 +4591,19 @@
       "image": "https://image.ausha.co/cJQ9LKJiAcfpKunRWM315F8VlE6graB8HmNIG00y_1400x1400.jpeg?t=1656144902",
       "author": "La cybersécurité expliquée à ma grand-mère",
       "description": "La cybersécurité éxpliquée à ceux qui n'y comprennent rien",
-      "last_episode": "2026-11-16",
-      "last_episode_title": "#48: Ratatouille (Le shadow IT)",
-      "last_episode_url": "https://podcast.ausha.co/la-cyber-securite-expliquee-a-ma-grand-mere/48-ratatouille-le-shadow-it",
-      "last_episode_audio": "https://audio.ausha.co/ypd2nTNdZJr4.mp3?t=1794775047",
-      "last_episode_duration": 32,
+      "last_episode": "2026-11-30",
+      "last_episode_title": "# 49 : Le dîner de con (Les risques de l'IA)",
+      "last_episode_url": "https://podcast.ausha.co/la-cyber-securite-expliquee-a-ma-grand-mere/49-le-diner-de-con-les-risques-de-l-ia",
+      "last_episode_audio": "https://audio.ausha.co/bjlgAI892Dzq.mp3?t=1795977602",
+      "last_episode_duration": 18,
       "episodes": [
+        {
+          "title": "# 49 : Le dîner de con (Les risques de l'IA)",
+          "published": "2026-11-30",
+          "url": "https://podcast.ausha.co/la-cyber-securite-expliquee-a-ma-grand-mere/49-le-diner-de-con-les-risques-de-l-ia",
+          "audio": "https://audio.ausha.co/bjlgAI892Dzq.mp3?t=1795977602",
+          "duration": 18
+        },
         {
           "title": "#48: Ratatouille (Le shadow IT)",
           "published": "2026-11-16",
@@ -4659,20 +4666,13 @@
           "url": "https://podcast.ausha.co/la-cyber-securite-expliquee-a-ma-grand-mere/42-la-ligne-maginot-la-dissymetrie-entre-attaque-et-defense",
           "audio": "https://audio.ausha.co/yA0q5TzQV5ja.mp3?t=1778442830",
           "duration": 31
-        },
-        {
-          "title": "#41 : Titanic (Pourquoi le BIA est important)",
-          "published": "2026-04-27",
-          "url": "https://podcast.ausha.co/la-cyber-securite-expliquee-a-ma-grand-mere/41-titanic-pourquoi-le-bia-est-important",
-          "audio": "https://audio.ausha.co/oLElWCgwzxWv.mp3?t=1777239033",
-          "duration": 49
         }
       ],
       "frequency": "biweekly",
       "frequency_days": 14,
       "first_seen": "2026-11-09",
       "updated_at": "2026-11-30",
-      "episode_count": 85,
+      "episode_count": 86,
       "average_duration": 30,
       "status": "active",
       "community_rating": 4.8,
@@ -5849,14 +5849,21 @@
       "amazon_music": "https://music.amazon.ca/podcasts/de3a7113-ee63-4f8e-9cd7-4f2ad8afcbdd/PolyScure-Podcast",
       "castbox": "https://castbox.fm/ch/4501800",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg",
-      "author": "Nicolas-Loïc Fortin et tous les collaborateurs",
+      "author": "Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)",
       "description": "Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.",
-      "last_episode": "2026-11-26",
-      "last_episode_title": "Teknik - Quand l'IA s'invite",
-      "last_episode_url": "https://polysecure.ca/posts/episode-0x877.html",
-      "last_episode_audio": "https://polysecure.ca/episodes/PolySecure-0x36D.m4a",
-      "last_episode_duration": 53,
+      "last_episode": "2026-11-30",
+      "last_episode_title": "Actu - 29 novembre 2026",
+      "last_episode_url": "https://polysecure.ca/posts/episode-0x878.html",
+      "last_episode_audio": "https://polysecure.ca/episodes/PolySecure-0x36E.m4a",
+      "last_episode_duration": 41,
       "episodes": [
+        {
+          "title": "Actu - 29 novembre 2026",
+          "published": "2026-11-30",
+          "url": "https://polysecure.ca/posts/episode-0x878.html",
+          "audio": "https://polysecure.ca/episodes/PolySecure-0x36E.m4a",
+          "duration": 41
+        },
         {
           "title": "Teknik - Quand l'IA s'invite",
           "published": "2026-11-26",
@@ -5919,20 +5926,13 @@
           "url": "https://polysecure.ca/posts/episode-0x869.html",
           "audio": "https://polysecure.ca/episodes/PolySecure-0x365.m4a",
           "duration": 42
-        },
-        {
-          "title": "Actu - 08 novembre 2026",
-          "published": "2026-11-09",
-          "url": "https://polysecure.ca/posts/episode-0x868.html",
-          "audio": "https://polysecure.ca/episodes/PolySecure-0x364.m4a",
-          "duration": 63
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-11-30",
-      "episode_count": 876,
+      "episode_count": 877,
       "average_duration": 47,
       "status": "active",
       "community_rating": 5.0,
@@ -6245,12 +6245,19 @@
       "image": "https://image.ausha.co/c3yW5F56nIhAY9CDNIzAvfwemve0u3qpH8ZClSNI_1400x1400.jpeg?t=1736074692",
       "author": "Maya Douadi",
       "description": "De la cybersécurité aux affrontements économiques, en passant par les stratégies d’espionnage et les défis liés aux technologies disruptives, Riskintel Media décortique des thématiques complexes pour…",
-      "last_episode": "2026-11-23",
-      "last_episode_title": "Cyberattaques : la faille oubliée qui corrompt tout",
-      "last_episode_url": "https://podcast.ausha.co/riskintel-media/cyberattaques-la-faille-oubliee-qui-corrompt-tout",
-      "last_episode_audio": "https://audio.ausha.co/5rnqeT2lDpP9.mp3?t=1795442159",
-      "last_episode_duration": 22,
+      "last_episode": "2026-11-30",
+      "last_episode_title": "Le grand retour du piratage : GTA VI, Adobe, Switch 2… quand l'IA arme les consommateurs en colère",
+      "last_episode_url": "https://podcast.ausha.co/riskintel-media/le-grand-retour-du-piratage-gta-vi-adobe-switch-2-quand-l-ia-arme-les-consommateurs-en-colere",
+      "last_episode_audio": "https://audio.ausha.co/p0kMzUZ2aMAp.mp3?t=1796035070",
+      "last_episode_duration": 10,
       "episodes": [
+        {
+          "title": "Le grand retour du piratage : GTA VI, Adobe, Switch 2… quand l'IA arme les consommateurs en colère",
+          "published": "2026-11-30",
+          "url": "https://podcast.ausha.co/riskintel-media/le-grand-retour-du-piratage-gta-vi-adobe-switch-2-quand-l-ia-arme-les-consommateurs-en-colere",
+          "audio": "https://audio.ausha.co/p0kMzUZ2aMAp.mp3?t=1796035070",
+          "duration": 10
+        },
         {
           "title": "Cyberattaques : la faille oubliée qui corrompt tout",
           "published": "2026-11-23",
@@ -6313,20 +6320,13 @@
           "url": "https://podcast.ausha.co/riskintel-media/votre-tele-vous-ecoute-t-elle-enquete-sur-les-objets-espions",
           "audio": "https://audio.ausha.co/gd5nDTL6vEWZ.mp3?t=1790583883",
           "duration": 15
-        },
-        {
-          "title": "Souveraineté, post-quantique, agents IA : partir du risque business",
-          "published": "2026-09-28",
-          "url": "https://podcast.ausha.co/riskintel-media/souverainete-post-quantique-agents-ia-partir-du-risque-business",
-          "audio": "https://audio.ausha.co/dr7RwTVd6V4q.mp3?t=1790583712",
-          "duration": 36
         }
       ],
       "frequency": "weekly",
       "frequency_days": 6,
       "first_seen": "2026-11-09",
       "updated_at": "2026-11-30",
-      "episode_count": 192,
+      "episode_count": 193,
       "average_duration": 34,
       "status": "active",
       "community_rating": 4.7,
@@ -6446,12 +6446,26 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-11-29",
-      "last_episode_title": "Agentic AI Security Gains Speed in 2026",
-      "last_episode_url": "https://www.youtube.com/shorts/9rS74f1AA0A",
+      "last_episode": "2026-11-30",
+      "last_episode_title": "AI Security Crisis: Why Traditional Risk Management Fails",
+      "last_episode_url": "https://www.youtube.com/shorts/r5SbVnhe_Ec",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "AI Security Crisis: Why Traditional Risk Management Fails",
+          "published": "2026-11-30",
+          "url": "https://www.youtube.com/shorts/r5SbVnhe_Ec",
+          "audio": null,
+          "duration": null
+        },
+        {
+          "title": "OWASP Agentic AI SecOps Framework Q3'25 | Paper Breakdown #15 | OWASP AI Security | CyberPodcast",
+          "published": "2026-11-30",
+          "url": "https://www.youtube.com/watch?v=ug3Un5OExGc",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "Agentic AI Security Gains Speed in 2026",
           "published": "2026-11-29",
@@ -6505,20 +6519,6 @@
           "title": "Thirteen Years of Tor Network Attacks | Tor Network Attacks #26 | CyberPodcast",
           "published": "2026-11-24",
           "url": "https://www.youtube.com/watch?v=hz3hkKOLDSE",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "AI Safety vs Security: How They Merge in Agentic Systems",
-          "published": "2026-11-24",
-          "url": "https://www.youtube.com/shorts/I-uqlJPmkGg",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "53% of Agent Projects Are Coding Agents | CyberPodcast",
-          "published": "2026-11-23",
-          "url": "https://www.youtube.com/shorts/Yg3jVn25msI",
           "audio": null,
           "duration": null
         }
@@ -8080,12 +8080,19 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "author": "Wes Bos",
       "description": "Full Stack Developers Wes Bos and Scott Tolinski dive deep into web development topics, explaining how they work and talking about their own experiences. They cover from JavaScript frameworks like…",
-      "last_episode": "2026-11-25",
-      "last_episode_title": "1058: Can we still be proud of what we build?",
-      "last_episode_url": "https://syntax.fm/1057",
-      "last_episode_audio": "https://traffic.megaphone.fm/FSI7304861123.mp3",
-      "last_episode_duration": 67,
+      "last_episode": "2026-11-30",
+      "last_episode_title": "1059: Google Cooked with Neon",
+      "last_episode_url": "https://syntax.fm/1059",
+      "last_episode_audio": "https://traffic.megaphone.fm/FSI8957868547.mp3",
+      "last_episode_duration": 88,
       "episodes": [
+        {
+          "title": "1059: Google Cooked with Neon",
+          "published": "2026-11-30",
+          "url": "https://syntax.fm/1059",
+          "audio": "https://traffic.megaphone.fm/FSI8957868547.mp3",
+          "duration": 88
+        },
         {
           "title": "1058: Can we still be proud of what we build?",
           "published": "2026-11-25",
@@ -8148,21 +8155,14 @@
           "url": "https://syntax.fm/1050",
           "audio": "https://traffic.megaphone.fm/FSI2480265141.mp3",
           "duration": 80
-        },
-        {
-          "title": "1049: WTF is a Software Factory?",
-          "published": "2026-10-21",
-          "url": "https://syntax.fm/1049",
-          "audio": "https://traffic.megaphone.fm/FSI9752067287.mp3",
-          "duration": 58
         }
       ],
       "frequency": "weekly",
       "frequency_days": 5,
       "first_seen": "2026-11-09",
       "updated_at": "2026-11-30",
-      "episode_count": 1058,
-      "average_duration": 64,
+      "episode_count": 1059,
+      "average_duration": 69,
       "status": "active",
       "community_rating": 4.5,
       "community_rating_count": 72,
@@ -9226,8 +9226,7 @@
       "hosts": [
         "Mat Ryer",
         "Johnny Boursiquot",
-        "Jon Calhoun",
-        "Go Time Indiegogo Podcast"
+        "Jon Calhoun"
       ],
       "website": "https://changelog.com/gotime",
       "rss": "https://changelog.com/gotime/feed",
@@ -10011,7 +10010,7 @@
       ],
       "website": "https://www.latent.space/",
       "rss": "https://api.substack.com/feed/podcast/1084089.rss",
-      "youtube": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+      "youtube": "https://www.youtube.com/watch?v=lCtMq8jegvo",
       "spotify": "https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350",
       "linkedin": null,
@@ -10023,12 +10022,19 @@
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818",
       "author": "Latent.Space",
       "description": "The main Latent Space podcast: AI engineering, Forward Deployed Engineering, AI for science, and ⚡ Lightning episodes. Other feeds: Engineering and FDE: https://podcast.latent.space/eng.xml; Science…",
-      "last_episode": "2026-11-27",
-      "last_episode_title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "last_episode_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i",
-      "last_episode_audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a21efa-24c7-769b-afbe-cd7e135e4e85/01a21efa-28a3-7145-a228-ed763afc8f37.mp3",
-      "last_episode_duration": 32,
+      "last_episode": "2026-11-30",
+      "last_episode_title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "last_episode_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "last_episode_audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3",
+      "last_episode_duration": 82,
       "episodes": [
+        {
+          "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+          "published": "2026-11-30",
+          "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3",
+          "duration": 82
+        },
         {
           "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
           "published": "2026-11-27",
@@ -10091,20 +10097,13 @@
           "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco",
           "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a1bcf7-771f-7c67-ba1d-94f856e787b0/01a1bcf7-78db-7028-b115-7c753e3b3b76.mp3",
           "duration": 121
-        },
-        {
-          "title": "Deep Dive: Anthropic S-1 Myths and Mythos — Jamin Ball, Altimeter",
-          "published": "2026-11-07",
-          "url": "https://www.youtube.com/watch?v=P735f1xlpL0",
-          "audio": "https://podcast.latent.space/audio/P735f1xlpL0.m4a",
-          "duration": 102
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-11-30",
-      "episode_count": 303,
+      "episode_count": 304,
       "average_duration": 72,
       "status": "active",
       "community_rating": 4.5,
@@ -10117,6 +10116,7 @@
         "YouTube"
       ],
       "topics": [
+        "IA",
         "LLM"
       ],
       "tags": [

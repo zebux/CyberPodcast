@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T23:32:19.367157+00:00",
+  "generated_at": "2026-12-01T13:06:45.936829+00:00",
   "mode": "network",
-  "duration_seconds": 7.14,
+  "duration_seconds": 11.04,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130312665/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fbf053c4b-e3ca-7e33-5edf-3f3d96d0b60a.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130412048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fc7b017c8-f2ae-cc56-d3f3-6f8f609d9cc8.mp3"
         }
       }
     },
@@ -858,7 +858,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/bjlgAI892Dzq.mp3?t=1795977602"
+          "url": "https://tr.ausha.co/bjlgAI892Dzq/api.soundcast.io/v1/stitch/ausha.mp3?tags=C06E4408&keywords=episodeId:bjlgAI892Dzq,showId:7zMxQFOPzR9O&kw_applecategory=Technology&kw_showname=La+cybers%C3%A9curit%C3%A9+expliqu%C3%A9e+%C3%A0+ma+grand-m%C3%A8re&kw_episodeid=bjlgAI892Dzq&kw_podcastid=7zMxQFOPzR9O&kw_showrss=https%3A%2F%2Ffeed.ausha.co%2F7zMxQFOPzR9O&kw_language=fr&kw_position=preroll&apiKey=c1a94b3301c64853868548ac73233ca1&podcastUrl=https%3A%2F%2Faudio.ausha.co%2FbjlgAI892Dzq.mp3%3Ft%3D1795977602"
         }
       }
     },
@@ -973,7 +973,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/c11ff815-4e6f-414b-a1bc-4d48697e9567.mp3?_=1794393230"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/80c8bc25-691f-465a-8780-740582ca5bb5.mp3?_=1794495193"
         }
       }
     },
@@ -1088,7 +1088,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes/PolySecure-0x36E.m4a"
+          "url": "https://polysecure.ca/episodes/PolySecure-0x36F.m4a"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/441328.mp3"
+          "url": "https://track.podcastics.com/7830/441736.mp3"
         }
       }
     },
@@ -1548,7 +1548,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/9d768b37/782f9b88.mp3"
+          "url": "https://media.transistor.fm/43f6c305/4a0bf228.mp3"
         }
       }
     },

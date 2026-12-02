@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T13:06:45.936829+00:00",
+  "generated_at": "2026-12-02T11:57:16.269100+00:00",
   "mode": "network",
-  "duration_seconds": 11.04,
+  "duration_seconds": 4.75,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -191,7 +191,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://www.buzzsprout.com/3195/episodes/20198173-stop-reading-the-diffs-building-a-robot-army-to-review-ai-code-with-conor-bronsdon.mp3"
+          "url": "https://www.buzzsprout.com/3195/episodes/20211040-too-big-to-fire-jensen-s-return-and-the-myth-of-the-indispensable-founder.mp3"
         }
       }
     },
@@ -559,7 +559,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/a20c2109-13ba-4193-bc2d-81993a77a9bb.mp3"
+          "url": "https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/11293f34-c6cf-4572-9a9f-5e5213d62ca2.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130412048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fc7b017c8-f2ae-cc56-d3f3-6f8f609d9cc8.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130477028/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F0b18bcdb-0e53-4847-2191-fb700fc6657f.mp3"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/441736.mp3"
+          "url": "https://track.podcastics.com/7830/441934.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1387,7 +1387,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/beb88e1d-5520-4299-9c4c-98b3c12a9fee.mp3?_=1795698014"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/491b84f4-819d-4605-9065-d66fe2d235cc.mp3?_=1796130018"
         }
       }
     },
@@ -1456,7 +1456,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/4739f187-7767-40fa-9ff1-f197e7ac3a7e.mp3?_=1795616436"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/a337a9c5-86bd-4d41-b3e3-dc12eea9f6c5.mp3?_=1796167468"
         }
       }
     },
@@ -1640,7 +1640,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/506/raft-rust-and-release-day.mp3"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/507/something-about-security.mp3"
         }
       }
     },
@@ -1751,11 +1751,11 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://image.simplecastcdn.com/images/bdb43d4d-bd1d-4fbc-bd60-40f1e3299aa3/20f97d0b-6dab-4005-a995-0ab8fc2cf31c/3000x3000/1550288890-artwork.jpg?aid=rss_feed"
+          "url": "https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://cdn.simplecast.com/audio/bdb43d4d-bd1d-4fbc-bd60-40f1e3299aa3/episodes/a6363455-0a0e-460f-8074-75f4f5e84775/audio/620d2586-389b-44c7-80ad-25703fd52094/default_tc.mp3?aid=rss_feed&feed=JoR28o79"
+          "url": "https://chantastic.fm/media/reactpodcast/audio/123.mp3"
         }
       }
     },
@@ -1847,7 +1847,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3"
+          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23329-d529-7187-b6a0-53461ed9b728/01a23329-d924-790d-8ad6-7ea6efa93fac.mp3"
         }
       }
     },
@@ -1870,7 +1870,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN2250038870.mp3"
+          "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3"
         }
       }
     },

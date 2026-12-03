@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T11:57:16.269100+00:00",
+  "generated_at": "2026-12-03T14:11:59.252227+00:00",
   "mode": "network",
-  "duration_seconds": 4.75,
+  "duration_seconds": 7.28,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -398,7 +398,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://feeds.packetpushers.net/link/20975/17527225/D2DO319.mp3"
+          "url": "https://feeds.packetpushers.net/link/20975/17549323/D2DO320.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130477028/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F0b18bcdb-0e53-4847-2191-fb700fc6657f.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/126958829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F8986e9cd-c13c-ba67-fe99-3f8ea238a508.mp3"
         }
       }
     },
@@ -1088,7 +1088,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes/PolySecure-0x36F.m4a"
+          "url": "https://polysecure.ca/episodes/PolySecure-0x370.m4a"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/441934.mp3"
+          "url": "https://track.podcastics.com/7830/442066.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
+          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1502,7 +1502,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://traffic.megaphone.fm/FSI8957868547.mp3"
+          "url": "https://traffic.megaphone.fm/FSI1013143483.mp3"
         }
       }
     },
@@ -1548,7 +1548,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/43f6c305/4a0bf228.mp3"
+          "url": "https://media.transistor.fm/37e4175e/89567185.mp3"
         }
       }
     },
@@ -1617,7 +1617,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76579259/dotnetrocks_2030_who_owns_the_code.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76752738/dotnetrocks_2031_squad_2_0.mp3"
         }
       }
     },
@@ -1824,7 +1824,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/45701c1a/c3f3fb4a.mp3"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/1d32ae52/4ddda63f.mp3"
         }
       }
     },

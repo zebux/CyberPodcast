@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T11:57:16.363607+00:00",
+  "generated_at": "2026-12-03T14:11:59.382528+00:00",
   "total": 86,
-  "total_episodes": 26093,
+  "total_episodes": 26102,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
   "rated": 65,
   "average_rating": 4.72,
   "by_status": {
-    "slow": 17,
-    "archived": 15,
+    "slow": 18,
+    "archived": 14,
     "active": 54
   },
   "by_language": {
@@ -44,16 +44,16 @@
     "Amazon Music": 20,
     "Pocket Casts": 26,
     "Castbox": 19,
-    "Podcast Addict": 36,
+    "Podcast Addict": 35,
     "Deezer": 5
   },
   "by_taxonomy": {
     "Cloud": 22,
     "Kubernetes": 6,
-    "DevOps": 11,
-    "Azure": 5,
+    "DevOps": 12,
+    "Azure": 6,
     "Docker": 3,
-    "AWS": 4,
+    "AWS": 5,
     "GCP": 3,
     "Terraform": 1,
     "Ansible": 1,
@@ -63,7 +63,7 @@
     "CNCF": 1,
     "LLM": 2,
     "Carrière": 4,
-    "Réseau": 1,
+    "Réseau": 2,
     "Infrastructure": 2,
     "Cybersécurité": 36,
     "Cloud Security": 1,
@@ -106,10 +106,10 @@
   "by_topic": {
     "Cloud": 22,
     "Kubernetes": 6,
-    "DevOps": 11,
-    "Azure": 5,
+    "DevOps": 12,
+    "Azure": 6,
     "Docker": 3,
-    "AWS": 4,
+    "AWS": 5,
     "GCP": 3,
     "Terraform": 1,
     "Ansible": 1,
@@ -119,7 +119,7 @@
     "CNCF": 1,
     "LLM": 2,
     "Carrière": 4,
-    "Réseau": 1,
+    "Réseau": 2,
     "Infrastructure": 2,
     "Cybersécurité": 36,
     "Cloud Security": 1,
@@ -159,5 +159,5 @@
     "Qualité logicielle": 1,
     "DevSecOps": 1
   },
-  "latest_episode": "2026-12-02"
+  "latest_episode": "2026-12-03"
 }

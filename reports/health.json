@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T14:11:59.252227+00:00",
+  "generated_at": "2026-12-04T08:43:32.846021+00:00",
   "mode": "network",
-  "duration_seconds": 7.28,
+  "duration_seconds": 7.62,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -237,7 +237,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/102437d5-df90-46ce-93ff-178a9a8504a4.mp3"
+          "url": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/55bfa8be-68d4-4c4b-9941-ded266cf47ca.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/126958829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F8986e9cd-c13c-ba67-fe99-3f8ea238a508.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130636388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F3a1c4b77-f03b-946f-a730-e628288e0ab2.mp3"
         }
       }
     },
@@ -628,7 +628,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/NedRXTAvdD6O.mp3?t=1795710182"
+          "url": "https://audio.ausha.co/vVnwrIY5mlZj.mp3?t=1796222533"
         }
       }
     },
@@ -1088,7 +1088,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes/PolySecure-0x370.m4a"
+          "url": "https://polysecure.ca/episodes/PolySecure-0x371.m4a"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/442066.mp3"
+          "url": "https://track.podcastics.com/7830/442133.mp3"
         }
       }
     },
@@ -1387,7 +1387,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/491b84f4-819d-4605-9065-d66fe2d235cc.mp3?_=1796130018"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/6d409b97-430b-4404-98b2-2032a642184b.mp3?_=1796302817"
         }
       }
     },
@@ -1724,7 +1724,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://javascriptjabber.com/feed"
+          "url": "https://www.spreaker.com/show/6102064/episodes/feed"
         },
         "image": {
           "status": "unchecked",

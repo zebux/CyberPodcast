@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T14:11:59.382528+00:00",
+  "generated_at": "2026-12-04T08:43:32.971839+00:00",
   "total": 86,
-  "total_episodes": 26102,
+  "total_episodes": 26116,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
@@ -31,7 +31,7 @@
     "Blubrry": 1,
     "Podcastics": 1,
     "Zencastr": 1,
-    "Spreaker": 2,
+    "Spreaker": 3,
     "Simplecast": 2,
     "Podhome": 2,
     "Substack": 1,
@@ -159,5 +159,5 @@
     "Qualité logicielle": 1,
     "DevSecOps": 1
   },
-  "latest_episode": "2026-12-03"
+  "latest_episode": "2026-12-04"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:43:32.971839+00:00",
+  "generated_at": "2026-12-04T17:36:40.334081+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -1282,12 +1282,19 @@
       "image": "https://static.feedpress.com/logo/packetpushersweeklypodcast-653bc236a0040.png",
       "author": "Packet Pushers",
       "description": "Heavy Networking is an unabashedly nerdy dive into all things networking. On air since 2010, it’s the flagship show of the Packet Pushers podcast network.",
-      "last_episode": "2026-11-20",
-      "last_episode_title": "HN852: Agentic AI Operations Merge with HPE’s Self-Driving Network (Sponsored)",
-      "last_episode_url": "https://packetpushers.net/podcasts/heavy-networking/hn852-agentic-ai-operations-merge-with-hpes-self-driving-network-sponsored/",
-      "last_episode_audio": "https://feeds.packetpushers.net/link/12486/17536299/HN852.mp3",
-      "last_episode_duration": 47,
+      "last_episode": "2026-12-04",
+      "last_episode_title": "HN853: Proving Automation ROI to the Business",
+      "last_episode_url": "https://packetpushers.net/podcasts/heavy-networking/hn853-proving-automation-roi-to-the-business/",
+      "last_episode_audio": "https://feeds.packetpushers.net/link/12486/17556432/HN853.mp3",
+      "last_episode_duration": 5,
       "episodes": [
+        {
+          "title": "HN853: Proving Automation ROI to the Business",
+          "published": "2026-12-04",
+          "url": "https://packetpushers.net/podcasts/heavy-networking/hn853-proving-automation-roi-to-the-business/",
+          "audio": "https://feeds.packetpushers.net/link/12486/17556432/HN853.mp3",
+          "duration": 5
+        },
         {
           "title": "HN852: Agentic AI Operations Merge with HPE’s Self-Driving Network (Sponsored)",
           "published": "2026-11-20",
@@ -1350,13 +1357,6 @@
           "url": "https://packetpushers.net/podcasts/heavy-networking/hn844-multipath-reliable-connection-mrc/",
           "audio": "https://feeds.packetpushers.net/link/12486/17484244/HN844.mp3",
           "duration": 67
-        },
-        {
-          "title": "HN843: From Network Engineer to Network Architect with Kevin Nanns",
-          "published": "2026-09-25",
-          "url": "https://packetpushers.net/podcasts/heavy-networking/hn843-from-network-engineer-to-network-architect-with-kevin-nanns/",
-          "audio": "https://feeds.packetpushers.net/link/12486/17473478/HN843.mp3",
-          "duration": 59
         }
       ],
       "frequency": "weekly",
@@ -1364,7 +1364,7 @@
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-04",
       "episode_count": 250,
-      "average_duration": 60,
+      "average_duration": 59,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -2726,12 +2726,19 @@
       "image": "http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg",
       "author": "Late Night Linux",
       "description": "Podcast britannique d'actualité Linux, open source et administration système.",
-      "last_episode": "2026-12-03",
-      "last_episode_title": "2.5 Admins 328: Outlook Cloudy",
-      "last_episode_url": "https://latenightlinux.com/2-5-admins-328/",
+      "last_episode": "2026-12-04",
+      "last_episode_title": "Linux After Dark – Episode 136",
+      "last_episode_url": "https://latenightlinux.com/linux-after-dark-episode-136/",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "Linux After Dark – Episode 136",
+          "published": "2026-12-04",
+          "url": "https://latenightlinux.com/linux-after-dark-episode-136/",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "2.5 Admins 328: Outlook Cloudy",
           "published": "2026-12-03",
@@ -2794,20 +2801,13 @@
           "url": "https://latenightlinux.com/late-night-linux-episode-412/",
           "audio": null,
           "duration": null
-        },
-        {
-          "title": "Linux Dev Time – Episode 163",
-          "published": "2026-11-15",
-          "url": "https://latenightlinux.com/linux-dev-time-episode-163/",
-          "audio": null,
-          "duration": null
         }
       ],
       "frequency": "daily",
       "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-04",
-      "episode_count": 1067,
+      "episode_count": 1068,
       "average_duration": null,
       "status": "active",
       "community_rating": 4.6,
@@ -3118,11 +3118,53 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-04",
-      "last_episode_title": "Anthropic & Post-Quantique : migrer vite ou diversifier ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic--Post-Quantique--migrer-vite-ou-diversifier-e3th754",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F3a1c4b77-f03b-946f-a730-e628288e0ab2.mp3",
-      "last_episode_duration": 8,
+      "last_episode_title": "ShellBench : faut-il encore payer pour le harness d’un agent ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ShellBench--faut-il-encore-payer-pour-le-harness-dun-agent-e3th7fe",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F0c55474d-47e4-0c95-8284-df1e89502490.mp3",
+      "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "ShellBench : faut-il encore payer pour le harness d’un agent ?",
+          "published": "2026-12-04",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ShellBench--faut-il-encore-payer-pour-le-harness-dun-agent-e3th7fe",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F0c55474d-47e4-0c95-8284-df1e89502490.mp3",
+          "duration": 7
+        },
+        {
+          "title": "LLM-as-a-Judge : quand la réécriture masque l'erreur",
+          "published": "2026-12-04",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM-as-a-Judge--quand-la-rcriture-masque-lerreur-e3th7dj",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636659/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F674320ee-7b8c-4710-50f4-52279ed748df.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Emploi des juniors et OCDE : le piège du chiffre à 47 %",
+          "published": "2026-12-04",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Emploi-des-juniors-et-OCDE--le-pige-du-chiffre--47-e3th7bp",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636601/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F97ba4c9f-4c49-ae3b-bda0-9d0262946b3b.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Anthropic : 14 jours de pause peuvent-ils freiner la course ?",
+          "published": "2026-12-04",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic--14-jours-de-pause-peuvent-ils-freiner-la-course-e3th79p",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F2fc690d4-e294-193e-c52a-08cf99f1c278.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Weimob achète 5 000 GPU : pourquoi un SaaS devient opérateur matériel",
+          "published": "2026-12-04",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Weimob-achte-5-000-GPU--pourquoi-un-SaaS-devient-oprateur-matriel-e3th78g",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fa91625a7-b904-0335-14a2-08c08351af41.mp3",
+          "duration": 7
+        },
+        {
+          "title": "LLM à diffusion : le piège caché du décodage parallèle",
+          "published": "2026-12-04",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM--diffusion--le-pige-cach-du-dcodage-parallle-e3th76o",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636440/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F48b125d9-86b3-cd52-6400-55ba7360446b.mp3",
+          "duration": 7
+        },
         {
           "title": "Anthropic & Post-Quantique : migrer vite ou diversifier ?",
           "published": "2026-12-04",
@@ -3150,56 +3192,14 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-finance-des-crdits-AWS--aide-cyber-ou-dpendance-e3tg8cf",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130604879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F2edb36b3-c279-58dc-4f32-d777b60b5b51.mp3",
           "duration": 8
-        },
-        {
-          "title": "Arquus, SAP et SecNumCloud : le vrai coût d'un ERP en deux temps",
-          "published": "2026-12-03",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Arquus--SAP-et-SecNumCloud--le-vrai-cot-dun-ERP-en-deux-temps-e3tg8a5",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130604805/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2Fad337ecf-542f-c1fd-0387-23269fdea170.mp3",
-          "duration": 8
-        },
-        {
-          "title": "ChatGPT et Salesforce : la pub IA branchée aux achats hors ligne",
-          "published": "2026-12-03",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT-et-Salesforce--la-pub-IA-branche-aux-achats-hors-ligne-e3tg86i",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130604690/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2Fdc414827-eb81-6eaf-27cf-a3a34d69a744.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Anthropic et le Zero Data Retention : stocker sans cesser le contrôle ?",
-          "published": "2026-12-03",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic-et-le-Zero-Data-Retention--stocker-sans-cesser-le-contrle-e3tg82s",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130604572/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F45055cde-58af-0aaa-f11f-cf12d5f3dc2e.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Data centers et énergie : pourquoi les États-Unis naviguent à vue",
-          "published": "2026-12-03",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Data-centers-et-nergie--pourquoi-les-tats-Unis-naviguent--vue-e3tg7v7",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130604455/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F2c5c4c9e-715e-b1d0-184e-100227ccdf2a.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Maupassant, l'angle mort des IA",
-          "published": "2026-12-03",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Maupassant--langle-mort-des-IA-e3q0vpd",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/126958829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F8986e9cd-c13c-ba67-fe99-3f8ea238a508.mp3",
-          "duration": 34
-        },
-        {
-          "title": "Warren Buffett et Berkshire : la machine survivra-t-elle ?",
-          "published": "2026-12-02",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Warren-Buffett-et-Berkshire--la-machine-survivra-t-elle-e3tdrj2",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130526242/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F4cb37df4-fa12-ef2f-86c3-e3954a7174b5.mp3",
-          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-04",
-      "episode_count": 1380,
-      "average_duration": 8,
+      "episode_count": 1386,
+      "average_duration": 7,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -4463,12 +4463,19 @@
       "image": "https://image.ausha.co/UmjONms2O6yvvssNOdEXazwTxejnYcft1pZ3DXuw_1400x1400.jpeg?t=1768305932",
       "author": "Fabrice Bourdelon",
       "description": "La Box du RSSI est un podcast 🎙️ dédié à la cybersécurité pour les TPE, PME et ETI. Je suis ravi de vous accueillir dans cet espace où nous allons partager, échanger et surtout VULGARISER les…",
-      "last_episode": "2026-11-25",
-      "last_episode_title": "#061 - SAISON 3 - EP.10 - TIMOLEON TILMANT",
-      "last_episode_url": "https://podcast.ausha.co/laboxdurssi/061",
-      "last_episode_audio": "https://audio.ausha.co/D3X6KUxNAV3q.mp3?t=1795616755",
-      "last_episode_duration": 28,
+      "last_episode": "2026-12-04",
+      "last_episode_title": "#062 - SAISON 3 - EP.11 - CAMILLE GUY-ROUX",
+      "last_episode_url": "https://podcast.ausha.co/laboxdurssi/062",
+      "last_episode_audio": "https://audio.ausha.co/YKg6Lc8D7L37.mp3?t=1796373284",
+      "last_episode_duration": 22,
       "episodes": [
+        {
+          "title": "#062 - SAISON 3 - EP.11 - CAMILLE GUY-ROUX",
+          "published": "2026-12-04",
+          "url": "https://podcast.ausha.co/laboxdurssi/062",
+          "audio": "https://audio.ausha.co/YKg6Lc8D7L37.mp3?t=1796373284",
+          "duration": 22
+        },
         {
           "title": "#061 - SAISON 3 - EP.10 - TIMOLEON TILMANT",
           "published": "2026-11-25",
@@ -4531,21 +4538,14 @@
           "url": "https://podcast.ausha.co/laboxdurssi/053",
           "audio": "https://audio.ausha.co/GZj6MhMwdamX.mp3?t=1789378564",
           "duration": 25
-        },
-        {
-          "title": "#052 - SAISON 3 - EP.01 - SANDRA AUBERT",
-          "published": "2026-09-07",
-          "url": "https://podcast.ausha.co/laboxdurssi/052",
-          "audio": "https://audio.ausha.co/YKg6LcLDWYMR.mp3?t=1788771540",
-          "duration": 33
         }
       ],
       "frequency": "weekly",
-      "frequency_days": 7,
+      "frequency_days": 8,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-04",
-      "episode_count": 62,
-      "average_duration": 27,
+      "episode_count": 63,
+      "average_duration": 26,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -6446,12 +6446,26 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-03",
-      "last_episode_title": "The Sniper Attack: How a Tiny DoS Can Cripple Tor | Paper Breakdown #23 | CyberPodcast",
-      "last_episode_url": "https://www.youtube.com/watch?v=3e4SjehEElU",
+      "last_episode": "2026-12-04",
+      "last_episode_title": "OWASP AIUC1 Crosswalk to Agentic Top10 | Paper Breakdown",
+      "last_episode_url": "https://www.youtube.com/shorts/MhhC3PcYNuw",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "OWASP AIUC1 Crosswalk to Agentic Top10 | Paper Breakdown",
+          "published": "2026-12-04",
+          "url": "https://www.youtube.com/shorts/MhhC3PcYNuw",
+          "audio": null,
+          "duration": null
+        },
+        {
+          "title": "Securing Agentic AI: OWASP Framework Deep Dive | Podcast #15 | OWASP AI Security | CyberPodcast",
+          "published": "2026-12-04",
+          "url": "https://www.youtube.com/watch?v=x49iyjtL6UY",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "The Sniper Attack: How a Tiny DoS Can Cripple Tor | Paper Breakdown #23 | CyberPodcast",
           "published": "2026-12-03",
@@ -6505,20 +6519,6 @@
           "title": "Agentic AI Security Gains Speed in 2026",
           "published": "2026-11-29",
           "url": "https://www.youtube.com/shorts/9rS74f1AA0A",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "OWASP AI Security Report 2026: From Theory to Reality",
-          "published": "2026-11-28",
-          "url": "https://www.youtube.com/shorts/HIPVwVO9mYE",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "Agentic AI Workforce: Invisible and Unchecked",
-          "published": "2026-11-27",
-          "url": "https://www.youtube.com/shorts/m3iuWSfNXeI",
           "audio": null,
           "duration": null
         }
@@ -8468,12 +8468,19 @@
       "image": "https://cdn.changelog.com/static/images/podcasts/podcast-original-f16d0363067166f241d080ee2e2d4a28.png",
       "author": "Changelog Media",
       "description": "Software's best weekly news brief, deep technical interviews & talk show.",
-      "last_episode": "2026-11-24",
-      "last_episode_title": "Warp bets on the software factory (Interview)",
-      "last_episode_url": "https://changelog.com/podcast/693",
-      "last_episode_audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/693/the-changelog-693.mp3",
-      "last_episode_duration": 108,
+      "last_episode": "2026-12-03",
+      "last_episode_title": "My wife made me build this (Interview)",
+      "last_episode_url": "https://changelog.com/podcast/694",
+      "last_episode_audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3",
+      "last_episode_duration": 140,
       "episodes": [
+        {
+          "title": "My wife made me build this (Interview)",
+          "published": "2026-12-03",
+          "url": "https://changelog.com/podcast/694",
+          "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3",
+          "duration": 140
+        },
         {
           "title": "Warp bets on the software factory (Interview)",
           "published": "2026-11-24",
@@ -8536,21 +8543,14 @@
           "url": "https://changelog.com/podcast/685",
           "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/685/the-changelog-685.mp3",
           "duration": 115
-        },
-        {
-          "title": "Postgres at PlanetScale (Interview)",
-          "published": "2026-08-25",
-          "url": "https://changelog.com/podcast/684",
-          "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/684/the-changelog-684.mp3",
-          "duration": 102
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-04",
-      "episode_count": 1022,
-      "average_duration": 106,
+      "episode_count": 1023,
+      "average_duration": 107,
       "status": "active",
       "community_rating": 4.7,
       "community_rating_count": 293,
@@ -9068,7 +9068,7 @@
       "average_duration": 65,
       "status": "active",
       "community_rating": 4.8,
-      "community_rating_count": 587,
+      "community_rating_count": 588,
       "platform": "autre",
       "hosting_platform": null,
       "listening_platforms": [
@@ -9108,12 +9108,19 @@
       "image": "https://files.realpython.com/media/real-python-logo-square.28474fda9228.png",
       "author": "Real Python",
       "description": "A weekly Python podcast The show covers a wide range of topics including Python…",
-      "last_episode": "2026-11-27",
-      "last_episode_title": "Optimizing Python Performance & Building a Django Static Site",
-      "last_episode_url": "https://realpython.com/podcasts/rpp/320/",
-      "last_episode_audio": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E320_02_Pycoders.97b0f8761d79.mp3",
-      "last_episode_duration": 47,
+      "last_episode": "2026-12-04",
+      "last_episode_title": "Exploring Positron: Data Science Focused IDE",
+      "last_episode_url": "https://realpython.com/podcasts/rpp/321/",
+      "last_episode_audio": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E321_02_Isabel.6e326937bf47.mp3",
+      "last_episode_duration": 66,
       "episodes": [
+        {
+          "title": "Exploring Positron: Data Science Focused IDE",
+          "published": "2026-12-04",
+          "url": "https://realpython.com/podcasts/rpp/321/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E321_02_Isabel.6e326937bf47.mp3",
+          "duration": 66
+        },
         {
           "title": "Optimizing Python Performance & Building a Django Static Site",
           "published": "2026-11-27",
@@ -9176,20 +9183,13 @@
           "url": "https://realpython.com/podcasts/rpp/312/",
           "audio": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E312_02_Wagtail.f67106ff33dc.mp3",
           "duration": 68
-        },
-        {
-          "title": "Django Developers Survey Results & Reproducible Python Builds",
-          "published": "2026-09-11",
-          "url": "https://realpython.com/podcasts/rpp/311/",
-          "audio": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E311_03_PyCoders.303c777df801.mp3",
-          "duration": 47
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-04",
-      "episode_count": 321,
+      "episode_count": 322,
       "average_duration": 58,
       "status": "active",
       "community_rating": 4.7,

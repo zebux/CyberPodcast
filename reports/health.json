@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T08:43:32.846021+00:00",
+  "generated_at": "2026-12-04T17:36:40.174858+00:00",
   "mode": "network",
-  "duration_seconds": 7.62,
+  "duration_seconds": 8.05,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -260,7 +260,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://feeds.packetpushers.net/link/12486/17536299/HN852.mp3"
+          "url": "https://feeds.packetpushers.net/link/12486/17556432/HN853.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130636388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F3a1c4b77-f03b-946f-a730-e628288e0ab2.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130636718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F0c55474d-47e4-0c95-8284-df1e89502490.mp3"
         }
       }
     },
@@ -835,7 +835,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/D3X6KUxNAV3q.mp3?t=1795616755"
+          "url": "https://audio.ausha.co/YKg6Lc8D7L37.mp3?t=1796373284"
         }
       }
     },
@@ -1571,7 +1571,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/693/the-changelog-693.mp3"
+          "url": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3"
         }
       }
     },
@@ -1686,7 +1686,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E320_02_Pycoders.97b0f8761d79.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E321_02_Isabel.6e326937bf47.mp3"
         }
       }
     },

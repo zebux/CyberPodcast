@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:12:24.217138+00:00",
+  "generated_at": "2026-12-05T17:23:26.374320+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -2156,11 +2156,15 @@
         "Pocket Casts"
       ],
       "topics": [
-        "Cloud"
+        "Cloud",
+        "AWS",
+        "Azure",
+        "DevOps",
+        "Réseau"
       ],
       "tags": [
-        "Cloud",
-        "Infrastructure"
+        "Azure",
+        "AWS"
       ]
     },
     {
@@ -3114,11 +3118,32 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-05",
-      "last_episode_title": "ChatGPT à la ferme : le conseil agricole exige-t-il un expert ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT--la-ferme--le-conseil-agricole-exige-t-il-un-expert-e3th7mh",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F690c78a3-06af-1abc-9589-29adcce2b4be.mp3",
-      "last_episode_duration": 7,
+      "last_episode_title": "Claude et les élections : que mesure le 0,2 % ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-et-les-lections--que-mesure-le-0-2-e3tk779",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/130734761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F9e7f2881-8c5e-149a-1865-24c019b1b148.mp3",
+      "last_episode_duration": 8,
       "episodes": [
+        {
+          "title": "Claude et les élections : que mesure le 0,2 % ?",
+          "published": "2026-12-05",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-et-les-lections--que-mesure-le-0-2-e3tk779",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130734761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F9e7f2881-8c5e-149a-1865-24c019b1b148.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Nvidia–Mellanox : l'antitrust peut-il retenir une techno ?",
+          "published": "2026-12-05",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NvidiaMellanox--lantitrust-peut-il-retenir-une-techno-e3tk73c",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130734636/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F42533caa-aaf3-af1b-ce8c-4d70b265ce1b.mp3",
+          "duration": 8
+        },
+        {
+          "title": "DR Tulu 2 (Ai2) : un faux web à 17 $ bat-il le vrai ?",
+          "published": "2026-12-05",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/DR-Tulu-2-Ai2--un-faux-web--17--bat-il-le-vrai-e3tk71p",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130734585/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F90e11f2b-8737-56cc-eea1-387d852e60e7.mp3",
+          "duration": 7
+        },
         {
           "title": "ChatGPT à la ferme : le conseil agricole exige-t-il un expert ?",
           "published": "2026-12-05",
@@ -3167,34 +3192,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic--14-jours-de-pause-peuvent-ils-freiner-la-course-e3th79p",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F2fc690d4-e294-193e-c52a-08cf99f1c278.mp3",
           "duration": 7
-        },
-        {
-          "title": "Weimob achète 5 000 GPU : pourquoi un SaaS devient opérateur matériel",
-          "published": "2026-12-04",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Weimob-achte-5-000-GPU--pourquoi-un-SaaS-devient-oprateur-matriel-e3th78g",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fa91625a7-b904-0335-14a2-08c08351af41.mp3",
-          "duration": 7
-        },
-        {
-          "title": "LLM à diffusion : le piège caché du décodage parallèle",
-          "published": "2026-12-04",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM--diffusion--le-pige-cach-du-dcodage-parallle-e3th76o",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636440/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F48b125d9-86b3-cd52-6400-55ba7360446b.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Anthropic & Post-Quantique : migrer vite ou diversifier ?",
-          "published": "2026-12-04",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic--Post-Quantique--migrer-vite-ou-diversifier-e3th754",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130636388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F3a1c4b77-f03b-946f-a730-e628288e0ab2.mp3",
-          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-05",
-      "episode_count": 1389,
+      "episode_count": 1392,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,
@@ -3853,7 +3857,7 @@
         "L'Ours"
       ],
       "website": "https://dialogues-imaginaires.net/",
-      "rss": "https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5",
+      "rss": "https://dialogues-imaginaires.net/feed/",
       "youtube": null,
       "spotify": "https://open.spotify.com/show/0GsWrnmK4JalGP2TCcyy9Q",
       "apple_podcast": "https://podcasts.apple.com/fr/podcast/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/id1797567024?uo=4",
@@ -3863,49 +3867,49 @@
       "podcast_addict": "https://podcastaddict.com/podcast/dialogues-imaginaires-du-monde-merveilleux-de-la-cyber/5932799",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg",
       "author": "Patron De La Taverne",
-      "description": "Nous sommes ravis de pouvoir vous recevoir dans notre petit nid douillet, plein de plumes, de papillons, de miel et d’abeilles. Cet endroit préservé, cet Eden, ce havre de paix chatoyant et…",
-      "last_episode": "2026-06-26",
-      "last_episode_title": "DORAX",
-      "last_episode_url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax",
-      "last_episode_audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3",
-      "last_episode_duration": 31,
+      "description": "M'en fous !",
+      "last_episode": "2026-06-23",
+      "last_episode_title": "Épisode #5 – DORAX",
+      "last_episode_url": "https://dialogues-imaginaires.net/episode-5-dorax/",
+      "last_episode_audio": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3",
+      "last_episode_duration": 47,
       "episodes": [
         {
-          "title": "DORAX",
-          "published": "2026-06-26",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3",
-          "duration": 31
+          "title": "Épisode #5 – DORAX",
+          "published": "2026-06-23",
+          "url": "https://dialogues-imaginaires.net/episode-5-dorax/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3",
+          "duration": 47
         },
         {
-          "title": "La directrice NIVE 2",
-          "published": "2025-05-14",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/la-directrice-nive-2",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/68220139ca72734652210df6/media.mp3",
-          "duration": 22
+          "title": "Épisode #4 – La directrice NIV 2",
+          "published": "2025-05-12",
+          "url": "https://dialogues-imaginaires.net/episode-4-la-directrice-niv-2/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2025/05/EP04-final.mp3",
+          "duration": 33
         },
         {
-          "title": "Pentest (pas le truc porno, l’autre…)",
+          "title": "Épisode #03 – pentest (pas le truc porno, l’autre…)",
           "published": "2024-12-06",
           "url": "https://dialogues-imaginaires.net/episode-03-pentest-pas-le-truc-porno-lautre/",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/675317bac640aa434ca6495b/media.mp3",
-          "duration": 15
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2024/12/EP03-final.mp3",
+          "duration": 23
         },
         {
-          "title": "Le scan de porc et la notation cyber",
-          "published": "2024-02-24",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/episode-02-le-scan-de-porc-et-la-notation-cyber",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65cce4b749352e0016a3e318/media.mp3",
-          "duration": 11
+          "title": "Épisode #02 – le scan de porc et la notassion cyber",
+          "published": "2024-02-23",
+          "url": "https://dialogues-imaginaires.net/episode-02-le-scan-de-porc-et-la-notassion-cyber/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2024/02/S01E02-Scan-de-porc.mp3",
+          "duration": 14
         },
         {
-          "title": "Le Nhacker z’éthique",
-          "published": "2024-01-25",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/le-nhacker-zethique",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65b25e50c7999a001606c2a2/media.mp3",
-          "duration": 7
+          "title": "Épisode #01 – Le n’hacker z’éthique",
+          "published": "2024-01-24",
+          "url": "https://dialogues-imaginaires.net/episode-1-le-nhacker-zethique/",
+          "audio": "http://dialogues-imaginaires.net/wp-content/uploads/2024/01/nhacker-zhetique.mp3",
+          "duration": null
         }
       ],
       "frequency": "irregular",
@@ -3913,7 +3917,7 @@
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-05",
       "episode_count": 5,
-      "average_duration": 15,
+      "average_duration": 28,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -3923,21 +3927,10 @@
         "Spotify"
       ],
       "topics": [
-        "Cybersécurité",
-        "Histoire"
+        "Cybersécurité"
       ],
       "tags": [
-        "rpg",
-        "cyber",
-        "sécurité",
-        "parodie",
-        "histoire mp3",
-        "fantasy",
-        "Comedy",
-        "Comedy Interviews",
-        "Technology",
-        "Fiction",
-        "Comedy Fiction"
+        "Cybersécurité"
       ]
     },
     {
@@ -6453,12 +6446,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-04",
-      "last_episode_title": "OWASP AIUC1 Crosswalk to Agentic Top10 | Paper Breakdown",
-      "last_episode_url": "https://www.youtube.com/shorts/MhhC3PcYNuw",
+      "last_episode": "2026-12-05",
+      "last_episode_title": "OWASP AIUC1: Restricting Unsafe Tool Calls | CyberPodcast",
+      "last_episode_url": "https://www.youtube.com/shorts/AfrHNL2e1dQ",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "OWASP AIUC1: Restricting Unsafe Tool Calls | CyberPodcast",
+          "published": "2026-12-05",
+          "url": "https://www.youtube.com/shorts/AfrHNL2e1dQ",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "OWASP AIUC1 Crosswalk to Agentic Top10 | Paper Breakdown",
           "published": "2026-12-04",
@@ -6519,13 +6519,6 @@
           "title": "OWASP Agentic AI SecOps Framework Q3'25 | Paper Breakdown #15 | OWASP AI Security | CyberPodcast",
           "published": "2026-11-30",
           "url": "https://www.youtube.com/watch?v=ug3Un5OExGc",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "Agentic AI Security Gains Speed in 2026",
-          "published": "2026-11-29",
-          "url": "https://www.youtube.com/shorts/9rS74f1AA0A",
           "audio": null,
           "duration": null
         }
@@ -6964,7 +6957,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/les-chiens-de-garde/3588010",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg",
+      "image": "https://crypto.quebec/podcastgen/images/itunes_image.jpg",
       "author": "Crypto.Québec",
       "description": "Cedant Arma Tagae",
       "last_episode": "2025-07-15",
@@ -7050,7 +7043,7 @@
       "updated_at": "2026-12-05",
       "episode_count": 60,
       "average_duration": 35,
-      "status": "archived",
+      "status": "slow",
       "community_rating": 4.8,
       "community_rating_count": 5,
       "platform": "autre",
@@ -7064,7 +7057,7 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Cybersécurité"
+        "Arts"
       ]
     },
     {

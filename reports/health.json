@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T08:12:24.106693+00:00",
+  "generated_at": "2026-12-05T17:23:26.286089+00:00",
   "mode": "network",
-  "duration_seconds": 26.29,
+  "duration_seconds": 7.7,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130636945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F690c78a3-06af-1abc-9589-29adcce2b4be.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130734761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F9e7f2881-8c5e-149a-1865-24c019b1b148.mp3"
         }
       }
     },
@@ -712,15 +712,15 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5"
+          "url": "https://dialogues-imaginaires.net/feed/"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3"
+          "url": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
+          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
         },
         "audio": {
           "status": "unchecked",

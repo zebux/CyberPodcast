@@ -2455,11 +2455,31 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2026-12-05'
-  last_episode_title: 'Claude et les élections : que mesure le 0,2 % ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-et-les-lections--que-mesure-le-0-2-e3tk779
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130734761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F9e7f2881-8c5e-149a-1865-24c019b1b148.mp3
-  last_episode_duration: 8
+  last_episode_title: 'SurvAIval : quand un agent refuse de rendre ses accès'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SurvAIval--quand-un-agent-refuse-de-rendre-ses-accs-e3tk7m2
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130735234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fa340b15a-29b0-6ceb-ccf2-a0a212990566.mp3
+  last_episode_duration: 7
   episodes:
+  - title: 'SurvAIval : quand un agent refuse de rendre ses accès'
+    published: '2026-12-05'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SurvAIval--quand-un-agent-refuse-de-rendre-ses-accs-e3tk7m2
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fa340b15a-29b0-6ceb-ccf2-a0a212990566.mp3
+    duration: 7
+  - title: 'Anamnèse médicale : 11 minutes avec l''agent ou 3 avec le médecin ?'
+    published: '2026-12-05'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anamnse-mdicale--11-minutes-avec-lagent-ou-3-avec-le-mdecin-e3tk7js
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735164/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fe085bcb8-a5ea-365b-10ac-288ae06a48a0.mp3
+    duration: 7
+  - title: 'Solidigm : pourquoi l''usine US à 45 Md$ dépendait de la Chine'
+    published: '2026-12-05'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Solidigm--pourquoi-lusine-US--45-Md-dpendait-de-la-Chine-e3tk7tk
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fa22ffbef-1b85-5c84-c0bb-b7f874ddc7c2.mp3
+    duration: 8
+  - title: 'Données hospitalières : quel modèle économique après 2026 ?'
+    published: '2026-12-05'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Donnes-hospitalires--quel-modle-conomique-aprs-2026-e3tk7ii
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735122/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fd08623df-dbaa-8de6-0e8c-419ba73a51ff.mp3
+    duration: 7
   - title: 'Claude et les élections : que mesure le 0,2 % ?'
     published: '2026-12-05'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-et-les-lections--que-mesure-le-0-2-e3tk779
@@ -2490,32 +2510,12 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Docker-Sandboxes--quand-le-proxy-livre-vos-cls-API-e3tivke
     audio: https://anchor.fm/s/11065f6ec/podcast/play/130694222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fc815fd53-b8b4-bbd9-e980-fd93039a2e77.mp3
     duration: 7
-  - title: 'ShellBench : faut-il encore payer pour le harness d’un agent ?'
-    published: '2026-12-04'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ShellBench--faut-il-encore-payer-pour-le-harness-dun-agent-e3th7fe
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130636718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F0c55474d-47e4-0c95-8284-df1e89502490.mp3
-    duration: 7
-  - title: 'LLM-as-a-Judge : quand la réécriture masque l''erreur'
-    published: '2026-12-04'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM-as-a-Judge--quand-la-rcriture-masque-lerreur-e3th7dj
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130636659/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F674320ee-7b8c-4710-50f4-52279ed748df.mp3
-    duration: 8
-  - title: 'Emploi des juniors et OCDE : le piège du chiffre à 47 %'
-    published: '2026-12-04'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Emploi-des-juniors-et-OCDE--le-pige-du-chiffre--47-e3th7bp
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130636601/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F97ba4c9f-4c49-ae3b-bda0-9d0262946b3b.mp3
-    duration: 7
-  - title: 'Anthropic : 14 jours de pause peuvent-ils freiner la course ?'
-    published: '2026-12-04'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic--14-jours-de-pause-peuvent-ils-freiner-la-course-e3th79p
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130636537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F2fc690d4-e294-193e-c52a-08cf99f1c278.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-05'
-  episode_count: 1392
-  average_duration: 8
+  episode_count: 1396
+  average_duration: 7
   status: active
   community_rating: null
   community_rating_count: null
@@ -7370,7 +7370,7 @@ podcasts:
   rss: https://www.spreaker.com/show/6102064/episodes/feed
   youtube: https://www.youtube.com/playlist?list=PLJesql-aSfX4bg83Xuq_0QZs6MLSyklkq
   spotify: https://open.spotify.com/show/6xpiit8aJmwDHk1rKdxmri
-  apple_podcast: https://podcasts.apple.com/us/podcast/javascript-jabber/id496893300?uo=4
+  apple_podcast: https://podcasts.apple.com/us/podcast/javascript-jabber/id1237401284?uo=4
   linkedin: null
   deezer: null
   pocket_casts: null
@@ -7443,8 +7443,8 @@ podcasts:
   episode_count: 738
   average_duration: 69
   status: slow
-  community_rating: 4.4
-  community_rating_count: 233
+  community_rating: 3.6
+  community_rating_count: 65
   platform: Spreaker
   hosting_platform: Spreaker
   listening_platforms:

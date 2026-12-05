@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T17:36:40.174858+00:00",
+  "generated_at": "2026-12-05T00:25:16.504624+00:00",
   "mode": "network",
-  "duration_seconds": 8.05,
+  "duration_seconds": 8.72,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130636718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F0c55474d-47e4-0c95-8284-df1e89502490.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130694222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fc815fd53-b8b4-bbd9-e980-fd93039a2e77.mp3"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/442133.mp3"
+          "url": "https://track.podcastics.com/7830/442837.mp3"
         }
       }
     },
@@ -1663,7 +1663,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/570/free-threaded-python.mp3?v=2"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/571/hello-python-3.15-now-we-can-use-3.11.mp3?v=2"
         }
       }
     },

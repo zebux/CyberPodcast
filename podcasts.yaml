@@ -1696,13 +1696,9 @@ podcasts:
   - Pocket Casts
   topics:
   - Cloud
-  - AWS
-  - Azure
-  - DevOps
-  - Réseau
   tags:
-  - Azure
-  - AWS
+  - Cloud
+  - Infrastructure
 - id: heavy-strategies
   name: Heavy Strategy
   category:
@@ -2454,12 +2450,22 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-12-04'
-  last_episode_title: 'Docker Sandboxes : quand le proxy livre vos clés API'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Docker-Sandboxes--quand-le-proxy-livre-vos-cls-API-e3tivke
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130694222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fc815fd53-b8b4-bbd9-e980-fd93039a2e77.mp3
+  last_episode: '2026-12-05'
+  last_episode_title: 'ChatGPT à la ferme : le conseil agricole exige-t-il un expert ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT--la-ferme--le-conseil-agricole-exige-t-il-un-expert-e3th7mh
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130636945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F690c78a3-06af-1abc-9589-29adcce2b4be.mp3
   last_episode_duration: 7
   episodes:
+  - title: 'ChatGPT à la ferme : le conseil agricole exige-t-il un expert ?'
+    published: '2026-12-05'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT--la-ferme--le-conseil-agricole-exige-t-il-un-expert-e3th7mh
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130636945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F690c78a3-06af-1abc-9589-29adcce2b4be.mp3
+    duration: 7
+  - title: Tezuka, l'angle mort des IA
+    published: '2026-12-05'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tezuka--langle-mort-des-IA-e3q32m7
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/127027335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2Fda46b937-62fd-65fe-e72a-663ebf1e1c03.mp3
+    duration: 23
   - title: 'Docker Sandboxes : quand le proxy livre vos clés API'
     published: '2026-12-04'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Docker-Sandboxes--quand-le-proxy-livre-vos-cls-API-e3tivke
@@ -2500,22 +2506,12 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic--Post-Quantique--migrer-vite-ou-diversifier-e3th754
     audio: https://anchor.fm/s/11065f6ec/podcast/play/130636388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F3a1c4b77-f03b-946f-a730-e628288e0ab2.mp3
     duration: 8
-  - title: 'Robots chinois : la licence dépasse le châssis'
-    published: '2026-12-04'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Robots-chinois--la-licence-dpasse-le-chssis-e3th737
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130636327/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fc1205185-b85f-264a-1776-4ab8a828ffdd.mp3
-    duration: 7
-  - title: Papa, maman, la bonne et l'IA
-    published: '2026-12-04'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Papa--maman--la-bonne-et-lIA-e3q32hn
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/127027191/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2F77097e54-5909-0edc-b781-b6ca546f5e4e.mp3
-    duration: 23
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-05'
-  episode_count: 1387
-  average_duration: 7
+  episode_count: 1389
+  average_duration: 8
   status: active
   community_rating: null
   community_rating_count: null
@@ -3032,7 +3028,7 @@ podcasts:
   hosts:
   - L'Ours
   website: https://dialogues-imaginaires.net/
-  rss: https://dialogues-imaginaires.net/feed/
+  rss: https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5
   youtube: null
   spotify: https://open.spotify.com/show/0GsWrnmK4JalGP2TCcyy9Q
   apple_podcast: https://podcasts.apple.com/fr/podcast/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/id1797567024?uo=4
@@ -3042,57 +3038,68 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/dialogues-imaginaires-du-monde-merveilleux-de-la-cyber/5932799
   amazon_music: null
   castbox: null
-  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg
+  image: https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg
   author: Patron De La Taverne
-  description: M'en fous !
-  last_episode: '2026-06-23'
-  last_episode_title: 'Épisode #5 – DORAX'
-  last_episode_url: https://dialogues-imaginaires.net/episode-5-dorax/
-  last_episode_audio: https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3
-  last_episode_duration: 47
+  description: Nous sommes ravis de pouvoir vous recevoir dans notre petit nid douillet, plein de plumes, de papillons, de miel et d’abeilles. Cet endroit préservé, cet Eden, ce havre de paix chatoyant et…
+  last_episode: '2026-06-26'
+  last_episode_title: DORAX
+  last_episode_url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax
+  last_episode_audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3
+  last_episode_duration: 31
   episodes:
-  - title: 'Épisode #5 – DORAX'
-    published: '2026-06-23'
-    url: https://dialogues-imaginaires.net/episode-5-dorax/
-    audio: https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3
-    duration: 47
-  - title: 'Épisode #4 – La directrice NIV 2'
-    published: '2025-05-12'
-    url: https://dialogues-imaginaires.net/episode-4-la-directrice-niv-2/
-    audio: https://dialogues-imaginaires.net/wp-content/uploads/2025/05/EP04-final.mp3
-    duration: 33
-  - title: 'Épisode #03 – pentest (pas le truc porno, l’autre…)'
+  - title: DORAX
+    published: '2026-06-26'
+    url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax
+    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3
+    duration: 31
+  - title: La directrice NIVE 2
+    published: '2025-05-14'
+    url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/la-directrice-nive-2
+    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/68220139ca72734652210df6/media.mp3
+    duration: 22
+  - title: Pentest (pas le truc porno, l’autre…)
     published: '2024-12-06'
     url: https://dialogues-imaginaires.net/episode-03-pentest-pas-le-truc-porno-lautre/
-    audio: https://dialogues-imaginaires.net/wp-content/uploads/2024/12/EP03-final.mp3
-    duration: 23
-  - title: 'Épisode #02 – le scan de porc et la notassion cyber'
-    published: '2024-02-23'
-    url: https://dialogues-imaginaires.net/episode-02-le-scan-de-porc-et-la-notassion-cyber/
-    audio: https://dialogues-imaginaires.net/wp-content/uploads/2024/02/S01E02-Scan-de-porc.mp3
-    duration: 14
-  - title: 'Épisode #01 – Le n’hacker z’éthique'
-    published: '2024-01-24'
-    url: https://dialogues-imaginaires.net/episode-1-le-nhacker-zethique/
-    audio: http://dialogues-imaginaires.net/wp-content/uploads/2024/01/nhacker-zhetique.mp3
-    duration: null
+    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/675317bac640aa434ca6495b/media.mp3
+    duration: 15
+  - title: Le scan de porc et la notation cyber
+    published: '2024-02-24'
+    url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/episode-02-le-scan-de-porc-et-la-notation-cyber
+    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65cce4b749352e0016a3e318/media.mp3
+    duration: 11
+  - title: Le Nhacker z’éthique
+    published: '2024-01-25'
+    url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/le-nhacker-zethique
+    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65b25e50c7999a001606c2a2/media.mp3
+    duration: 7
   frequency: irregular
   frequency_days: 222
   first_seen: '2026-11-09'
   updated_at: '2026-12-05'
   episode_count: 5
-  average_duration: 28
+  average_duration: 15
   status: active
   community_rating: null
   community_rating_count: null
-  platform: autre
-  hosting_platform: null
+  platform: Acast
+  hosting_platform: Acast
   listening_platforms:
   - Spotify
   topics:
   - Cybersécurité
+  - Histoire
   tags:
-  - Cybersécurité
+  - rpg
+  - cyber
+  - sécurité
+  - parodie
+  - histoire mp3
+  - fantasy
+  - Comedy
+  - Comedy Interviews
+  - Technology
+  - Fiction
+  - Comedy Fiction
 - id: french-connection
   name: French Connection
   category:
@@ -5473,7 +5480,7 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/les-chiens-de-garde/3588010
   amazon_music: null
   castbox: null
-  image: https://crypto.quebec/podcastgen/images/itunes_image.jpg
+  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg
   author: Crypto.Québec
   description: Cedant Arma Tagae
   last_episode: '2025-07-15'
@@ -5538,7 +5545,7 @@ podcasts:
   updated_at: '2026-12-05'
   episode_count: 60
   average_duration: 35
-  status: slow
+  status: archived
   community_rating: 4.8
   community_rating_count: 5
   platform: autre
@@ -5550,7 +5557,7 @@ podcasts:
   topics:
   - Cybersécurité
   tags:
-  - Arts
+  - Cybersécurité
 - id: les-minutes-cyber
   name: Les Minutes Cyber
   category:
@@ -6130,7 +6137,7 @@ podcasts:
   - Guillaume Poggiaspalla
   website: https://techcafe.fr
   rss: https://feeds.audiomeans.fr/feed/d6ddb849-3100-43b2-91a5-93f54fe4c4b5.xml
-  youtube: https://youtu.be/OFe3LkRfXKQ
+  youtube: https://www.youtube.com/watch?v=W57mdsmmXE8
   spotify: https://open.spotify.com/show/1MidB71rbYIRDIrcej073j
   apple_podcast: https://podcasts.apple.com/us/podcast/tech-caf%C3%A9-tech-ia/id916491698?uo=4
   linkedin: null
@@ -6142,12 +6149,17 @@ podcasts:
   image: https://static.audiomeans.fr/img/podcast/6babef68-0aa0-4a2a-879a-97ff3bd55131.jpg
   author: Guillaume Vendé
   description: 'Tech Café : votre veille sur les nouvelles technologies chaque semaine'
-  last_episode: '2026-12-02'
-  last_episode_title: L'IA va-t-elle casser tous vos mots de passe ?
-  last_episode_url: https://techcafe.fr/lia-va-t-elle-casser-tous-vos-mots-de-passe/
-  last_episode_audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/a337a9c5-86bd-4d41-b3e3-dc12eea9f6c5.mp3?_=1796167468
-  last_episode_duration: 86
+  last_episode: '2026-12-05'
+  last_episode_title: Incroyables sciences et IA de la semaine
+  last_episode_url: https://podcasts.audiomeans.fr/tech-cafe-93f54fe4c4b5/incroyables-sciences-et-ia-de-la-semaine-a99caee7f4b1
+  last_episode_audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/8cf2a07a-b3b8-423f-968f-a99caee7f4b1.mp3?_=1796316483
+  last_episode_duration: 88
   episodes:
+  - title: Incroyables sciences et IA de la semaine
+    published: '2026-12-05'
+    url: https://podcasts.audiomeans.fr/tech-cafe-93f54fe4c4b5/incroyables-sciences-et-ia-de-la-semaine-a99caee7f4b1
+    audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/8cf2a07a-b3b8-423f-968f-a99caee7f4b1.mp3?_=1796316483
+    duration: 88
   - title: L'IA va-t-elle casser tous vos mots de passe ?
     published: '2026-12-02'
     url: https://techcafe.fr/lia-va-t-elle-casser-tous-vos-mots-de-passe/
@@ -6193,16 +6205,11 @@ podcasts:
     url: https://techcafe.fr/il-a-fait-le-plus-cozy-des-jeux-video/
     audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/2699207a-342f-4465-acae-9db9b45bb7e5.mp3?_=1793380286
     duration: 62
-  - title: L’IA n’a pas (encore) cassé internet
-    published: '2026-10-28'
-    url: https://techcafe.fr/lia-na-pas-encore-casse-internet/
-    audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/d572169a-59e8-4902-a0ca-740856bb0d49.mp3?_=1793141284
-    duration: 108
   frequency: weekly
   frequency_days: 4
   first_seen: '2026-11-09'
   updated_at: '2026-12-05'
-  episode_count: 564
+  episode_count: 565
   average_duration: 86
   status: active
   community_rating: 4.6

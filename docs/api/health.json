@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T04:09:43.114562+00:00",
+  "generated_at": "2026-12-06T13:49:59.653940+00:00",
   "mode": "network",
-  "duration_seconds": 9.48,
+  "duration_seconds": 10.76,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -191,7 +191,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://www.buzzsprout.com/3195/episodes/20211040-too-big-to-fire-jensen-s-return-and-the-myth-of-the-indispensable-founder.mp3"
+          "url": "https://www.buzzsprout.com/3195/episodes/20228836-the-super-bowl-of-cloud-grading-aws-re-invent-2026.mp3"
         }
       }
     },

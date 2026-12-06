@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:09:43.228978+00:00",
+  "generated_at": "2026-12-06T13:49:59.768524+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -886,12 +886,19 @@
       "image": "https://storage.buzzsprout.com/qy0q4u4tgdaume7dfehgpznhwhn0?.jpg",
       "author": "Massive Studios",
       "description": "The Enterprise AI Show explores the AI journey for Enterprise companies around the world. [formerly The Cloudcast] As the AI revolution moves from experimentation to execution, The Enterprise AI Show…",
-      "last_episode": "2026-12-02",
-      "last_episode_title": "Too Big to Fire? Jensen's Return and the Myth of the Indispensable Founder",
+      "last_episode": "2026-12-06",
+      "last_episode_title": "The Super Bowl of Cloud: Grading AWS re:Invent 2026",
       "last_episode_url": null,
-      "last_episode_audio": "https://www.buzzsprout.com/3195/episodes/20211040-too-big-to-fire-jensen-s-return-and-the-myth-of-the-indispensable-founder.mp3",
-      "last_episode_duration": 48,
+      "last_episode_audio": "https://www.buzzsprout.com/3195/episodes/20228836-the-super-bowl-of-cloud-grading-aws-re-invent-2026.mp3",
+      "last_episode_duration": 61,
       "episodes": [
+        {
+          "title": "The Super Bowl of Cloud: Grading AWS re:Invent 2026",
+          "published": "2026-12-06",
+          "url": null,
+          "audio": "https://www.buzzsprout.com/3195/episodes/20228836-the-super-bowl-of-cloud-grading-aws-re-invent-2026.mp3",
+          "duration": 61
+        },
         {
           "title": "Too Big to Fire? Jensen's Return and the Myth of the Indispensable Founder",
           "published": "2026-12-02",
@@ -954,21 +961,14 @@
           "url": null,
           "audio": "https://www.buzzsprout.com/3195/episodes/20067669-from-2-trillion-to-20-trillion-what-anthropic-has-to-become-beyond-claude.mp3",
           "duration": 26
-        },
-        {
-          "title": "AI & Cloud News - End of October 2026",
-          "published": "2026-11-01",
-          "url": null,
-          "audio": "https://www.buzzsprout.com/3195/episodes/20054329-ai-cloud-news-end-of-october-2026.mp3",
-          "duration": 42
         }
       ],
       "frequency": "weekly",
-      "frequency_days": 3,
+      "frequency_days": 4,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-06",
-      "episode_count": 1120,
-      "average_duration": 39,
+      "episode_count": 1121,
+      "average_duration": 41,
       "status": "active",
       "community_rating": 4.6,
       "community_rating_count": 151,
@@ -3198,7 +3198,7 @@
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-06",
-      "episode_count": 1396,
+      "episode_count": 1402,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -10010,7 +10010,7 @@
       ],
       "website": "https://www.latent.space/",
       "rss": "https://api.substack.com/feed/podcast/1084089.rss",
-      "youtube": "https://www.youtube.com/watch?v=fJ9ikum0zaA",
+      "youtube": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
       "spotify": "https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350",
       "linkedin": null,

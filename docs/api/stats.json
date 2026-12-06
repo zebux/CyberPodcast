@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T04:09:43.228978+00:00",
+  "generated_at": "2026-12-06T13:49:59.768524+00:00",
   "total": 86,
-  "total_episodes": 26139,
+  "total_episodes": 26146,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
@@ -159,5 +159,5 @@
     "Qualité logicielle": 1,
     "DevSecOps": 1
   },
-  "latest_episode": "2026-12-05"
+  "latest_episode": "2026-12-06"
 }

@@ -2454,67 +2454,67 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-12-05'
-  last_episode_title: 'SurvAIval : quand un agent refuse de rendre ses accès'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SurvAIval--quand-un-agent-refuse-de-rendre-ses-accs-e3tk7m2
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130735234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fa340b15a-29b0-6ceb-ccf2-a0a212990566.mp3
-  last_episode_duration: 7
+  last_episode: '2026-12-06'
+  last_episode_title: 'Tesla en Europe : conduite assistée, qui est responsable ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tesla-en-Europe--conduite-assiste--qui-est-responsable-e3tm2sf
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/130795855/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fd2534c89-8d1a-7015-e1fd-971569cba077.mp3
+  last_episode_duration: 8
   episodes:
+  - title: 'Tesla en Europe : conduite assistée, qui est responsable ?'
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tesla-en-Europe--conduite-assiste--qui-est-responsable-e3tm2sf
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130795855/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fd2534c89-8d1a-7015-e1fd-971569cba077.mp3
+    duration: 8
+  - title: 'DeepInfer : DeepSeek peut-il réduire le coût de sortie de CUDA ?'
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/DeepInfer--DeepSeek-peut-il-rduire-le-cot-de-sortie-de-CUDA-e3tlu87
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130791111/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F1cbfa612-80dc-a52e-d0dc-7348b3f87e92.mp3
+    duration: 7
+  - title: 'Doctolib et IA : le vrai choix derrière vos données à 30 jours'
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Doctolib-et-IA--le-vrai-choix-derrire-vos-donnes--30-jours-e3tk8bs
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735932/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F28b6fd82-aaa8-ea2f-b099-3ad375c287a5.mp3
+    duration: 8
+  - title: 'AI Act et deepfakes intimes : qui paie le coût des garde-fous ?'
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AI-Act-et-deepfakes-intimes--qui-paie-le-cot-des-garde-fous-e3tk87i
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735794/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F5012e68a-89c3-dcf6-d9fa-832347ecf5f2.mp3
+    duration: 8
+  - title: 'Amazon Ergo : le piège des 20 M$ pour les hébergeurs IA'
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Amazon-Ergo--le-pige-des-20-M-pour-les-hbergeurs-IA-e3tk860
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735744/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fbb573291-f349-8854-35a2-3b3a4ed0de0c.mp3
+    duration: 7
+  - title: 'Dépistage du cancer du sein : quand l’IA trie l’accès à l’IRM'
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Dpistage-du-cancer-du-sein--quand-lIA-trie-laccs--lIRM-e3tk83q
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735674/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Ffc5aef81-ecd3-d1c3-dbfe-21044acf93ba.mp3
+    duration: 7
+  - title: 'OpenAI vs Raw Story : extraire sans CMI ouvre-t-il l’accès au juge ?'
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-vs-Raw-Story--extraire-sans-CMI-ouvre-t-il-laccs-au-juge-e3tk81s
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735612/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F0e7edb84-edaa-4410-3252-1562271de510.mp3
+    duration: 7
+  - title: 'Justice et transcription IA : qui paie le coût de l''erreur ?'
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Justice-et-transcription-IA--qui-paie-le-cot-de-lerreur-e3tk7vg
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735536/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fc9d39099-a642-c686-aeef-185c734123ba.mp3
+    duration: 8
+  - title: Flaubert, l'angle mort des IA
+    published: '2026-12-06'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Flaubert--langle-mort-des-IA-e3q32p8
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/127027432/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2Fb55b9a1c-66b3-0b56-ed9d-45a6f1d2659a.mp3
+    duration: 33
   - title: 'SurvAIval : quand un agent refuse de rendre ses accès'
     published: '2026-12-05'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SurvAIval--quand-un-agent-refuse-de-rendre-ses-accs-e3tk7m2
     audio: https://anchor.fm/s/11065f6ec/podcast/play/130735234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fa340b15a-29b0-6ceb-ccf2-a0a212990566.mp3
     duration: 7
-  - title: 'Anamnèse médicale : 11 minutes avec l''agent ou 3 avec le médecin ?'
-    published: '2026-12-05'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anamnse-mdicale--11-minutes-avec-lagent-ou-3-avec-le-mdecin-e3tk7js
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735164/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fe085bcb8-a5ea-365b-10ac-288ae06a48a0.mp3
-    duration: 7
-  - title: 'Solidigm : pourquoi l''usine US à 45 Md$ dépendait de la Chine'
-    published: '2026-12-05'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Solidigm--pourquoi-lusine-US--45-Md-dpendait-de-la-Chine-e3tk7tk
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fa22ffbef-1b85-5c84-c0bb-b7f874ddc7c2.mp3
-    duration: 8
-  - title: 'Données hospitalières : quel modèle économique après 2026 ?'
-    published: '2026-12-05'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Donnes-hospitalires--quel-modle-conomique-aprs-2026-e3tk7ii
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130735122/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fd08623df-dbaa-8de6-0e8c-419ba73a51ff.mp3
-    duration: 7
-  - title: 'Claude et les élections : que mesure le 0,2 % ?'
-    published: '2026-12-05'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-et-les-lections--que-mesure-le-0-2-e3tk779
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130734761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F9e7f2881-8c5e-149a-1865-24c019b1b148.mp3
-    duration: 8
-  - title: 'Nvidia–Mellanox : l''antitrust peut-il retenir une techno ?'
-    published: '2026-12-05'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NvidiaMellanox--lantitrust-peut-il-retenir-une-techno-e3tk73c
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130734636/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F42533caa-aaf3-af1b-ce8c-4d70b265ce1b.mp3
-    duration: 8
-  - title: 'DR Tulu 2 (Ai2) : un faux web à 17 $ bat-il le vrai ?'
-    published: '2026-12-05'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/DR-Tulu-2-Ai2--un-faux-web--17--bat-il-le-vrai-e3tk71p
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130734585/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F90e11f2b-8737-56cc-eea1-387d852e60e7.mp3
-    duration: 7
-  - title: 'ChatGPT à la ferme : le conseil agricole exige-t-il un expert ?'
-    published: '2026-12-05'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT--la-ferme--le-conseil-agricole-exige-t-il-un-expert-e3th7mh
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130636945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F690c78a3-06af-1abc-9589-29adcce2b4be.mp3
-    duration: 7
-  - title: Tezuka, l'angle mort des IA
-    published: '2026-12-05'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tezuka--langle-mort-des-IA-e3q32m7
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/127027335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2Fda46b937-62fd-65fe-e72a-663ebf1e1c03.mp3
-    duration: 23
-  - title: 'Docker Sandboxes : quand le proxy livre vos clés API'
-    published: '2026-12-04'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Docker-Sandboxes--quand-le-proxy-livre-vos-cls-API-e3tivke
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/130694222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fc815fd53-b8b4-bbd9-e980-fd93039a2e77.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-06'
-  episode_count: 1402
+  episode_count: 1405
   average_duration: 7
   status: active
   community_rating: null
@@ -5074,12 +5074,17 @@ podcasts:
   image: https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj
   author: CyberPodcast
   description: CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.
-  last_episode: '2026-12-05'
-  last_episode_title: 'OWASP AIUC1: Restricting Unsafe Tool Calls | CyberPodcast'
-  last_episode_url: https://www.youtube.com/shorts/AfrHNL2e1dQ
+  last_episode: '2026-12-06'
+  last_episode_title: OWASP AIUC1 Crosswalk to Agentic Top10 | Paper Breakdown
+  last_episode_url: https://www.youtube.com/shorts/Q0N9R1SweZ8
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: OWASP AIUC1 Crosswalk to Agentic Top10 | Paper Breakdown
+    published: '2026-12-06'
+    url: https://www.youtube.com/shorts/Q0N9R1SweZ8
+    audio: null
+    duration: null
   - title: 'OWASP AIUC1: Restricting Unsafe Tool Calls | CyberPodcast'
     published: '2026-12-05'
     url: https://www.youtube.com/shorts/AfrHNL2e1dQ
@@ -5123,11 +5128,6 @@ podcasts:
   - title: 'AI Security Crisis: Why Traditional Risk Management Fails'
     published: '2026-11-30'
     url: https://www.youtube.com/shorts/r5SbVnhe_Ec
-    audio: null
-    duration: null
-  - title: 'OWASP Agentic AI SecOps Framework Q3''25 | Paper Breakdown #15 | OWASP AI Security | CyberPodcast'
-    published: '2026-11-30'
-    url: https://www.youtube.com/watch?v=ug3Un5OExGc
     audio: null
     duration: null
   frequency: daily
@@ -7370,7 +7370,7 @@ podcasts:
   rss: https://www.spreaker.com/show/6102064/episodes/feed
   youtube: https://www.youtube.com/playlist?list=PLJesql-aSfX4bg83Xuq_0QZs6MLSyklkq
   spotify: https://open.spotify.com/show/6xpiit8aJmwDHk1rKdxmri
-  apple_podcast: https://podcasts.apple.com/us/podcast/javascript-jabber/id1237401284?uo=4
+  apple_podcast: https://podcasts.apple.com/us/podcast/javascript-jabber/id496893300?uo=4
   linkedin: null
   deezer: null
   pocket_casts: null
@@ -7443,8 +7443,8 @@ podcasts:
   episode_count: 738
   average_duration: 69
   status: slow
-  community_rating: 3.6
-  community_rating_count: 65
+  community_rating: 4.4
+  community_rating_count: 233
   platform: Spreaker
   hosting_platform: Spreaker
   listening_platforms:
@@ -7874,7 +7874,7 @@ podcasts:
   - Alessio Fanelli
   website: https://www.latent.space/
   rss: https://api.substack.com/feed/podcast/1084089.rss
-  youtube: https://www.youtube.com/watch?v=KpqDOP3YoTo
+  youtube: https://www.youtube.com/watch?v=T0mZJjl_dsA
   spotify: https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t
   apple_podcast: https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350
   linkedin: null

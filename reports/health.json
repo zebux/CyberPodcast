@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T21:36:22.747018+00:00",
+  "generated_at": "2026-12-07T02:59:04.970666+00:00",
   "mode": "network",
-  "duration_seconds": 9.15,
+  "duration_seconds": 5.37,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -536,7 +536,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/af2b3a08-257f-4b06-a70d-767e1adce3d6.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/40aeec1d-dfeb-461f-86a6-e7062573d7b7.mp3"
         }
       }
     },
@@ -1847,7 +1847,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23329-d529-7187-b6a0-53461ed9b728/01a23329-d924-790d-8ad6-7ea6efa93fac.mp3"
+          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3"
         }
       }
     },

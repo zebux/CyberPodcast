@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:59:05.063924+00:00",
+  "generated_at": "2026-12-07T12:35:51.958186+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -539,12 +539,19 @@
       "image": "https://static.audiomeans.fr/img/podcast/6d33de64-9124-475c-9be7-b4a249107108.jpg",
       "author": "Expertime",
       "description": "Les Têtes Dans Le Cloud, un condensé de news tech fortement influencé par l'écosystème Microsoft et animé par des passionnés !",
-      "last_episode": "2026-11-30",
-      "last_episode_title": "L'IA COPIE Mes Faits Et Gestes ! (Nouveautés M365 Copilot)",
+      "last_episode": "2026-12-07",
+      "last_episode_title": "[EP.37] Copilot Studio Parle, Copilot créer des Dashboard Power BI & FinOps dans Foundry",
       "last_episode_url": null,
-      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/bdf5b8ef-622d-4fe9-a4c3-9cc6ba54ca65.mp3?_=1794473711",
-      "last_episode_duration": 25,
+      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/9c26aafc-9a09-473f-b1fd-246212dcde0e.mp3?_=1796309647",
+      "last_episode_duration": 70,
       "episodes": [
+        {
+          "title": "[EP.37] Copilot Studio Parle, Copilot créer des Dashboard Power BI & FinOps dans Foundry",
+          "published": "2026-12-07",
+          "url": null,
+          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/9c26aafc-9a09-473f-b1fd-246212dcde0e.mp3?_=1796309647",
+          "duration": 70
+        },
         {
           "title": "L'IA COPIE Mes Faits Et Gestes ! (Nouveautés M365 Copilot)",
           "published": "2026-11-30",
@@ -607,20 +614,13 @@
           "url": null,
           "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/c1f09f7d-aecc-4eb0-b897-6fce12a2f5c5.mp3?_=1784707238",
           "duration": 23
-        },
-        {
-          "title": "Copilot Studio signe la Fin de Power Automate avec cette Nouveauté",
-          "published": "2026-09-03",
-          "url": null,
-          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/732ee5ab-80ee-40db-842f-ac00958cba05.mp3?_=1784707766",
-          "duration": 25
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-07",
-      "episode_count": 226,
+      "episode_count": 227,
       "average_duration": 23,
       "status": "active",
       "community_rating": 4.6,
@@ -3117,12 +3117,26 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-06",
-      "last_episode_title": "Tesla en Europe : conduite assistée, qui est responsable ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tesla-en-Europe--conduite-assiste--qui-est-responsable-e3tm2sf",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/130795855/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fd2534c89-8d1a-7015-e1fd-971569cba077.mp3",
+      "last_episode": "2026-12-07",
+      "last_episode_title": "Audit d'IA et sondes internes : le piège des faux positifs",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Audit-dIA-et-sondes-internes--le-pige-des-faux-positifs-e3tm353",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/130796131/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F6ac3f72b-7071-077b-6a6d-2cfae78def6b.mp3",
       "last_episode_duration": 8,
       "episodes": [
+        {
+          "title": "Audit d'IA et sondes internes : le piège des faux positifs",
+          "published": "2026-12-07",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Audit-dIA-et-sondes-internes--le-pige-des-faux-positifs-e3tm353",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130796131/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F6ac3f72b-7071-077b-6a6d-2cfae78def6b.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Bernanos, l'angle mort des IA",
+          "published": "2026-12-07",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Bernanos--langle-mort-des-IA-e3q5bu7",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127102343/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Feb4ea543-1088-3f97-43de-e595e4575f2a.mp3",
+          "duration": 21
+        },
         {
           "title": "Tesla en Europe : conduite assistée, qui est responsable ?",
           "published": "2026-12-06",
@@ -3178,28 +3192,14 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Justice-et-transcription-IA--qui-paie-le-cot-de-lerreur-e3tk7vg",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130735536/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fc9d39099-a642-c686-aeef-185c734123ba.mp3",
           "duration": 8
-        },
-        {
-          "title": "Flaubert, l'angle mort des IA",
-          "published": "2026-12-06",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Flaubert--langle-mort-des-IA-e3q32p8",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127027432/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2Fb55b9a1c-66b3-0b56-ed9d-45a6f1d2659a.mp3",
-          "duration": 33
-        },
-        {
-          "title": "SurvAIval : quand un agent refuse de rendre ses accès",
-          "published": "2026-12-05",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SurvAIval--quand-un-agent-refuse-de-rendre-ses-accs-e3tk7m2",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/130735234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fa340b15a-29b0-6ceb-ccf2-a0a212990566.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-07",
-      "episode_count": 1405,
-      "average_duration": 7,
+      "episode_count": 1407,
+      "average_duration": 8,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -4818,7 +4818,16 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Cybersécurité"
+        "numérique",
+        "cyber",
+        "féminisme",
+        "hacking",
+        "digital",
+        "News",
+        "Tech News",
+        "Technology",
+        "Science",
+        "Social Sciences"
       ]
     },
     {
@@ -5585,12 +5594,19 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/60/ce/8f/60ce8f21-4939-c2af-6d81-7d86a460e5f2/mza_7503302632113938466.jpg/600x600bb.jpg",
       "author": "NoLimitSecu",
       "description": "Le podcast Francophone hebdomadaire dédié à la cybersécurité",
-      "last_episode": "2026-11-29",
-      "last_episode_title": "Triche dans les jeux vidéo",
-      "last_episode_url": "https://www.nolimitsecu.fr/triche-dans-les-jeux-video/",
-      "last_episode_audio": "https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-560-Triche-dans-les-jeux-video-et-cybersecurite.mp3",
-      "last_episode_duration": 5,
+      "last_episode": "2026-12-07",
+      "last_episode_title": "Réseaux Critiques",
+      "last_episode_url": "https://www.nolimitsecu.fr/reseaux-critiques/",
+      "last_episode_audio": "https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-561-Reseaux-critiques.mp3",
+      "last_episode_duration": 20,
       "episodes": [
+        {
+          "title": "Réseaux Critiques",
+          "published": "2026-12-07",
+          "url": "https://www.nolimitsecu.fr/reseaux-critiques/",
+          "audio": "https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-561-Reseaux-critiques.mp3",
+          "duration": 20
+        },
         {
           "title": "Triche dans les jeux vidéo",
           "published": "2026-11-29",
@@ -5653,13 +5669,6 @@
           "url": "https://www.nolimitsecu.fr/fuites-de-cles-privee/",
           "audio": "https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-552-Fuites-de-cles-privees.mp3",
           "duration": 5
-        },
-        {
-          "title": "Sécurité des ERP",
-          "published": "2026-09-27",
-          "url": "https://www.nolimitsecu.fr/securite-des-erp/",
-          "audio": "https://media.blubrry.com/3898091/www.nolimitsecu.fr/wp-content/uploads/NoLimitSecu-551-Securite-ERP.mp3",
-          "duration": 36
         }
       ],
       "frequency": "weekly",
@@ -5667,7 +5676,7 @@
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-07",
       "episode_count": 302,
-      "average_duration": 26,
+      "average_duration": 23,
       "status": "active",
       "community_rating": 4.8,
       "community_rating_count": 219,
@@ -8071,12 +8080,19 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "author": "Wes Bos",
       "description": "Full Stack Developers Wes Bos and Scott Tolinski dive deep into web development topics, explaining how they work and talking about their own experiences. They cover from JavaScript frameworks like…",
-      "last_episode": "2026-12-02",
-      "last_episode_title": "1060: You Can Build Literally Anything (Alchemy)",
-      "last_episode_url": "https://syntax.fm/1060",
-      "last_episode_audio": "https://traffic.megaphone.fm/FSI1013143483.mp3",
-      "last_episode_duration": 56,
+      "last_episode": "2026-12-07",
+      "last_episode_title": "1061: Did AI break ALL Crypto?",
+      "last_episode_url": "https://syntax.fm/1061",
+      "last_episode_audio": "https://traffic.megaphone.fm/FSI7160818238.mp3",
+      "last_episode_duration": 75,
       "episodes": [
+        {
+          "title": "1061: Did AI break ALL Crypto?",
+          "published": "2026-12-07",
+          "url": "https://syntax.fm/1061",
+          "audio": "https://traffic.megaphone.fm/FSI7160818238.mp3",
+          "duration": 75
+        },
         {
           "title": "1060: You Can Build Literally Anything (Alchemy)",
           "published": "2026-12-02",
@@ -8139,21 +8155,14 @@
           "url": "https://syntax.fm/1052",
           "audio": "https://traffic.megaphone.fm/FSI4626542802.mp3",
           "duration": 39
-        },
-        {
-          "title": "1051: Mourning the Death of Code",
-          "published": "2026-10-28",
-          "url": "https://syntax.fm/1051",
-          "audio": "https://traffic.megaphone.fm/FSI5922299313.mp3",
-          "duration": 58
         }
       ],
       "frequency": "weekly",
       "frequency_days": 5,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-07",
-      "episode_count": 1060,
-      "average_duration": 62,
+      "episode_count": 1061,
+      "average_duration": 69,
       "status": "active",
       "community_rating": 4.5,
       "community_rating_count": 72,
@@ -9357,7 +9366,7 @@
       "rss": "https://www.spreaker.com/show/6102064/episodes/feed",
       "youtube": "https://www.youtube.com/playlist?list=PLJesql-aSfX4bg83Xuq_0QZs6MLSyklkq",
       "spotify": "https://open.spotify.com/show/6xpiit8aJmwDHk1rKdxmri",
-      "apple_podcast": "https://podcasts.apple.com/us/podcast/javascript-jabber/id496893300?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/us/podcast/javascript-jabber/id1237401284?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": null,
@@ -9451,8 +9460,8 @@
       "episode_count": 738,
       "average_duration": 69,
       "status": "slow",
-      "community_rating": 4.4,
-      "community_rating_count": 233,
+      "community_rating": 3.6,
+      "community_rating_count": 65,
       "platform": "Spreaker",
       "hosting_platform": "Spreaker",
       "listening_platforms": [
@@ -10107,7 +10116,6 @@
         "YouTube"
       ],
       "topics": [
-        "IA",
         "LLM"
       ],
       "tags": [

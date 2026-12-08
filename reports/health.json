@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T02:45:03.417562+00:00",
+  "generated_at": "2026-12-08T13:50:46.091751+00:00",
   "mode": "network",
-  "duration_seconds": 8.91,
+  "duration_seconds": 12.11,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130867254/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F194d9afb-d4a2-952a-9b4a-5f52323679a1.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130867109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa9c45f65-6935-4d05-4b8a-798267860c1b.mp3"
         }
       }
     },
@@ -858,7 +858,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://tr.ausha.co/bjlgAI892Dzq/api.soundcast.io/v1/stitch/ausha.mp3?tags=C06E4408&keywords=episodeId:bjlgAI892Dzq,showId:7zMxQFOPzR9O&kw_applecategory=Technology&kw_showname=La+cybers%C3%A9curit%C3%A9+expliqu%C3%A9e+%C3%A0+ma+grand-m%C3%A8re&kw_episodeid=bjlgAI892Dzq&kw_podcastid=7zMxQFOPzR9O&kw_showrss=https%3A%2F%2Ffeed.ausha.co%2F7zMxQFOPzR9O&kw_language=fr&kw_position=preroll&apiKey=c1a94b3301c64853868548ac73233ca1&podcastUrl=https%3A%2F%2Faudio.ausha.co%2FbjlgAI892Dzq.mp3%3Ft%3D1795977602"
+          "url": "https://tr.ausha.co/bjlgAI892Dzq/api.soundcast.io/v1/stitch/ausha.mp3?tags=C06E4408&kw_applecategory=Technology&kw_episodeid=bjlgAI892Dzq&kw_language=fr&kw_podcastid=7zMxQFOPzR9O&kw_position=preroll&kw_showname=La+cybers%C3%A9curit%C3%A9+expliqu%C3%A9e+%C3%A0+ma+grand-m%C3%A8re&kw_showid=7zMxQFOPzR9O&kw_showrss=https%3A%2F%2Ffeed.ausha.co%2F7zMxQFOPzR9O&apiKey=c1a94b3301c64853868548ac73233ca1&podcastUrl=https%3A%2F%2Faudio.ausha.co%2FbjlgAI892Dzq.mp3%3Ft%3D1795977602"
         }
       }
     },
@@ -1494,15 +1494,15 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://feed.syntax.fm"
+          "url": "https://pinecast.com/feed/syntax"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "url": "https://storage.pinecast.net/podcasts/covers/cf7c8a7c-fab6-483b-8d3d-c52e6d40c11e/164697384432900a05abcfa7f56ca08bdf4a0c545ef8a.jpeg"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://traffic.megaphone.fm/FSI7160818238.mp3"
+          "url": "https://pinecast.com/listen/73e374ae-fa36-4d16-be72-76d70cadd4f6:e98496ee-d9f1-40f2-9a43-68e3973219fe.mp3?source=rss&ext=asset.mp3"
         }
       }
     },
@@ -1548,7 +1548,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/37e4175e/89567185.mp3"
+          "url": "https://media.transistor.fm/2bf28568/160ae0a4.mp3"
         }
       }
     },
@@ -1724,7 +1724,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://www.spreaker.com/show/6102064/episodes/feed"
+          "url": "https://javascriptjabber.com/feed"
         },
         "image": {
           "status": "unchecked",

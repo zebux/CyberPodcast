@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T02:45:03.519434+00:00",
+  "generated_at": "2026-12-08T13:50:46.214935+00:00",
   "total": 86,
-  "total_episodes": 26169,
+  "total_episodes": 25185,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
@@ -89,13 +89,13 @@
     "OSINT": 1,
     "Développement": 20,
     "Java": 1,
-    "JavaScript": 3,
     "Développement Web": 1,
     "C++": 1,
     ".NET": 1,
     "Python": 3,
     "Data": 2,
     "Go": 1,
+    "JavaScript": 2,
     "React": 1,
     "Angular": 1,
     "Machine Learning": 2,
@@ -145,13 +145,13 @@
     "OSINT": 1,
     "Développement": 20,
     "Java": 1,
-    "JavaScript": 3,
     "Développement Web": 1,
     "C++": 1,
     ".NET": 1,
     "Python": 3,
     "Data": 2,
     "Go": 1,
+    "JavaScript": 2,
     "React": 1,
     "Angular": 1,
     "Machine Learning": 2,
@@ -159,5 +159,5 @@
     "Qualité logicielle": 1,
     "DevSecOps": 1
   },
-  "latest_episode": "2026-12-07"
+  "latest_episode": "2026-12-08"
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T12:35:51.869258+00:00",
+  "generated_at": "2026-12-08T02:45:03.417562+00:00",
   "mode": "network",
-  "duration_seconds": 10.45,
+  "duration_seconds": 8.91,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130796131/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F6ac3f72b-7071-077b-6a6d-2cfae78def6b.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130867254/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F194d9afb-d4a2-952a-9b4a-5f52323679a1.mp3"
         }
       }
     },
@@ -1088,7 +1088,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes/PolySecure-0x371.m4a"
+          "url": "https://polysecure.ca/episodes/PolySecure-0x372.m4a"
         }
       }
     },
@@ -1594,7 +1594,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/0ff102b0/a38f0b23.mp3"
+          "url": "https://media.transistor.fm/95fd2116/b2520542.mp3"
         }
       }
     },

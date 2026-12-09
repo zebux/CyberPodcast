@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T00:29:02.030603+00:00",
+  "generated_at": "2026-12-09T11:51:55.602497+00:00",
   "mode": "network",
-  "duration_seconds": 7.09,
+  "duration_seconds": 14.09,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -191,7 +191,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://www.buzzsprout.com/3195/episodes/20228836-the-super-bowl-of-cloud-grading-aws-re-invent-2026.mp3"
+          "url": "https://www.buzzsprout.com/3195/episodes/20246214-keep-the-gpus-fed-the-hidden-complexity-of-ai-infrastructure-with-ron-pagani-jr.mp3"
         }
       }
     },
@@ -214,7 +214,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.blubrry.com/arresteddevops/content.blubrry.com/arresteddevops/arrested-devops-podcast-episode212.mp3"
+          "url": "https://media.blubrry.com/arresteddevops/content.blubrry.com/arresteddevops/arrested-devops-podcast-episode213.mp3"
         }
       }
     },
@@ -559,7 +559,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/11293f34-c6cf-4572-9a9f-5e5213d62ca2.mp3"
+          "url": "https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/040bed86-fa6b-4d55-beeb-0a8891042ef2.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130945238/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F1502126f-bce0-cb61-1d0d-ea75d23e22cb.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130945512/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F1618b420-a3ce-405f-cdae-0f0be40e0508.mp3"
         }
       }
     },
@@ -973,7 +973,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/80c8bc25-691f-465a-8780-740582ca5bb5.mp3?_=1794495193"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/618056b5-be5d-4334-b9b7-a7b3d99d7168.mp3?_=1792068615"
         }
       }
     },
@@ -1157,7 +1157,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/p0kMzUZ2aMAp.mp3?t=1796035070"
+          "url": "https://audio.ausha.co/DPG6wTzPk2Yp.mp3?t=1796812311"
         }
       }
     },
@@ -1387,7 +1387,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/6d409b97-430b-4404-98b2-2032a642184b.mp3?_=1796302817"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/1b1d24ba-a0ee-46b7-8ba2-19d409e54a3c.mp3?_=1796734829"
         }
       }
     },
@@ -1456,7 +1456,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/8cf2a07a-b3b8-423f-968f-a99caee7f4b1.mp3?_=1796316483"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/7c9b6fcc-e184-43f0-b144-c7d9b8ba4eea.mp3?_=1796773434"
         }
       }
     },

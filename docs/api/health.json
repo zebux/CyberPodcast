@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T01:59:42.853027+00:00",
+  "generated_at": "2026-12-10T16:23:54.300113+00:00",
   "mode": "network",
-  "duration_seconds": 9.25,
+  "duration_seconds": 9.4,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -122,7 +122,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/9c26aafc-9a09-473f-b1fd-246212dcde0e.mp3?_=1796309647"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/3c2feec7-c290-4d79-b947-0b5826cb2672.mp3?_=1794473753"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131010106/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fafdb2f64-840e-6380-75f0-ea20765f818a.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131033672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F4f043190-5dbb-fa75-7e09-c7c31313316f.mp3"
         }
       }
     },
@@ -1548,7 +1548,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/2bf28568/160ae0a4.mp3"
+          "url": "https://media.transistor.fm/8eaf8f30/86410b21.mp3"
         }
       }
     },
@@ -1617,7 +1617,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76752738/dotnetrocks_2031_squad_2_0.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76880449/dotnetrocks_2032_azure_durable_tasks.mp3"
         }
       }
     },
@@ -1824,7 +1824,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/1d32ae52/4ddda63f.mp3"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3"
         }
       }
     },

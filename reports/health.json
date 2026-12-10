@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T11:51:55.602497+00:00",
+  "generated_at": "2026-12-10T01:59:42.853027+00:00",
   "mode": "network",
-  "duration_seconds": 14.09,
+  "duration_seconds": 9.25,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/130945512/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F1618b420-a3ce-405f-cdae-0f0be40e0508.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131010106/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fafdb2f64-840e-6380-75f0-ea20765f818a.mp3"
         }
       }
     },
@@ -1479,7 +1479,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://redirect.zencastr.com/r/episode/6af467448c1a66c7f3b4d06d/size/143602708/audio-files/619e48a9649c44004c5a44e8/bc1af60a-04ab-4753-a485-fa7071078f99.mp3"
+          "url": "https://redirect.zencastr.com/r/episode/6b194383667d2f310e64425c/size/135224788/audio-files/619e48a9649c44004c5a44e8/2e48c529-37ec-48d6-b6ff-4bed49f2c5e7.mp3"
         }
       }
     },
@@ -1498,11 +1498,11 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "url": "https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://traffic.megaphone.fm/FSI7160818238.mp3"
+          "url": "https://traffic.megaphone.fm/FSI2754597738.mp3"
         }
       }
     },
@@ -1640,7 +1640,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/507/something-about-security.mp3"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/508/its-not-theft.mp3"
         }
       }
     },

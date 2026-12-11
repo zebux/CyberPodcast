@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T16:23:54.300113+00:00",
+  "generated_at": "2026-12-11T08:11:03.240023+00:00",
   "mode": "network",
-  "duration_seconds": 9.4,
+  "duration_seconds": 10.36,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -168,7 +168,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://traffic.libsyn.com/secure/e780d51f-f115-44a6-8252-aed9216bb521/KPOD273.mp3?dest-id=3486674"
+          "url": "https://traffic.libsyn.com/secure/e780d51f-f115-44a6-8252-aed9216bb521/KPOD_274_-_KPOD274_-_Brewlet_1.0.mp3?dest-id=3486674"
         }
       }
     },
@@ -237,7 +237,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/55bfa8be-68d4-4c4b-9941-ded266cf47ca.mp3"
+          "url": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/1a5f4cb9-ffdf-421a-9c20-bd154fa82ad9.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131033672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F4f043190-5dbb-fa75-7e09-c7c31313316f.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131089656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F51083aa6-698b-4b67-9357-ed274efe6a9b.mp3"
         }
       }
     },
@@ -628,7 +628,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/vVnwrIY5mlZj.mp3?t=1796222533"
+          "url": "https://audio.ausha.co/l2eKRClnX0V2.mp3?t=1796846493"
         }
       }
     },

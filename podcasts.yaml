@@ -84,7 +84,7 @@ podcasts:
   frequency: irregular
   frequency_days: 338
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 11
   average_duration: 59
   status: slow
@@ -186,7 +186,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 97
   average_duration: 16
   status: slow
@@ -276,7 +276,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 8
   average_duration: 12
   status: archived
@@ -378,7 +378,7 @@ podcasts:
   frequency: monthly
   frequency_days: 22
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 142
   average_duration: 21
   status: slow
@@ -485,7 +485,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 228
   average_duration: 23
   status: active
@@ -557,7 +557,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 61
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 5
   average_duration: 43
   status: active
@@ -599,12 +599,17 @@ podcasts:
   image: https://static.libsyn.com/p/assets/a/3/a/a/a3aa4f08236059f5e55e3c100dce7605/NewKPodRoboWhite-20240924-1zwoxpn1sl.png
   author: Kubernetes Podcast from Google
   description: A biweekly podcast focused on what's happening in the Kubernetes community We cover Kubernetes, cloud-native applications, and other developments in the…
-  last_episode: '2026-11-17'
-  last_episode_title: Pod Autoscaling and Resource Management, with Adrian Moisey and Jakub Pawełczak
-  last_episode_url: https://e780d51f-f115-44a6-8252-aed9216bb521.libsyn.com/pod-autoscaling-and-resource-management-with-adrian-moisey-and-jakub-paweczak
-  last_episode_audio: https://traffic.libsyn.com/secure/e780d51f-f115-44a6-8252-aed9216bb521/KPOD273.mp3?dest-id=3486674
-  last_episode_duration: 34
+  last_episode: '2026-12-11'
+  last_episode_title: Brewlet, with Bruno Borges
+  last_episode_url: https://e780d51f-f115-44a6-8252-aed9216bb521.libsyn.com/brewlet-with-bruno-borges
+  last_episode_audio: https://traffic.libsyn.com/secure/e780d51f-f115-44a6-8252-aed9216bb521/KPOD_274_-_KPOD274_-_Brewlet_1.0.mp3?dest-id=3486674
+  last_episode_duration: 47
   episodes:
+  - title: Brewlet, with Bruno Borges
+    published: '2026-12-11'
+    url: https://e780d51f-f115-44a6-8252-aed9216bb521.libsyn.com/brewlet-with-bruno-borges
+    audio: https://traffic.libsyn.com/secure/e780d51f-f115-44a6-8252-aed9216bb521/KPOD_274_-_KPOD274_-_Brewlet_1.0.mp3?dest-id=3486674
+    duration: 47
   - title: Pod Autoscaling and Resource Management, with Adrian Moisey and Jakub Pawełczak
     published: '2026-11-17'
     url: https://e780d51f-f115-44a6-8252-aed9216bb521.libsyn.com/pod-autoscaling-and-resource-management-with-adrian-moisey-and-jakub-paweczak
@@ -650,17 +655,12 @@ podcasts:
     url: https://e780d51f-f115-44a6-8252-aed9216bb521.libsyn.com/gke-turns-10-hackathon-with-amie-wei
     audio: https://traffic.libsyn.com/secure/e780d51f-f115-44a6-8252-aed9216bb521/KPOD265.mp3?dest-id=3486674
     duration: 17
-  - title: 'Kubernetes 1.35: Timbernetes, with Drew Hagen'
-    published: '2025-12-22'
-    url: https://e780d51f-f115-44a6-8252-aed9216bb521.libsyn.com/kubernetes-135-timbernetes-with-drew-hagen
-    audio: https://traffic.libsyn.com/secure/e780d51f-f115-44a6-8252-aed9216bb521/KPOD264.mp3?dest-id=3486674
-    duration: 29
   frequency: biweekly
   frequency_days: 16
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
-  episode_count: 273
-  average_duration: 34
+  updated_at: '2026-12-11'
+  episode_count: 274
+  average_duration: 36
   status: active
   community_rating: 4.8
   community_rating_count: 179
@@ -758,7 +758,7 @@ podcasts:
   frequency: weekly
   frequency_days: 3
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 1122
   average_duration: 42
   status: active
@@ -863,7 +863,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 214
   average_duration: 38
   status: active
@@ -907,12 +907,17 @@ podcasts:
   image: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/9/9b74150b-3553-49dc-8332-f89bbbba9f92/cover.jpg?v=1
   author: Software Defined Talk LLC
   description: A podcast about Enterprise Software and Cloud Computing that doesn't take itself too seriously.
-  last_episode: '2026-12-04'
-  last_episode_title: 'Episode 601: The Store Brand Model'
-  last_episode_url: https://www.softwaredefinedtalk.com/601
-  last_episode_audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/55bfa8be-68d4-4c4b-9941-ded266cf47ca.mp3
-  last_episode_duration: 62
+  last_episode: '2026-12-11'
+  last_episode_title: 'Episode 602: It''s the Outcome Machine'
+  last_episode_url: https://www.softwaredefinedtalk.com/602
+  last_episode_audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/1a5f4cb9-ffdf-421a-9c20-bd154fa82ad9.mp3
+  last_episode_duration: 66
   episodes:
+  - title: 'Episode 602: It''s the Outcome Machine'
+    published: '2026-12-11'
+    url: https://www.softwaredefinedtalk.com/602
+    audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/1a5f4cb9-ffdf-421a-9c20-bd154fa82ad9.mp3
+    duration: 66
   - title: 'Episode 601: The Store Brand Model'
     published: '2026-12-04'
     url: https://www.softwaredefinedtalk.com/601
@@ -958,16 +963,11 @@ podcasts:
     url: https://www.softwaredefinedtalk.com/593
     audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/2de6f331-e510-488e-84e8-15a092a8ed2b.mp3
     duration: 67
-  - title: 'Episode 592: Don''t Think for Me'
-    published: '2026-10-02'
-    url: https://www.softwaredefinedtalk.com/592
-    audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/1c464f88-a0b4-4906-9531-e4b63869ee0a.mp3
-    duration: 60
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
-  episode_count: 548
+  updated_at: '2026-12-11'
+  episode_count: 549
   average_duration: 61
   status: active
   community_rating: 4.7
@@ -1070,7 +1070,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 250
   average_duration: 59
   status: active
@@ -1171,7 +1171,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 682
   average_duration: 31
   status: active
@@ -1270,7 +1270,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 622
   average_duration: 32
   status: slow
@@ -1374,7 +1374,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 102
   average_duration: 22
   status: slow
@@ -1474,7 +1474,7 @@ podcasts:
   frequency: monthly
   frequency_days: 21
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 335
   average_duration: 35
   status: archived
@@ -1574,7 +1574,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 366
   average_duration: 43
   status: active
@@ -1681,7 +1681,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 250
   average_duration: 46
   status: active
@@ -1786,7 +1786,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 152
   average_duration: 38
   status: active
@@ -1893,7 +1893,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 77
   average_duration: 23
   status: archived
@@ -1998,7 +1998,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 300
   average_duration: 15
   status: archived
@@ -2103,7 +2103,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 151
   average_duration: 58
   status: slow
@@ -2147,12 +2147,17 @@ podcasts:
   image: http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg
   author: Late Night Linux
   description: Podcast britannique d'actualité Linux, open source et administration système.
-  last_episode: '2026-12-09'
-  last_episode_title: Ask The Hosts – Episode 43
-  last_episode_url: https://latenightlinux.com/ath43/
+  last_episode: '2026-12-10'
+  last_episode_title: '2.5 Admins 329: Drowning in CVEs'
+  last_episode_url: https://latenightlinux.com/2-5-admins-329/
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: '2.5 Admins 329: Drowning in CVEs'
+    published: '2026-12-10'
+    url: https://latenightlinux.com/2-5-admins-329/
+    audio: null
+    duration: null
   - title: Ask The Hosts – Episode 43
     published: '2026-12-09'
     url: https://latenightlinux.com/ath43/
@@ -2198,16 +2203,11 @@ podcasts:
     url: https://latenightlinux.com/late-night-linux-episode-413/
     audio: null
     duration: null
-  - title: Linux After Dark – Episode 135
-    published: '2026-11-20'
-    url: https://latenightlinux.com/linux-after-dark-episode-135/
-    audio: null
-    duration: null
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
-  episode_count: 1070
+  updated_at: '2026-12-11'
+  episode_count: 1071
   average_duration: null
   status: active
   community_rating: 4.6
@@ -2308,7 +2308,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 696
   average_duration: 80
   status: active
@@ -2410,7 +2410,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 517
   average_duration: 54
   status: active
@@ -2454,12 +2454,47 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-12-10'
-  last_episode_title: 'Agents IA et messages privés : le piège de l''entraînement'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-et-messages-privs--le-pige-de-lentranement-e3ttb48
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131033672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F4f043190-5dbb-fa75-7e09-c7c31313316f.mp3
+  last_episode: '2026-12-11'
+  last_episode_title: 'OpenAI en Californie : la fin du tarif au siège dans le public ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-en-Californie--la-fin-du-tarif-au-sige-dans-le-public-e3tv1po
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131089656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F51083aa6-698b-4b67-9357-ed274efe6a9b.mp3
   last_episode_duration: 7
   episodes:
+  - title: 'OpenAI en Californie : la fin du tarif au siège dans le public ?'
+    published: '2026-12-11'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-en-Californie--la-fin-du-tarif-au-sige-dans-le-public-e3tv1po
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131089656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F51083aa6-698b-4b67-9357-ed274efe6a9b.mp3
+    duration: 7
+  - title: 'Ramanujan : la lettre qui arriva à Cambridge'
+    published: '2026-12-11'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Ramanujan--la-lettre-qui-arriva--Cambridge-e3q5mv8
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/127113640/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Fec821057-6eb2-996d-90d5-747f1ec0feb9.mp3
+    duration: 16
+  - title: 'OpenAI & Anthropic : investir en cyber sans voir la preuve ?'
+    published: '2026-12-10'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--Anthropic--investir-en-cyber-sans-voir-la-preuve-e3tv238
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131089960/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F06cb8e55-6c6a-3864-660e-98c351b2412c.mp3
+    duration: 8
+  - title: 'Pipedream & Perplexity : qui garde les clés de vos agents ?'
+    published: '2026-12-10'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Pipedream--Perplexity--qui-garde-les-cls-de-vos-agents-e3tv1lq
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131089530/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fe2c4a9ac-7d21-192a-9a2e-86e8ef96f979.mp3
+    duration: 8
+  - title: 'RaDaR et maladies rares : +21,4 points, mais des erreurs plus sûres ?'
+    published: '2026-12-10'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/RaDaR-et-maladies-rares--21-4-points--mais-des-erreurs-plus-sres-e3tv17l
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131089077/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F45332e05-e7ed-2ca6-ff1e-f534dd975881.mp3
+    duration: 7
+  - title: 'Megaspeed & Nvidia : le piège des serveurs factices à 2,5 Md$'
+    published: '2026-12-10'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Megaspeed--Nvidia--le-pige-des-serveurs-factices--2-5-Md-e3tv15g
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131089008/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F74cb24ae-94fd-3344-fee7-8716a9833de8.mp3
+    duration: 7
+  - title: 'Horizon et Opus 5.5 : un agent IA peut-il créer sa demande ?'
+    published: '2026-12-10'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Horizon-et-Opus-5-5--un-agent-IA-peut-il-crer-sa-demande-e3tv12c
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131088908/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fb63a28c4-7021-c9a2-b205-1f6595c1d706.mp3
+    duration: 7
   - title: 'Agents IA et messages privés : le piège de l''entraînement'
     published: '2026-12-10'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-et-messages-privs--le-pige-de-lentranement-e3ttb48
@@ -2475,46 +2510,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CaRi-Heart-et-NHS--payer-une-prvention-modlise-e3ttajo
     audio: https://anchor.fm/s/11065f6ec/podcast/play/131033144/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Ffecc3a79-c76c-1784-6469-822746ada38e.mp3
     duration: 7
-  - title: 'Samsung rachète Modexus : 14,5 Md$ pour contrôler le froid ?'
-    published: '2026-12-10'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Samsung-rachte-Modexus--14-5-Md-pour-contrler-le-froid-e3ttah6
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131033062/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Ff69e050b-a8fd-4acd-ea9d-d2d1f28a53a0.mp3
-    duration: 8
-  - title: 'Crashtral (Mistral) : le piège des crash-tests simulés par IA'
-    published: '2026-12-10'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Crashtral-Mistral--le-pige-des-crash-tests-simuls-par-IA-e3tsk70
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131010208/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F7842582e-c183-cc58-4fa8-918361cbf3fe.mp3
-    duration: 7
-  - title: 'Heinrich Heine : le poète que les algorithmes ne peuvent pas calculer'
-    published: '2026-12-10'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Heinrich-Heine--le-pote-que-les-algorithmes-ne-peuvent-pas-calculer-e3q5ljq
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/127112250/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F64b62831-bc2e-8f40-948b-3a0308296152.mp3
-    duration: 26
-  - title: 'Agents IA et accessibilité : la question du contrôle'
-    published: '2026-12-09'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-et-accessibilit--la-question-du-contrle-e3tsk3q
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131010106/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fafdb2f64-840e-6380-75f0-ea20765f818a.mp3
-    duration: 7
-  - title: 'Grace Hopper : rendre le code lisible libère-t-il le pouvoir ?'
-    published: '2026-12-09'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Grace-Hopper--rendre-le-code-lisible-libre-t-il-le-pouvoir-e3tsk0b
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131009995/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fbb844500-72af-810e-008f-25ba0866f86f.mp3
-    duration: 7
-  - title: 'Hallucinations IA : l''angle mort du taux d''erreur moyen'
-    published: '2026-12-09'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Hallucinations-IA--langle-mort-du-taux-derreur-moyen-e3tsjt8
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131009896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fb1baad67-54e4-e872-1bfa-bc9d3a685388.mp3
-    duration: 7
-  - title: 'Deepfake à Vars : 6 voix, une fausse vidéo et un vote annulé'
-    published: '2026-12-09'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Deepfake--Vars--6-voix--une-fausse-vido-et-un-vote-annul-e3tsjq9
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131009801/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fcd8202ef-8cad-3b4e-98cc-d3f942cd203a.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
-  updated_at: '2026-12-10'
-  episode_count: 1441
+  updated_at: '2026-12-11'
+  episode_count: 1447
   average_duration: 7
   status: active
   community_rating: null
@@ -2598,7 +2598,7 @@ podcasts:
   frequency: monthly
   frequency_days: 21
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 7
   average_duration: 36
   status: slow
@@ -2630,7 +2630,7 @@ podcasts:
   - Fabrice De Paepe
   website: https://podcast.ausha.co/compliance-without-coma
   rss: https://feed.ausha.co/DEzWetYgJnD2
-  youtube: https://youtu.be/s9FmuI28vGc?si=cfcKIByuqW4toEnT
+  youtube: https://www.youtube.com/channel/UCd0NPBi7F6XdCmBUFUYRjXA
   spotify: https://open.spotify.com/show/73rT4qSCdNDq3fiambhIC1
   apple_podcast: https://podcasts.apple.com/fr/podcast/compliance-without-coma/id1809743806?uo=4
   linkedin: null
@@ -2642,12 +2642,17 @@ podcasts:
   image: https://image.ausha.co/hNH1ZYD9kDdqrWgFHAufGnZUjq7wpZN8gNVJdajQ_1400x1400.jpeg?t=1795087059
   author: Fabrice De Paepe
   description: 🔐 Normes. Risques. Gouvernance. Sans prise de tête. Bienvenue dans Compliance Without Coma®, le podcast qui parle de sécurité de l’information, de conformité, de risques et de normes… sans jargon et…
-  last_episode: '2026-12-04'
-  last_episode_title: Ton FOURNISSEUR t’a livré un CHEVAL DE TROIE ce matin | EP89
-  last_episode_url: https://podcast.ausha.co/compliance-without-coma/ton-fournisseur-t-a-livre-un-cheval-de-troie-ce-matin-ep89
-  last_episode_audio: https://audio.ausha.co/vVnwrIY5mlZj.mp3?t=1796222533
-  last_episode_duration: 10
+  last_episode: '2026-12-11'
+  last_episode_title: Dans les coulisse d'un comité ISO20000 avec Dominick Boutet | EP90
+  last_episode_url: https://podcast.ausha.co/compliance-without-coma/dans-les-coulisse-d-un-comite-iso20000-avec-dominick-boutet-ep90
+  last_episode_audio: https://audio.ausha.co/l2eKRClnX0V2.mp3?t=1796846493
+  last_episode_duration: 83
   episodes:
+  - title: Dans les coulisse d'un comité ISO20000 avec Dominick Boutet | EP90
+    published: '2026-12-11'
+    url: https://podcast.ausha.co/compliance-without-coma/dans-les-coulisse-d-un-comite-iso20000-avec-dominick-boutet-ep90
+    audio: https://audio.ausha.co/l2eKRClnX0V2.mp3?t=1796846493
+    duration: 83
   - title: Ton FOURNISSEUR t’a livré un CHEVAL DE TROIE ce matin | EP89
     published: '2026-12-04'
     url: https://podcast.ausha.co/compliance-without-coma/ton-fournisseur-t-a-livre-un-cheval-de-troie-ce-matin-ep89
@@ -2693,16 +2698,11 @@ podcasts:
     url: https://podcast.ausha.co/compliance-without-coma/le-rssi-veut-garder-tous-les-logs-le-dpo-veut-tout-effacer-ep81
     audio: https://audio.ausha.co/xArKZIk03jWr.mp3?t=1791435770
     duration: 9
-  - title: Les trois petits cochons avaient-ils un bon SMSI (ISO 27001) ? | EP80
-    published: '2026-10-02'
-    url: https://podcast.ausha.co/compliance-without-coma/les-trois-petits-cochons-avaient-ils-un-bon-smsi-iso-27001-ep80
-    audio: https://audio.ausha.co/9GAmNSN8xXVW.mp3?t=1790795342
-    duration: 8
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
-  episode_count: 90
+  updated_at: '2026-12-11'
+  episode_count: 91
   average_duration: 10
   status: active
   community_rating: null
@@ -2804,7 +2804,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 10
   average_duration: 90
   status: slow
@@ -2901,7 +2901,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 63
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 77
   average_duration: 37
   status: active
@@ -3001,7 +3001,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 49
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 52
   average_duration: 35
   status: active
@@ -3079,7 +3079,7 @@ podcasts:
   frequency: irregular
   frequency_days: 222
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 5
   average_duration: 28
   status: active
@@ -3174,7 +3174,7 @@ podcasts:
   frequency: weekly
   frequency_days: 10
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 300
   average_duration: null
   status: active
@@ -3274,7 +3274,7 @@ podcasts:
   frequency: monthly
   frequency_days: 36
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 58
   average_duration: 53
   status: active
@@ -3372,7 +3372,7 @@ podcasts:
   frequency: weekly
   frequency_days: 9
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 51
   average_duration: 82
   status: slow
@@ -3469,7 +3469,7 @@ podcasts:
   frequency: monthly
   frequency_days: 23
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 23
   average_duration: 22
   status: active
@@ -3567,7 +3567,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 63
   average_duration: 26
   status: active
@@ -3667,12 +3667,12 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 86
   average_duration: 30
   status: active
   community_rating: 4.8
-  community_rating_count: 31
+  community_rating_count: 32
   platform: Ausha
   hosting_platform: Ausha
   listening_platforms:
@@ -3770,7 +3770,7 @@ podcasts:
   frequency: irregular
   frequency_days: 124
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 13
   average_duration: 37
   status: active
@@ -3876,7 +3876,7 @@ podcasts:
   frequency: monthly
   frequency_days: 22
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 123
   average_duration: 17
   status: archived
@@ -3975,7 +3975,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 20
   average_duration: 63
   status: slow
@@ -4067,7 +4067,7 @@ podcasts:
   frequency: monthly
   frequency_days: 30
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 9
   average_duration: 4
   status: slow
@@ -4166,7 +4166,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 139
   average_duration: 41
   status: active
@@ -4260,7 +4260,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 4
   average_duration: 27
   status: active
@@ -4361,7 +4361,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 51
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 16
   average_duration: 55
   status: active
@@ -4461,7 +4461,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 302
   average_duration: 23
   status: active
@@ -4559,7 +4559,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 26
   average_duration: 37
   status: slow
@@ -4662,7 +4662,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 882
   average_duration: 49
   status: active
@@ -4764,7 +4764,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 20
   average_duration: 32
   status: active
@@ -4872,7 +4872,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 823
   average_duration: 13
   status: active
@@ -4972,7 +4972,7 @@ podcasts:
   frequency: weekly
   frequency_days: 6
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 194
   average_duration: 36
   status: active
@@ -5035,7 +5035,7 @@ podcasts:
   frequency: null
   frequency_days: null
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 2
   average_duration: null
   status: archived
@@ -5133,7 +5133,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-10'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 15
   average_duration: null
   status: active
@@ -5231,7 +5231,7 @@ podcasts:
   frequency: monthly
   frequency_days: 41
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 21
   average_duration: 12
   status: slow
@@ -5328,7 +5328,7 @@ podcasts:
   frequency: quarterly
   frequency_days: 100
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 15
   average_duration: 64
   status: archived
@@ -5440,7 +5440,7 @@ podcasts:
   frequency: null
   frequency_days: null
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 100
   average_duration: null
   status: archived
@@ -5535,7 +5535,7 @@ podcasts:
   frequency: monthly
   frequency_days: 44
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 60
   average_duration: 35
   status: slow
@@ -5607,7 +5607,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 5
   average_duration: 33
   status: archived
@@ -5701,7 +5701,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 7
   average_duration: 32
   status: archived
@@ -5792,7 +5792,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 71
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 8
   average_duration: 45
   status: archived
@@ -5892,7 +5892,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 770
   average_duration: 61
   status: active
@@ -5998,7 +5998,7 @@ podcasts:
   frequency: monthly
   frequency_days: 32
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 364
   average_duration: 71
   status: active
@@ -6095,7 +6095,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 18
   average_duration: 65
   status: slow
@@ -6201,7 +6201,7 @@ podcasts:
   frequency: weekly
   frequency_days: 4
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 566
   average_duration: 86
   status: active
@@ -6314,7 +6314,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 110
   average_duration: 86
   status: active
@@ -6423,7 +6423,7 @@ podcasts:
   frequency: weekly
   frequency_days: 5
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 1062
   average_duration: 62
   status: active
@@ -6524,7 +6524,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 242
   average_duration: 5
   status: archived
@@ -6625,7 +6625,7 @@ podcasts:
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 104
   average_duration: 53
   status: active
@@ -6727,7 +6727,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 1023
   average_duration: 107
   status: active
@@ -6834,7 +6834,7 @@ podcasts:
   frequency: monthly
   frequency_days: 28
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 413
   average_duration: 63
   status: active
@@ -6935,7 +6935,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 2026
   average_duration: 57
   status: active
@@ -7033,7 +7033,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 508
   average_duration: 33
   status: active
@@ -7130,7 +7130,7 @@ podcasts:
   frequency: weekly
   frequency_days: 10
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 570
   average_duration: 65
   status: active
@@ -7227,7 +7227,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 322
   average_duration: 58
   status: active
@@ -7334,7 +7334,7 @@ podcasts:
   frequency: weekly
   frequency_days: 9
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 347
   average_duration: 66
   status: slow
@@ -7439,7 +7439,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 738
   average_duration: 69
   status: slow
@@ -7538,7 +7538,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 123
   average_duration: 58
   status: archived
@@ -7639,7 +7639,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 309
   average_duration: 53
   status: active
@@ -7737,7 +7737,7 @@ podcasts:
   frequency: weekly
   frequency_days: 10
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 82
   average_duration: 60
   status: active
@@ -7838,7 +7838,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 386
   average_duration: 47
   status: active
@@ -7945,7 +7945,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 312
   average_duration: 83
   status: active
@@ -8043,7 +8043,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 806
   average_duration: 58
   status: active
@@ -8147,7 +8147,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 13
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 521
   average_duration: 54
   status: active
@@ -8248,7 +8248,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 296
   average_duration: 47
   status: archived
@@ -8358,7 +8358,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 541
   average_duration: 33
   status: active
@@ -8467,7 +8467,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 236
   average_duration: 55
   status: active
@@ -8584,7 +8584,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-10'
+  updated_at: '2026-12-11'
   episode_count: 136
   average_duration: 70
   status: slow

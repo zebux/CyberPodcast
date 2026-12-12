@@ -63,14 +63,26 @@
       <p class="lead">Une sélection chronologique des épisodes les plus récents publiés dans les flux RSS référencés, tous podcasts confondus.</p>
     </header>
     <div class="episode-filters" aria-label="Filtres des épisodes">
-      <select id="episode-topic" aria-label="Filtrer les épisodes par sujet ou catégorie"><option value="">Tous les sujets</option><option value=".NET">.NET (2)</option><option value="Administration système">Administration système (8)</option><option value="Architecture">Architecture (9)</option><option value="AWS">AWS (1)</option><option value="Azure">Azure (4)</option><option value="C++">C++ (1)</option><option value="Carrière">Carrière (6)</option><option value="Cloud">Cloud (23)</option><option value="CNCF">CNCF (1)</option><option value="Cybersécurité" selected>Cybersécurité (30)</option><option value="Data">Data (1)</option><option value="DevOps">DevOps (10)</option><option value="DFIR">DFIR (6)</option><option value="Développement">Développement (22)</option><option value="Développement Web">Développement Web (4)</option><option value="GRC">GRC (2)</option><option value="IA">IA (31)</option><option value="Infrastructure">Infrastructure (2)</option><option value="Intelligence Artificielle">Intelligence Artificielle (2)</option><option value="JavaScript">JavaScript (4)</option><option value="Kubernetes">Kubernetes (3)</option><option value="Linux">Linux (10)</option><option value="LLM">LLM (13)</option><option value="Machine Learning">Machine Learning (2)</option><option value="Malware">Malware (2)</option><option value="Open Source">Open Source (8)</option><option value="Pentest">Pentest (10)</option><option value="Python">Python (4)</option><option value="Red Team">Red Team (10)</option><option value="Réseau">Réseau (2)</option><option value="Tech">Tech (13)</option></select>
-      <select id="episode-language" aria-label="Filtrer les épisodes par langue"><option value="">Toutes les langues</option><option value="en">Anglais (61)</option><option value="fr" selected>Français (39)</option></select>
+      <select id="episode-topic" aria-label="Filtrer les épisodes par sujet ou catégorie"><option value="">Tous les sujets</option><option value=".NET">.NET (2)</option><option value="Administration système">Administration système (9)</option><option value="Architecture">Architecture (9)</option><option value="Azure">Azure (2)</option><option value="C++">C++ (1)</option><option value="Carrière">Carrière (6)</option><option value="Cloud">Cloud (23)</option><option value="CNCF">CNCF (1)</option><option value="Cybersécurité" selected>Cybersécurité (28)</option><option value="Data">Data (2)</option><option value="DevOps">DevOps (8)</option><option value="DFIR">DFIR (5)</option><option value="Développement">Développement (23)</option><option value="Développement Web">Développement Web (4)</option><option value="GRC">GRC (2)</option><option value="IA">IA (36)</option><option value="Infrastructure">Infrastructure (3)</option><option value="Intelligence Artificielle">Intelligence Artificielle (2)</option><option value="Kubernetes">Kubernetes (3)</option><option value="Linux">Linux (10)</option><option value="LLM">LLM (13)</option><option value="Machine Learning">Machine Learning (2)</option><option value="Malware">Malware (2)</option><option value="Open Source">Open Source (10)</option><option value="Pentest">Pentest (10)</option><option value="Python">Python (6)</option><option value="Red Team">Red Team (10)</option><option value="Réseau">Réseau (2)</option><option value="Tech">Tech (13)</option></select>
+      <select id="episode-language" aria-label="Filtrer les épisodes par langue"><option value="">Toutes les langues</option><option value="en">Anglais (64)</option><option value="fr" selected>Français (36)</option></select>
     </div>
     <section class="panel">
-      <div class="panel-head"><h2>À écouter maintenant</h2><span class="muted" id="episode-count">20 épisodes</span></div>
+      <div class="panel-head"><h2>À écouter maintenant</h2><span class="muted" id="episode-count">18 épisodes</span></div>
       <ol class="episode-list episode-feed" id="episode-list">
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|Kubernetes|DevOps|Carrière" data-language="en">
+      <li class="episode episode-feed-item" hidden data-topics="Python|IA" data-language="en">
         <span class="episode-rank">01</span>
+        <a class="episode-cover" href="podcast/talk-python.html"><div class="mini-cover"><img src="https://cdn-podcast.talkpython.fm/static/img/talk-python-3000.jpg" alt="Pochette de Talk Python To Me" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python" target="_blank" rel="noopener noreferrer">#572: Stario - Real-Time Hypermedia Apps in Python</a></h3>
+          <a class="episode-podcast" href="podcast/talk-python.html">Talk Python To Me</a>
+          <div class="chips"><a class="chip" href="/?topic=Python">Python</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/572/stario-real-time-hypermedia-apps-in-python.mp3?v=2"></audio>
+        </div>
+        <span class="episode-duration">63 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|Kubernetes|DevOps|Carrière" data-language="en">
+        <span class="episode-rank">02</span>
         <a class="episode-cover" href="podcast/software-defined-talk.html"><div class="mini-cover"><img src="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/9/9b74150b-3553-49dc-8332-f89bbbba9f92/cover.jpg?v=1" alt="Pochette de Software Defined Talk" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">11/12/2026</span>
@@ -81,8 +93,56 @@
         </div>
         <span class="episode-duration">66 min</span>
       </li>
+      <li class="episode episode-feed-item" hidden data-topics="Open Source|Développement|Python|Data" data-language="en">
+        <span class="episode-rank">03</span>
+        <a class="episode-cover" href="podcast/real-python.html"><div class="mini-cover"><img src="https://files.realpython.com/media/real-python-logo-square.28474fda9228.png" alt="Pochette de Real Python Podcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://realpython.com/podcasts/rpp/322/" target="_blank" rel="noopener noreferrer">Setting Up Python Projects for Agentic Coding and Refactoring</a></h3>
+          <a class="episode-podcast" href="podcast/real-python.html">Real Python Podcast</a>
+          <div class="chips"><a class="chip" href="/?topic=Open%20Source">Open Source</a><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=Python">Python</a><span class="chip chip-more" title="Open Source, Développement, Python, Data">+1</span></div>
+          <audio class="episode-audio" controls preload="none" src="https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E322_02_PyCoders.c8214920bed8.mp3"></audio>
+        </div>
+        <span class="episode-duration">53 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|Réseau|Infrastructure" data-language="en">
+        <span class="episode-rank">04</span>
+        <a class="episode-cover" href="podcast/packet-pushers.html"><div class="mini-cover"><img src="https://static.feedpress.com/logo/packetpushersweeklypodcast-653bc236a0040.png" alt="Pochette de Packet Pushers" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://packetpushers.net/podcasts/heavy-networking/hn854-how-hpe-networking-is-extending-agentic-ai-across-its-portfolio-sponsored/" target="_blank" rel="noopener noreferrer">HN854: How HPE Networking Is Extending Agentic AI Across Its Portfolio (Sponsored)</a></h3>
+          <a class="episode-podcast" href="podcast/packet-pushers.html">Packet Pushers</a>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=R%C3%A9seau">Réseau</a><a class="chip" href="/?topic=Infrastructure">Infrastructure</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://feeds.packetpushers.net/link/12486/17568685/HN854.mp3"></audio>
+        </div>
+        <span class="episode-duration">50 min</span>
+      </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">02</span>
+        <span class="episode-rank">05</span>
+        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/TeamCity-CVE-2026-136858--faut-il-reconstruire-vos-builds-e3u1klp" target="_blank" rel="noopener noreferrer">TeamCity (CVE-2026-136858) : faut-il reconstruire vos builds ?</a></h3>
+          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131174521/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Ff701fbfd-3c9f-000e-2887-34108c03dbbb.mp3"></audio>
+        </div>
+        <span class="episode-duration">8 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
+        <span class="episode-rank">06</span>
+        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Scores-de-toxicit--quand-loutil-de-mesure-drive-e3tv20f" target="_blank" rel="noopener noreferrer">Scores de toxicité : quand l&#x27;outil de mesure dérive</a></h3>
+          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131089871/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F76589db0-6d0c-39bc-ee3a-f8fac178152a.mp3"></audio>
+        </div>
+        <span class="episode-duration">7 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
+        <span class="episode-rank">07</span>
         <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">11/12/2026</span>
@@ -94,7 +154,19 @@
         <span class="episode-duration">16 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">03</span>
+        <span class="episode-rank">08</span>
+        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenRouter--pourquoi-le-mme-modle-varie-de-1--17-en-prix-e3tv69g" target="_blank" rel="noopener noreferrer">OpenRouter : pourquoi le même modèle varie de 1 à 17 en prix</a></h3>
+          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131094256/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fd0e54336-49e9-ca25-81d7-b75c0c442518.mp3"></audio>
+        </div>
+        <span class="episode-duration">7 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
+        <span class="episode-rank">09</span>
         <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">11/12/2026</span>
@@ -105,8 +177,68 @@
         </div>
         <span class="episode-duration">7 min</span>
       </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
+        <span class="episode-rank">10</span>
+        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Neuralese--que-cache-lalerte-de-Microsoft-sur-les-agents-e3u1kom" target="_blank" rel="noopener noreferrer">Neuralese : que cache l&#x27;alerte de Microsoft sur les agents ?</a></h3>
+          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131174614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F15ce4f24-e025-bb77-0662-a9a9d299ef8e.mp3"></audio>
+        </div>
+        <span class="episode-duration">8 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
+        <span class="episode-rank">11</span>
+        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Nano-Banana-3-vs-Images-2-6--limage-ou-les-calques-e3tv6bv" target="_blank" rel="noopener noreferrer">Nano Banana 3 vs Images 2.6 : l&#x27;image ou les calques ?</a></h3>
+          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131094335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F946bf383-4acc-aeae-2e12-2dc8893c5354.mp3"></audio>
+        </div>
+        <span class="episode-duration">7 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
+        <span class="episode-rank">12</span>
+        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA--lcole--qui-paie-la-preuve-et-le-droit-de-retrait-e3u1kra" target="_blank" rel="noopener noreferrer">IA à l’école : qui paie la preuve et le droit de retrait ?</a></h3>
+          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131174698/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F2ad6ab43-b472-4908-9698-60a572612c55.mp3"></audio>
+        </div>
+        <span class="episode-duration">7 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
+        <span class="episode-rank">13</span>
+        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/HypAIRion-sur-Mirage-2000--quand-lIA-trace-la-route-e3tv9ts" target="_blank" rel="noopener noreferrer">HypAIRion sur Mirage 2000 : quand l’IA trace la route</a></h3>
+          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131097980/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F863f22e6-5c85-04b2-743d-8202498c079b.mp3"></audio>
+        </div>
+        <span class="episode-duration">7 min</span>
+      </li>
+      <li class="episode episode-feed-item" hidden data-topics="Linux|Open Source|Administration système" data-language="en">
+        <span class="episode-rank">14</span>
+        <a class="episode-cover" href="podcast/late-night-linux.html"><div class="mini-cover"><img src="http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg" alt="Pochette de Late Night Linux" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://latenightlinux.com/hcs71/" target="_blank" rel="noopener noreferrer">Hybrid Cloud Show – Episode 71</a></h3>
+          <a class="episode-podcast" href="podcast/late-night-linux.html">Late Night Linux</a>
+          <div class="chips"><a class="chip" href="/?topic=Linux">Linux</a><a class="chip" href="/?topic=Open%20Source">Open Source</a><a class="chip" href="/?topic=Administration%20syst%C3%A8me">Administration système</a></div>
+
+        </div>
+        <span class="episode-duration">—</span>
+      </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|Kubernetes|CNCF" data-language="en">
-        <span class="episode-rank">04</span>
+        <span class="episode-rank">15</span>
         <a class="episode-cover" href="podcast/kubernetes-podcast.html"><div class="mini-cover"><img src="https://static.libsyn.com/p/assets/a/3/a/a/a3aa4f08236059f5e55e3c100dce7605/NewKPodRoboWhite-20240924-1zwoxpn1sl.png" alt="Pochette de Kubernetes Podcast from Google" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">11/12/2026</span>
@@ -117,8 +249,20 @@
         </div>
         <span class="episode-duration">47 min</span>
       </li>
+      <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
+        <span class="episode-rank">16</span>
+        <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+        <div class="episode-feed-body">
+          <span class="episode-date">11/12/2026</span>
+          <h3><a href="https://www.youtube.com/shorts/a8E82ShEU8k" target="_blank" rel="noopener noreferrer">AI Agents &amp; Tool Misuse in Cloud Security</a></h3>
+          <a class="episode-podcast" href="podcast/cyberpodcast-official.html">CyberPodcast</a>
+          <div class="chips"><a class="chip" href="/?topic=Cybers%C3%A9curit%C3%A9">Cybersécurité</a><a class="chip" href="/?topic=Pentest">Pentest</a><a class="chip" href="/?topic=Red%20Team">Red Team</a></div>
+
+        </div>
+        <span class="episode-duration">—</span>
+      </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|GRC" data-language="fr">
-        <span class="episode-rank">05</span>
+        <span class="episode-rank">17</span>
         <a class="episode-cover" href="podcast/compliance-without-coma.html"><div class="mini-cover"><img src="https://image.ausha.co/hNH1ZYD9kDdqrWgFHAufGnZUjq7wpZN8gNVJdajQ_1400x1400.jpeg?t=1795087059" alt="Pochette de Compliance Without Coma" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">11/12/2026</span>
@@ -130,7 +274,7 @@
         <span class="episode-duration">83 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Architecture" data-language="en">
-        <span class="episode-rank">06</span>
+        <span class="episode-rank">18</span>
         <a class="episode-cover" href="podcast/software-engineering-daily.html"><div class="mini-cover"><img src="https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png" alt="Pochette de Software Engineering Daily" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
@@ -142,7 +286,7 @@
         <span class="episode-duration">53 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="IA|Intelligence Artificielle" data-language="en">
-        <span class="episode-rank">07</span>
+        <span class="episode-rank">19</span>
         <a class="episode-cover" href="podcast/practical-ai.html"><div class="mini-cover"><img src="https://img.transistorcdn.com/WMlp2ug34XB6LDJ3-vnzti_-_y144LUlFW0Xzzn3fss/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wMTZi/ZWJmNWIwNDdmYTcw/NGJjMTExZjNjZmYy/M2ZjNS5wbmc.jpg" alt="Pochette de Practical AI" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
@@ -154,7 +298,7 @@
         <span class="episode-duration">46 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|Azure" data-language="fr">
-        <span class="episode-rank">08</span>
+        <span class="episode-rank">20</span>
         <a class="episode-cover" href="podcast/les-tetes-dans-le-cloud.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/6d33de64-9124-475c-9be7-b4a249107108.jpg" alt="Pochette de Les Têtes dans le Cloud" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
@@ -166,31 +310,7 @@
         <span class="episode-duration">20 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">09</span>
-        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">10/12/2026</span>
-          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/RaDaR-et-maladies-rares--21-4-points--mais-des-erreurs-plus-sres-e3tv17l" target="_blank" rel="noopener noreferrer">RaDaR et maladies rares : +21,4 points, mais des erreurs plus sûres ?</a></h3>
-          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131089077/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F45332e05-e7ed-2ca6-ff1e-f534dd975881.mp3"></audio>
-        </div>
-        <span class="episode-duration">7 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">10</span>
-        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">10/12/2026</span>
-          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Pipedream--Perplexity--qui-garde-les-cls-de-vos-agents-e3tv1lq" target="_blank" rel="noopener noreferrer">Pipedream &amp; Perplexity : qui garde les clés de vos agents ?</a></h3>
-          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131089530/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fe2c4a9ac-7d21-192a-9a2e-86e8ef96f979.mp3"></audio>
-        </div>
-        <span class="episode-duration">8 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">11</span>
+        <span class="episode-rank">21</span>
         <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
@@ -201,68 +321,20 @@
         </div>
         <span class="episode-duration">8 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">12</span>
-        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">22</span>
+        <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
-          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Megaspeed--Nvidia--le-pige-des-serveurs-factices--2-5-Md-e3tv15g" target="_blank" rel="noopener noreferrer">Megaspeed &amp; Nvidia : le piège des serveurs factices à 2,5 Md$</a></h3>
-          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131089008/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F74cb24ae-94fd-3344-fee7-8716a9833de8.mp3"></audio>
+          <h3><a href="https://latent.space/p/lovable" target="_blank" rel="noopener noreferrer">Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</a></h3>
+          <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
+          <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3"></audio>
         </div>
-        <span class="episode-duration">7 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">13</span>
-        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">10/12/2026</span>
-          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Horizon-et-Opus-5-5--un-agent-IA-peut-il-crer-sa-demande-e3tv12c" target="_blank" rel="noopener noreferrer">Horizon et Opus 5.5 : un agent IA peut-il créer sa demande ?</a></h3>
-          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131088908/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fb63a28c4-7021-c9a2-b205-1f6595c1d706.mp3"></audio>
-        </div>
-        <span class="episode-duration">7 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">14</span>
-        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">10/12/2026</span>
-          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CaRi-Heart-et-NHS--payer-une-prvention-modlise-e3ttajo" target="_blank" rel="noopener noreferrer">CaRi-Heart et NHS : payer une prévention modélisée ?</a></h3>
-          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131033144/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Ffecc3a79-c76c-1784-6469-822746ada38e.mp3"></audio>
-        </div>
-        <span class="episode-duration">7 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">15</span>
-        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">10/12/2026</span>
-          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AWS-et-Azure-sous-DMA--qui-paiera-louverture-du-cloud-e3ttanf" target="_blank" rel="noopener noreferrer">AWS et Azure sous DMA : qui paiera l&#x27;ouverture du cloud ?</a></h3>
-          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131033263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F5c69928d-d228-3211-0f50-09770571882e.mp3"></audio>
-        </div>
-        <span class="episode-duration">7 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|IA|Tech" data-language="fr">
-        <span class="episode-rank">16</span>
-        <a class="episode-cover" href="podcast/le-centre-de-gravite.html"><div class="mini-cover"><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg" alt="Pochette de Le centre de gravité" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">10/12/2026</span>
-          <h3><a href="https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA-et-messages-privs--le-pige-de-lentranement-e3ttb48" target="_blank" rel="noopener noreferrer">Agents IA et messages privés : le piège de l&#x27;entraînement</a></h3>
-          <a class="episode-podcast" href="podcast/le-centre-de-gravite.html">Le centre de gravité</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=Tech">Tech</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://anchor.fm/s/11065f6ec/podcast/play/131033672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F4f043190-5dbb-fa75-7e09-c7c31313316f.mp3"></audio>
-        </div>
-        <span class="episode-duration">7 min</span>
+        <span class="episode-duration">36 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|Open Source|Administration système" data-language="en">
-        <span class="episode-rank">17</span>
+        <span class="episode-rank">23</span>
         <a class="episode-cover" href="podcast/late-night-linux.html"><div class="mini-cover"><img src="http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg" alt="Pochette de Late Night Linux" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
@@ -274,7 +346,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">18</span>
+        <span class="episode-rank">24</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
@@ -286,7 +358,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">19</span>
+        <span class="episode-rank">25</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
@@ -298,7 +370,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|.NET" data-language="en">
-        <span class="episode-rank">20</span>
+        <span class="episode-rank">26</span>
         <a class="episode-cover" href="podcast/dotnet-rocks.html"><div class="mini-cover"><img src="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d609b60f7cc16bfd0e6416ce8d5596ec.jpg" alt="Pochette de .NET Rocks!" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">10/12/2026</span>
@@ -310,7 +382,7 @@
         <span class="episode-duration">54 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|DevOps|IA|LLM|Carrière" data-language="en">
-        <span class="episode-rank">21</span>
+        <span class="episode-rank">27</span>
         <a class="episode-cover" href="podcast/the-cloudcast.html"><div class="mini-cover"><img src="https://storage.buzzsprout.com/qy0q4u4tgdaume7dfehgpznhwhn0?.jpg" alt="Pochette de The Cloudcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -322,7 +394,7 @@
         <span class="episode-duration">51 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|Administration système" data-language="en">
-        <span class="episode-rank">22</span>
+        <span class="episode-rank">28</span>
         <a class="episode-cover" href="podcast/ask-noah-show.html"><div class="mini-cover"><img src="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/3/305e3275-6919-4ed2-9ca1-b21e0cf904b2/cover.jpg?v=1" alt="Pochette de The Ask Noah Show" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -334,7 +406,7 @@
         <span class="episode-duration">54 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|IA|Tech" data-language="fr">
-        <span class="episode-rank">23</span>
+        <span class="episode-rank">29</span>
         <a class="episode-cover" href="podcast/tech-cafe.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/6babef68-0aa0-4a2a-879a-97ff3bd55131.jpg" alt="Pochette de Tech Café" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -345,20 +417,20 @@
         </div>
         <span class="episode-duration">92 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="Développement|JavaScript|Développement Web" data-language="en">
-        <span class="episode-rank">24</span>
+      <li class="episode episode-feed-item" hidden data-topics="Développement|IA|Développement Web" data-language="en">
+        <span class="episode-rank">30</span>
         <a class="episode-cover" href="podcast/syntax.html"><div class="mini-cover"><img src="https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" alt="Pochette de Syntax" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
           <h3><a href="https://syntax.fm/1062" target="_blank" rel="noopener noreferrer">1062: Is Googling Dead? We Answer Your AI Engineering Questions</a></h3>
           <a class="episode-podcast" href="podcast/syntax.html">Syntax</a>
-          <div class="chips"><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=JavaScript">JavaScript</a><a class="chip" href="/?topic=D%C3%A9veloppement%20Web">Développement Web</a></div>
+          <div class="chips"><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=D%C3%A9veloppement%20Web">Développement Web</a></div>
           <audio class="episode-audio" controls preload="none" src="https://traffic.megaphone.fm/FSI2754597738.mp3"></audio>
         </div>
         <span class="episode-duration">50 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">25</span>
+        <span class="episode-rank">31</span>
         <a class="episode-cover" href="podcast/riskintel-media.html"><div class="mini-cover"><img src="https://image.ausha.co/c3yW5F56nIhAY9CDNIzAvfwemve0u3qpH8ZClSNI_1400x1400.jpeg?t=1736074692" alt="Pochette de Riskintel Média" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -370,7 +442,7 @@
         <span class="episode-duration">51 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Python" data-language="en">
-        <span class="episode-rank">26</span>
+        <span class="episode-rank">32</span>
         <a class="episode-cover" href="podcast/python-bytes.html"><div class="mini-cover"><img src="https://cdn.pythonbytes.fm/static/img/podcast-theme-img_3000.jpg" alt="Pochette de Python Bytes" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -382,7 +454,7 @@
         <span class="episode-duration">36 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|Malware" data-language="fr">
-        <span class="episode-rank">27</span>
+        <span class="episode-rank">33</span>
         <a class="episode-cover" href="podcast/le-monde-de-la-cyber.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/5f659943-7058-46e8-952e-199f7aeaa798.jpg" alt="Pochette de Le Monde de la Cyber" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -394,7 +466,7 @@
         <span class="episode-duration">47 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|Open Source|Administration système" data-language="en">
-        <span class="episode-rank">28</span>
+        <span class="episode-rank">34</span>
         <a class="episode-cover" href="podcast/late-night-linux.html"><div class="mini-cover"><img src="http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg" alt="Pochette de Late Night Linux" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -406,7 +478,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Architecture" data-language="fr">
-        <span class="episode-rank">29</span>
+        <span class="episode-rank">35</span>
         <a class="episode-cover" href="podcast/if-this-then-dev.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/b0f6c0ee-41d3-4406-9d0c-7ef45174c4b8.jpg" alt="Pochette de If This Then Dev" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -418,7 +490,7 @@
         <span class="episode-duration">60 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Architecture" data-language="en">
-        <span class="episode-rank">30</span>
+        <span class="episode-rank">36</span>
         <a class="episode-cover" href="podcast/developer-voice.html"><div class="mini-cover"><img src="https://media.zencastr.com/image-files/619e48a9649c44004c5a44e8/cde8d1f5-e1f1-4c33-9f47-781a27ad1d2e.png" alt="Pochette de Developer Voices" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -430,7 +502,7 @@
         <span class="episode-duration">94 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">31</span>
+        <span class="episode-rank">37</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -442,7 +514,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="DevOps" data-language="en">
-        <span class="episode-rank">32</span>
+        <span class="episode-rank">38</span>
         <a class="episode-cover" href="podcast/arrested-devops.html"><div class="mini-cover"><img src="https://www.arresteddevops.com/img/ado-podcast-logo.png" alt="Pochette de Arrested DevOps" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">09/12/2026</span>
@@ -454,7 +526,7 @@
         <span class="episode-duration">30 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="IA|Machine Learning" data-language="en">
-        <span class="episode-rank">33</span>
+        <span class="episode-rank">39</span>
         <a class="episode-cover" href="podcast/twiml.html"><div class="mini-cover"><img src="https://megaphone-images.spotifycdn.com/podcasts/35230150-ee98-11eb-ad1a-b38cbabcd053/image/TWIML_AI_Podcast_Official_Cover_Art_1400px.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" alt="Pochette de This Week in Machine Learning &amp; AI" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">08/12/2026</span>
@@ -466,7 +538,7 @@
         <span class="episode-duration">64 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Architecture" data-language="en">
-        <span class="episode-rank">34</span>
+        <span class="episode-rank">40</span>
         <a class="episode-cover" href="podcast/software-engineering-daily.html"><div class="mini-cover"><img src="https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png" alt="Pochette de Software Engineering Daily" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">08/12/2026</span>
@@ -478,7 +550,7 @@
         <span class="episode-duration">53 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|DFIR" data-language="fr">
-        <span class="episode-rank">35</span>
+        <span class="episode-rank">41</span>
         <a class="episode-cover" href="podcast/radiocsirt.html"><div class="mini-cover"><img src="https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png" alt="Pochette de RadioCSIRT" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">08/12/2026</span>
@@ -490,7 +562,7 @@
         <span class="episode-duration">13 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">36</span>
+        <span class="episode-rank">42</span>
         <a class="episode-cover" href="podcast/polysecure.html"><div class="mini-cover"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg" alt="Pochette de PolySécure" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">08/12/2026</span>
@@ -501,20 +573,20 @@
         </div>
         <span class="episode-duration">60 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">37</span>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">43</span>
         <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">08/12/2026</span>
           <h3><a href="https://latent.space/p/apify" target="_blank" rel="noopener noreferrer">⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify</a></h3>
           <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
           <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2562a-96b4-76ce-93df-64ceb905e2a6/01a2562a-9a42-77a8-996b-1751b57d7569.mp3"></audio>
         </div>
         <span class="episode-duration">24 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|Architecture" data-language="en">
-        <span class="episode-rank">38</span>
+        <span class="episode-rank">44</span>
         <a class="episode-cover" href="podcast/heavy-strategies.html"><div class="mini-cover"><img src="https://static.feedpress.com/logo/heavystrategy-65738ff49c606.png" alt="Pochette de Heavy Strategy" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">08/12/2026</span>
@@ -526,7 +598,7 @@
         <span class="episode-duration">31 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">39</span>
+        <span class="episode-rank">45</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">08/12/2026</span>
@@ -538,7 +610,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">40</span>
+        <span class="episode-rank">46</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">08/12/2026</span>
@@ -549,20 +621,20 @@
         </div>
         <span class="episode-duration">—</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="Développement|JavaScript|Développement Web" data-language="en">
-        <span class="episode-rank">41</span>
+      <li class="episode episode-feed-item" hidden data-topics="Développement|IA|Développement Web" data-language="en">
+        <span class="episode-rank">47</span>
         <a class="episode-cover" href="podcast/syntax.html"><div class="mini-cover"><img src="https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" alt="Pochette de Syntax" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
           <h3><a href="https://syntax.fm/1061" target="_blank" rel="noopener noreferrer">1061: Did AI break ALL Crypto?</a></h3>
           <a class="episode-podcast" href="podcast/syntax.html">Syntax</a>
-          <div class="chips"><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=JavaScript">JavaScript</a><a class="chip" href="/?topic=D%C3%A9veloppement%20Web">Développement Web</a></div>
+          <div class="chips"><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=D%C3%A9veloppement%20Web">Développement Web</a></div>
           <audio class="episode-audio" controls preload="none" src="https://traffic.megaphone.fm/FSI7160818238.mp3"></audio>
         </div>
         <span class="episode-duration">75 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">42</span>
+        <span class="episode-rank">48</span>
         <a class="episode-cover" href="podcast/polysecure.html"><div class="mini-cover"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg" alt="Pochette de PolySécure" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
@@ -574,7 +646,7 @@
         <span class="episode-duration">58 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">43</span>
+        <span class="episode-rank">49</span>
         <a class="episode-cover" href="podcast/nolimitsecu.html"><div class="mini-cover"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/60/ce/8f/60ce8f21-4939-c2af-6d81-7d86a460e5f2/mza_7503302632113938466.jpg/600x600bb.jpg" alt="Pochette de NoLimitSecu" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
@@ -586,7 +658,7 @@
         <span class="episode-duration">20 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|DevOps" data-language="en">
-        <span class="episode-rank">44</span>
+        <span class="episode-rank">50</span>
         <a class="episode-cover" href="podcast/linux-unplugged.html"><div class="mini-cover"><img src="https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg" alt="Pochette de Linux Unplugged" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
@@ -598,7 +670,7 @@
         <span class="episode-duration">84 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|Azure" data-language="fr">
-        <span class="episode-rank">45</span>
+        <span class="episode-rank">51</span>
         <a class="episode-cover" href="podcast/les-tetes-dans-le-cloud.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/6d33de64-9124-475c-9be7-b4a249107108.jpg" alt="Pochette de Les Têtes dans le Cloud" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
@@ -609,20 +681,20 @@
         </div>
         <span class="episode-duration">70 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">46</span>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">52</span>
         <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
           <h3><a href="https://latent.space/p/multiply" target="_blank" rel="noopener noreferrer">🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs</a></h3>
           <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
           <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a252aa-c85c-708e-b8aa-620c9f56ea67/01a252aa-ca53-782a-818d-61119cffdad6.mp3"></audio>
         </div>
         <span class="episode-duration">91 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|Open Source|Administration système" data-language="en">
-        <span class="episode-rank">47</span>
+        <span class="episode-rank">53</span>
         <a class="episode-cover" href="podcast/late-night-linux.html"><div class="mini-cover"><img src="http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg" alt="Pochette de Late Night Linux" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
@@ -634,7 +706,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">48</span>
+        <span class="episode-rank">54</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
@@ -646,7 +718,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">49</span>
+        <span class="episode-rank">55</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
@@ -658,7 +730,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|C++" data-language="en">
-        <span class="episode-rank">50</span>
+        <span class="episode-rank">56</span>
         <a class="episode-cover" href="podcast/cppcast.html"><div class="mini-cover"><img src="https://cppcast.com/static/cppcast-logo-square.png" alt="Pochette de CppCast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">07/12/2026</span>
@@ -670,7 +742,7 @@
         <span class="episode-duration">63 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|DevOps|IA|LLM|Carrière" data-language="en">
-        <span class="episode-rank">51</span>
+        <span class="episode-rank">57</span>
         <a class="episode-cover" href="podcast/the-cloudcast.html"><div class="mini-cover"><img src="https://storage.buzzsprout.com/qy0q4u4tgdaume7dfehgpznhwhn0?.jpg" alt="Pochette de The Cloudcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">06/12/2026</span>
@@ -681,20 +753,20 @@
         </div>
         <span class="episode-duration">61 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">52</span>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">58</span>
         <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">06/12/2026</span>
           <h3><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026" target="_blank" rel="noopener noreferrer">NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026</a></h3>
           <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
           <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3"></audio>
         </div>
         <span class="episode-duration">90 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">53</span>
+        <span class="episode-rank">59</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">06/12/2026</span>
@@ -706,7 +778,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|IA|Tech" data-language="fr">
-        <span class="episode-rank">54</span>
+        <span class="episode-rank">60</span>
         <a class="episode-cover" href="podcast/tech-cafe.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/6babef68-0aa0-4a2a-879a-97ff3bd55131.jpg" alt="Pochette de Tech Café" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">05/12/2026</span>
@@ -718,7 +790,7 @@
         <span class="episode-duration">88 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">55</span>
+        <span class="episode-rank">61</span>
         <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">05/12/2026</span>
@@ -730,7 +802,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Python|IA" data-language="en">
-        <span class="episode-rank">56</span>
+        <span class="episode-rank">62</span>
         <a class="episode-cover" href="podcast/talk-python.html"><div class="mini-cover"><img src="https://cdn-podcast.talkpython.fm/static/img/talk-python-3000.jpg" alt="Pochette de Talk Python To Me" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -742,7 +814,7 @@
         <span class="episode-duration">63 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|Kubernetes|DevOps|Carrière" data-language="en">
-        <span class="episode-rank">57</span>
+        <span class="episode-rank">63</span>
         <a class="episode-cover" href="podcast/software-defined-talk.html"><div class="mini-cover"><img src="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/9/9b74150b-3553-49dc-8332-f89bbbba9f92/cover.jpg?v=1" alt="Pochette de Software Defined Talk" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -754,7 +826,7 @@
         <span class="episode-duration">62 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Open Source|Développement|Python|Data" data-language="en">
-        <span class="episode-rank">58</span>
+        <span class="episode-rank">64</span>
         <a class="episode-cover" href="podcast/real-python.html"><div class="mini-cover"><img src="https://files.realpython.com/media/real-python-logo-square.28474fda9228.png" alt="Pochette de Real Python Podcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -766,7 +838,7 @@
         <span class="episode-duration">66 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|DFIR" data-language="fr">
-        <span class="episode-rank">59</span>
+        <span class="episode-rank">65</span>
         <a class="episode-cover" href="podcast/radiocsirt.html"><div class="mini-cover"><img src="https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png" alt="Pochette de RadioCSIRT" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -778,7 +850,7 @@
         <span class="episode-duration">12 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|Réseau|Infrastructure" data-language="en">
-        <span class="episode-rank">60</span>
+        <span class="episode-rank">66</span>
         <a class="episode-cover" href="podcast/packet-pushers.html"><div class="mini-cover"><img src="https://static.feedpress.com/logo/packetpushersweeklypodcast-653bc236a0040.png" alt="Pochette de Packet Pushers" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -789,44 +861,44 @@
         </div>
         <span class="episode-duration">5 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">61</span>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">67</span>
         <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
           <h3><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly" target="_blank" rel="noopener noreferrer">Inside Ode with Anthropic&#x27;s $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly</a></h3>
           <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
           <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3"></audio>
         </div>
         <span class="episode-duration">75 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">62</span>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">68</span>
         <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
           <h3><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt" target="_blank" rel="noopener noreferrer">Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt</a></h3>
           <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
           <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2423f-00a7-7042-b956-6713ad184f55/01a2423f-05b8-7308-935e-96da0562ee6c.mp3"></audio>
         </div>
         <span class="episode-duration">124 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">63</span>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">69</span>
         <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
           <h3><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi" target="_blank" rel="noopener noreferrer">Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI</a></h3>
           <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
           <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23f3d-c179-7886-a294-334b61bfce00/01a23f43-3817-70bb-b3fd-bd5fb7d75aeb.mp3"></audio>
         </div>
         <span class="episode-duration">63 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|Open Source|Administration système" data-language="en">
-        <span class="episode-rank">64</span>
+        <span class="episode-rank">70</span>
         <a class="episode-cover" href="podcast/late-night-linux.html"><div class="mini-cover"><img src="http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg" alt="Pochette de Late Night Linux" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -838,7 +910,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">65</span>
+        <span class="episode-rank">71</span>
         <a class="episode-cover" href="podcast/la-box-du-rssi.html"><div class="mini-cover"><img src="https://image.ausha.co/UmjONms2O6yvvssNOdEXazwTxejnYcft1pZ3DXuw_1400x1400.jpeg?t=1768305932" alt="Pochette de La Box du RSSI" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -850,7 +922,7 @@
         <span class="episode-duration">22 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Architecture" data-language="fr">
-        <span class="episode-rank">66</span>
+        <span class="episode-rank">72</span>
         <a class="episode-cover" href="podcast/if-this-then-dev.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/b0f6c0ee-41d3-4406-9d0c-7ef45174c4b8.jpg" alt="Pochette de If This Then Dev" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -861,20 +933,8 @@
         </div>
         <span class="episode-duration">13 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cybersécurité|Pentest|Red Team" data-language="en">
-        <span class="episode-rank">67</span>
-        <a class="episode-cover" href="podcast/cyberpodcast-official.html"><div class="mini-cover"><img src="https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj" alt="Pochette de CyberPodcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">04/12/2026</span>
-          <h3><a href="https://www.youtube.com/shorts/MhhC3PcYNuw" target="_blank" rel="noopener noreferrer">OWASP AIUC1 Crosswalk to Agentic Top10 | Paper Breakdown</a></h3>
-          <a class="episode-podcast" href="podcast/cyberpodcast-official.html">CyberPodcast</a>
-          <div class="chips"><a class="chip" href="/?topic=Cybers%C3%A9curit%C3%A9">Cybersécurité</a><a class="chip" href="/?topic=Pentest">Pentest</a><a class="chip" href="/?topic=Red%20Team">Red Team</a></div>
-
-        </div>
-        <span class="episode-duration">—</span>
-      </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|GRC" data-language="fr">
-        <span class="episode-rank">68</span>
+        <span class="episode-rank">73</span>
         <a class="episode-cover" href="podcast/compliance-without-coma.html"><div class="mini-cover"><img src="https://image.ausha.co/hNH1ZYD9kDdqrWgFHAufGnZUjq7wpZN8gNVJdajQ_1400x1400.jpeg?t=1795087059" alt="Pochette de Compliance Without Coma" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">04/12/2026</span>
@@ -886,7 +946,7 @@
         <span class="episode-duration">10 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Open Source|Développement" data-language="en">
-        <span class="episode-rank">69</span>
+        <span class="episode-rank">74</span>
         <a class="episode-cover" href="podcast/changelog.html"><div class="mini-cover"><img src="https://cdn.changelog.com/static/images/podcasts/podcast-original-f16d0363067166f241d080ee2e2d4a28.png" alt="Pochette de The Changelog" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">03/12/2026</span>
@@ -898,7 +958,7 @@
         <span class="episode-duration">140 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Architecture" data-language="en">
-        <span class="episode-rank">70</span>
+        <span class="episode-rank">75</span>
         <a class="episode-cover" href="podcast/software-engineering-daily.html"><div class="mini-cover"><img src="https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png" alt="Pochette de Software Engineering Daily" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">03/12/2026</span>
@@ -910,7 +970,7 @@
         <span class="episode-duration">39 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|DFIR" data-language="fr">
-        <span class="episode-rank">71</span>
+        <span class="episode-rank">76</span>
         <a class="episode-cover" href="podcast/radiocsirt.html"><div class="mini-cover"><img src="https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png" alt="Pochette de RadioCSIRT" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">03/12/2026</span>
@@ -922,7 +982,7 @@
         <span class="episode-duration">12 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="IA|Intelligence Artificielle" data-language="en">
-        <span class="episode-rank">72</span>
+        <span class="episode-rank">77</span>
         <a class="episode-cover" href="podcast/practical-ai.html"><div class="mini-cover"><img src="https://img.transistorcdn.com/WMlp2ug34XB6LDJ3-vnzti_-_y144LUlFW0Xzzn3fss/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wMTZi/ZWJmNWIwNDdmYTcw/NGJjMTExZjNjZmYy/M2ZjNS5wbmc.jpg" alt="Pochette de Practical AI" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">03/12/2026</span>
@@ -934,7 +994,7 @@
         <span class="episode-duration">55 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">73</span>
+        <span class="episode-rank">78</span>
         <a class="episode-cover" href="podcast/polysecure.html"><div class="mini-cover"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg" alt="Pochette de PolySécure" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">03/12/2026</span>
@@ -945,20 +1005,20 @@
         </div>
         <span class="episode-duration">45 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">74</span>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">79</span>
         <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">03/12/2026</span>
           <h3><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant" target="_blank" rel="noopener noreferrer">🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant</a></h3>
           <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
           <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a239ac-d265-7dba-9dc4-f3661d10ee19/01a239ac-d5f0-7465-8fc8-76875f66c377.mp3"></audio>
         </div>
         <span class="episode-duration">89 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|Open Source|Administration système" data-language="en">
-        <span class="episode-rank">75</span>
+        <span class="episode-rank">80</span>
         <a class="episode-cover" href="podcast/late-night-linux.html"><div class="mini-cover"><img src="http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg" alt="Pochette de Late Night Linux" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">03/12/2026</span>
@@ -970,7 +1030,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|.NET" data-language="en">
-        <span class="episode-rank">76</span>
+        <span class="episode-rank">81</span>
         <a class="episode-cover" href="podcast/dotnet-rocks.html"><div class="mini-cover"><img src="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d609b60f7cc16bfd0e6416ce8d5596ec.jpg" alt="Pochette de .NET Rocks!" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">03/12/2026</span>
@@ -982,7 +1042,7 @@
         <span class="episode-duration">53 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|DevOps|IA|LLM|Carrière" data-language="en">
-        <span class="episode-rank">77</span>
+        <span class="episode-rank">82</span>
         <a class="episode-cover" href="podcast/the-cloudcast.html"><div class="mini-cover"><img src="https://storage.buzzsprout.com/qy0q4u4tgdaume7dfehgpznhwhn0?.jpg" alt="Pochette de The Cloudcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
@@ -994,7 +1054,7 @@
         <span class="episode-duration">48 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|Administration système" data-language="en">
-        <span class="episode-rank">78</span>
+        <span class="episode-rank">83</span>
         <a class="episode-cover" href="podcast/ask-noah-show.html"><div class="mini-cover"><img src="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/3/305e3275-6919-4ed2-9ca1-b21e0cf904b2/cover.jpg?v=1" alt="Pochette de The Ask Noah Show" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
@@ -1006,7 +1066,7 @@
         <span class="episode-duration">54 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|IA|Tech" data-language="fr">
-        <span class="episode-rank">79</span>
+        <span class="episode-rank">84</span>
         <a class="episode-cover" href="podcast/tech-cafe.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/6babef68-0aa0-4a2a-879a-97ff3bd55131.jpg" alt="Pochette de Tech Café" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
@@ -1017,20 +1077,20 @@
         </div>
         <span class="episode-duration">86 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="Développement|JavaScript|Développement Web" data-language="en">
-        <span class="episode-rank">80</span>
+      <li class="episode episode-feed-item" hidden data-topics="Développement|IA|Développement Web" data-language="en">
+        <span class="episode-rank">85</span>
         <a class="episode-cover" href="podcast/syntax.html"><div class="mini-cover"><img src="https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" alt="Pochette de Syntax" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
           <h3><a href="https://syntax.fm/1060" target="_blank" rel="noopener noreferrer">1060: You Can Build Literally Anything (Alchemy)</a></h3>
           <a class="episode-podcast" href="podcast/syntax.html">Syntax</a>
-          <div class="chips"><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=JavaScript">JavaScript</a><a class="chip" href="/?topic=D%C3%A9veloppement%20Web">Développement Web</a></div>
+          <div class="chips"><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=D%C3%A9veloppement%20Web">Développement Web</a></div>
           <audio class="episode-audio" controls preload="none" src="https://traffic.megaphone.fm/FSI1013143483.mp3"></audio>
         </div>
         <span class="episode-duration">56 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|DFIR" data-language="fr">
-        <span class="episode-rank">81</span>
+        <span class="episode-rank">86</span>
         <a class="episode-cover" href="podcast/radiocsirt.html"><div class="mini-cover"><img src="https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png" alt="Pochette de RadioCSIRT" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
@@ -1042,7 +1102,7 @@
         <span class="episode-duration">12 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Python" data-language="en">
-        <span class="episode-rank">82</span>
+        <span class="episode-rank">87</span>
         <a class="episode-cover" href="podcast/python-bytes.html"><div class="mini-cover"><img src="https://cdn.pythonbytes.fm/static/img/podcast-theme-img_3000.jpg" alt="Pochette de Python Bytes" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
@@ -1054,7 +1114,7 @@
         <span class="episode-duration">38 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">83</span>
+        <span class="episode-rank">88</span>
         <a class="episode-cover" href="podcast/polysecure.html"><div class="mini-cover"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg" alt="Pochette de PolySécure" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
@@ -1066,7 +1126,7 @@
         <span class="episode-duration">44 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Architecture" data-language="fr">
-        <span class="episode-rank">84</span>
+        <span class="episode-rank">89</span>
         <a class="episode-cover" href="podcast/if-this-then-dev.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/b0f6c0ee-41d3-4406-9d0c-7ef45174c4b8.jpg" alt="Pochette de If This Then Dev" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
@@ -1077,20 +1137,20 @@
         </div>
         <span class="episode-duration">63 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|AWS|Azure|DevOps|Réseau|Infrastructure" data-language="en">
-        <span class="episode-rank">85</span>
+      <li class="episode episode-feed-item" hidden data-topics="Cloud|Infrastructure" data-language="en">
+        <span class="episode-rank">90</span>
         <a class="episode-cover" href="podcast/day-two-cloud.html"><div class="mini-cover"><img src="https://static.feedpress.com/logo/day2cloud-669fc5e024d4b.jpg" alt="Pochette de Day Two Cloud" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">02/12/2026</span>
           <h3><a href="https://packetpushers.net/podcasts/day-two-devops/d2do320-why-your-enterprise-needs-local-ai/" target="_blank" rel="noopener noreferrer">D2DO320: Why Your Enterprise Needs Local AI</a></h3>
           <a class="episode-podcast" href="podcast/day-two-cloud.html">Day Two Cloud</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=AWS">AWS</a><a class="chip" href="/?topic=Azure">Azure</a><span class="chip chip-more" title="Cloud, AWS, Azure, DevOps, Réseau, Infrastructure">+3</span></div>
+          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=Infrastructure">Infrastructure</a></div>
           <audio class="episode-audio" controls preload="none" src="https://feeds.packetpushers.net/link/20975/17549323/D2DO320.mp3"></audio>
         </div>
         <span class="episode-duration">47 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="IA|Machine Learning" data-language="en">
-        <span class="episode-rank">86</span>
+        <span class="episode-rank">91</span>
         <a class="episode-cover" href="podcast/twiml.html"><div class="mini-cover"><img src="https://megaphone-images.spotifycdn.com/podcasts/35230150-ee98-11eb-ad1a-b38cbabcd053/image/TWIML_AI_Podcast_Official_Cover_Art_1400px.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" alt="Pochette de This Week in Machine Learning &amp; AI" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">01/12/2026</span>
@@ -1102,7 +1162,7 @@
         <span class="episode-duration">62 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Développement|Architecture" data-language="en">
-        <span class="episode-rank">87</span>
+        <span class="episode-rank">92</span>
         <a class="episode-cover" href="podcast/software-engineering-daily.html"><div class="mini-cover"><img src="https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png" alt="Pochette de Software Engineering Daily" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">01/12/2026</span>
@@ -1114,7 +1174,7 @@
         <span class="episode-duration">74 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|DFIR" data-language="fr">
-        <span class="episode-rank">88</span>
+        <span class="episode-rank">93</span>
         <a class="episode-cover" href="podcast/radiocsirt.html"><div class="mini-cover"><img src="https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png" alt="Pochette de RadioCSIRT" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">01/12/2026</span>
@@ -1126,7 +1186,7 @@
         <span class="episode-duration">21 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">89</span>
+        <span class="episode-rank">94</span>
         <a class="episode-cover" href="podcast/polysecure.html"><div class="mini-cover"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg" alt="Pochette de PolySécure" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">01/12/2026</span>
@@ -1138,7 +1198,7 @@
         <span class="episode-duration">60 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité|Malware" data-language="fr">
-        <span class="episode-rank">90</span>
+        <span class="episode-rank">95</span>
         <a class="episode-cover" href="podcast/le-monde-de-la-cyber.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/5f659943-7058-46e8-952e-199f7aeaa798.jpg" alt="Pochette de Le Monde de la Cyber" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">01/12/2026</span>
@@ -1149,20 +1209,20 @@
         </div>
         <span class="episode-duration">46 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">91</span>
+      <li class="episode episode-feed-item" hidden data-topics="IA|LLM" data-language="en">
+        <span class="episode-rank">96</span>
         <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">01/12/2026</span>
           <h3><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero" target="_blank" rel="noopener noreferrer">How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero</a></h3>
           <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
+          <div class="chips"><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=LLM">LLM</a></div>
           <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23329-d529-7187-b6a0-53461ed9b728/01a23329-d924-790d-8ad6-7ea6efa93fac.mp3"></audio>
         </div>
         <span class="episode-duration">29 min</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Linux|Open Source|Administration système" data-language="en">
-        <span class="episode-rank">92</span>
+        <span class="episode-rank">97</span>
         <a class="episode-cover" href="podcast/late-night-linux.html"><div class="mini-cover"><img src="http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg" alt="Pochette de Late Night Linux" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">01/12/2026</span>
@@ -1174,7 +1234,7 @@
         <span class="episode-duration">—</span>
       </li>
       <li class="episode episode-feed-item" hidden data-topics="Cloud|DevOps|IA|LLM|Carrière" data-language="en">
-        <span class="episode-rank">93</span>
+        <span class="episode-rank">98</span>
         <a class="episode-cover" href="podcast/the-cloudcast.html"><div class="mini-cover"><img src="https://storage.buzzsprout.com/qy0q4u4tgdaume7dfehgpznhwhn0?.jpg" alt="Pochette de The Cloudcast" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">30/11/2026</span>
@@ -1185,20 +1245,20 @@
         </div>
         <span class="episode-duration">52 min</span>
       </li>
-      <li class="episode episode-feed-item" hidden data-topics="Développement|JavaScript|Développement Web" data-language="en">
-        <span class="episode-rank">94</span>
+      <li class="episode episode-feed-item" hidden data-topics="Développement|IA|Développement Web" data-language="en">
+        <span class="episode-rank">99</span>
         <a class="episode-cover" href="podcast/syntax.html"><div class="mini-cover"><img src="https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" alt="Pochette de Syntax" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">30/11/2026</span>
           <h3><a href="https://syntax.fm/1059" target="_blank" rel="noopener noreferrer">1059: Google Cooked with Neon</a></h3>
           <a class="episode-podcast" href="podcast/syntax.html">Syntax</a>
-          <div class="chips"><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=JavaScript">JavaScript</a><a class="chip" href="/?topic=D%C3%A9veloppement%20Web">Développement Web</a></div>
+          <div class="chips"><a class="chip" href="/?topic=D%C3%A9veloppement">Développement</a><a class="chip" href="/?topic=IA">IA</a><a class="chip" href="/?topic=D%C3%A9veloppement%20Web">Développement Web</a></div>
           <audio class="episode-audio" controls preload="none" src="https://traffic.megaphone.fm/FSI8957868547.mp3"></audio>
         </div>
         <span class="episode-duration">88 min</span>
       </li>
       <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">95</span>
+        <span class="episode-rank">100</span>
         <a class="episode-cover" href="podcast/riskintel-media.html"><div class="mini-cover"><img src="https://image.ausha.co/c3yW5F56nIhAY9CDNIzAvfwemve0u3qpH8ZClSNI_1400x1400.jpeg?t=1736074692" alt="Pochette de Riskintel Média" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
         <div class="episode-feed-body">
           <span class="episode-date">30/11/2026</span>
@@ -1208,72 +1268,12 @@
           <audio class="episode-audio" controls preload="none" src="https://audio.ausha.co/p0kMzUZ2aMAp.mp3?t=1796035070"></audio>
         </div>
         <span class="episode-duration">10 min</span>
-      </li>
-      <li class="episode episode-feed-item" data-topics="Cybersécurité|DFIR" data-language="fr">
-        <span class="episode-rank">96</span>
-        <a class="episode-cover" href="podcast/radiocsirt.html"><div class="mini-cover"><img src="https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png" alt="Pochette de RadioCSIRT" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">30/11/2026</span>
-          <h3><a href="https://www.radiocsirt.org/podcast/ep-812-libheif-dell-sonic-flash-info-du-lundi-30-novembre-2026/" target="_blank" rel="noopener noreferrer">Ep.812 - libheif, Dell SONiC - Flash info du lundi 30 novembre 2026</a></h3>
-          <a class="episode-podcast" href="podcast/radiocsirt.html">RadioCSIRT</a>
-          <div class="chips"><a class="chip" href="/?topic=Cybers%C3%A9curit%C3%A9">Cybersécurité</a><a class="chip" href="/?topic=DFIR">DFIR</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://track.podcastics.com/7830/441736.mp3"></audio>
-        </div>
-        <span class="episode-duration">17 min</span>
-      </li>
-      <li class="episode episode-feed-item" data-topics="Cybersécurité" data-language="fr">
-        <span class="episode-rank">97</span>
-        <a class="episode-cover" href="podcast/polysecure.html"><div class="mini-cover"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg" alt="Pochette de PolySécure" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">30/11/2026</span>
-          <h3><a href="https://polysecure.ca/posts/episode-0x878.html" target="_blank" rel="noopener noreferrer">Actu - 29 novembre 2026</a></h3>
-          <a class="episode-podcast" href="podcast/polysecure.html">PolySécure</a>
-          <div class="chips"><a class="chip" href="/?topic=Cybers%C3%A9curit%C3%A9">Cybersécurité</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://polysecure.ca/episodes/PolySecure-0x36E.m4a"></audio>
-        </div>
-        <span class="episode-duration">41 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="Linux|DevOps" data-language="en">
-        <span class="episode-rank">98</span>
-        <a class="episode-cover" href="podcast/linux-unplugged.html"><div class="mini-cover"><img src="https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg" alt="Pochette de Linux Unplugged" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">30/11/2026</span>
-          <h3><a href="https://linuxunplugged.com/695" target="_blank" rel="noopener noreferrer">695: Crouching Echo, Hidden Mouse</a></h3>
-          <a class="episode-podcast" href="podcast/linux-unplugged.html">Linux Unplugged</a>
-          <div class="chips"><a class="chip" href="/?topic=Linux">Linux</a><a class="chip" href="/?topic=DevOps">DevOps</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/af2b3a08-257f-4b06-a70d-767e1adce3d6.mp3"></audio>
-        </div>
-        <span class="episode-duration">81 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="Cloud|Azure" data-language="fr">
-        <span class="episode-rank">99</span>
-        <a class="episode-cover" href="podcast/les-tetes-dans-le-cloud.html"><div class="mini-cover"><img src="https://static.audiomeans.fr/img/podcast/6d33de64-9124-475c-9be7-b4a249107108.jpg" alt="Pochette de Les Têtes dans le Cloud" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">30/11/2026</span>
-          <h3>L&#x27;IA COPIE Mes Faits Et Gestes ! (Nouveautés M365 Copilot)</h3>
-          <a class="episode-podcast" href="podcast/les-tetes-dans-le-cloud.html">Les Têtes dans le Cloud</a>
-          <div class="chips"><a class="chip" href="/?topic=Cloud">Cloud</a><a class="chip" href="/?topic=Azure">Azure</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://audio.audiomeans.fr/file/EnfpQtbvlS/bdf5b8ef-622d-4fe9-a4c3-9cc6ba54ca65.mp3?_=1794473711"></audio>
-        </div>
-        <span class="episode-duration">25 min</span>
-      </li>
-      <li class="episode episode-feed-item" hidden data-topics="LLM|IA" data-language="en">
-        <span class="episode-rank">100</span>
-        <a class="episode-cover" href="podcast/latent-space.html"><div class="mini-cover"><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818" alt="Pochette de Latent Space" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></a>
-        <div class="episode-feed-body">
-          <span class="episode-date">30/11/2026</span>
-          <h3><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research" target="_blank" rel="noopener noreferrer">🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research</a></h3>
-          <a class="episode-podcast" href="podcast/latent-space.html">Latent Space</a>
-          <div class="chips"><a class="chip" href="/?topic=LLM">LLM</a><a class="chip" href="/?topic=IA">IA</a></div>
-          <audio class="episode-audio" controls preload="none" src="https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3"></audio>
-        </div>
-        <span class="episode-duration">82 min</span>
       </li></ol>
     </section>
   </main>
   <script>window.CYBERPODCAST_EPISODES_CONFIG = {"defaults":{"topic":"Cybersécurité","language":"fr"}};</script>
   <footer class="footer">
-    <span>Données enrichies automatiquement · dernière mise à jour 11/12/2026 · <a href="a-propos.html">méthode</a></span>
+    <span>Données enrichies automatiquement · dernière mise à jour 12/12/2026 · <a href="a-propos.html">méthode</a></span>
     <span><a href="https://github.com/zebux/CyberPodcast" target="_blank" rel="noopener noreferrer">Code source</a> · <a href="feed.xml">RSS</a> · <a href="api/podcasts.json">API JSON</a></span>
   </footer>
   <script data-goatcounter="https://zebux.goatcounter.com/count"

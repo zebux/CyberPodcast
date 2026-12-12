@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T01:46:22.668659+00:00",
+  "generated_at": "2026-12-12T16:17:25.022142+00:00",
   "mode": "network",
-  "duration_seconds": 25.86,
+  "duration_seconds": 7.34,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131174698/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F2ad6ab43-b472-4908-9698-60a572612c55.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131196185/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F24d4c87e-fc63-8b59-ef53-2faa63a9fdbf.mp3"
         }
       }
     },
@@ -712,15 +712,15 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5"
+          "url": "https://dialogues-imaginaires.net/feed/"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3"
+          "url": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
+          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1456,7 +1456,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/7c9b6fcc-e184-43f0-b144-c7d9b8ba4eea.mp3?_=1796773434"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/25e2a8b8-ca34-4972-b735-61554d0c0aed.mp3?_=1796984746"
         }
       }
     },

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T16:17:25.022142+00:00",
+  "generated_at": "2026-12-13T06:35:45.152174+00:00",
   "mode": "network",
-  "duration_seconds": 7.34,
+  "duration_seconds": 7.57,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -191,7 +191,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://www.buzzsprout.com/3195/episodes/20246214-keep-the-gpus-fed-the-hidden-complexity-of-ai-infrastructure-with-ron-pagani-jr.mp3"
+          "url": "https://www.buzzsprout.com/3195/episodes/20264396-ai-news-mid-december-2026.mp3"
         }
       }
     },
@@ -528,11 +528,11 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://linuxunplugged.com/rss"
+          "url": "https://linuxunplugged.com/articles/rss"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ee/92/e7/ee92e7ec-41bf-e302-0fb0-4550fd5c7ae2/mza_1280668358667393986.jpg/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131196185/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F24d4c87e-fc63-8b59-ef53-2faa63a9fdbf.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/127114922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F79223263-7598-8573-acea-596fed95aa17.mp3"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/443212.mp3"
+          "url": "https://track.podcastics.com/7830/445750.mp3"
         }
       }
     },

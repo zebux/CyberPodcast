@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T16:17:25.121673+00:00",
+  "generated_at": "2026-12-13T06:35:45.281618+00:00",
   "total": 86,
-  "total_episodes": 26245,
+  "total_episodes": 26254,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
@@ -9,8 +9,8 @@
   "average_rating": 4.72,
   "by_status": {
     "slow": 18,
-    "archived": 14,
-    "active": 54
+    "archived": 15,
+    "active": 53
   },
   "by_language": {
     "fr": 43,
@@ -23,7 +23,7 @@
     "Audiomeans": 5,
     "Libsyn": 5,
     "Buzzsprout": 2,
-    "Fireside": 4,
+    "Fireside": 5,
     "FeedBurner": 1,
     "Riverside": 1,
     "Ausha": 10,
@@ -159,5 +159,5 @@
     "Qualité logicielle": 1,
     "DevSecOps": 1
   },
-  "latest_episode": "2026-12-12"
+  "latest_episode": "2026-12-13"
 }

@@ -2147,12 +2147,17 @@ podcasts:
   image: http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg
   author: Late Night Linux
   description: Podcast britannique d'actualité Linux, open source et administration système.
-  last_episode: '2026-12-11'
-  last_episode_title: Hybrid Cloud Show – Episode 71
-  last_episode_url: https://latenightlinux.com/hcs71/
+  last_episode: '2026-12-13'
+  last_episode_title: Linux Dev Time – Episode 165
+  last_episode_url: https://latenightlinux.com/linux-dev-time-episode-165/
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: Linux Dev Time – Episode 165
+    published: '2026-12-13'
+    url: https://latenightlinux.com/linux-dev-time-episode-165/
+    audio: null
+    duration: null
   - title: Hybrid Cloud Show – Episode 71
     published: '2026-12-11'
     url: https://latenightlinux.com/hcs71/
@@ -2198,16 +2203,11 @@ podcasts:
     url: https://latenightlinux.com/hcs70/
     audio: null
     duration: null
-  - title: '2.5 Admins 327: Everything Breaks'
-    published: '2026-11-26'
-    url: https://latenightlinux.com/2-5-admins-327/
-    audio: null
-    duration: null
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
   updated_at: '2026-12-13'
-  episode_count: 1072
+  episode_count: 1073
   average_duration: null
   status: active
   community_rating: 4.6
@@ -2236,7 +2236,7 @@ podcasts:
   - Chris Fisher
   - Wes Payne
   website: https://linuxunplugged.com/
-  rss: https://linuxunplugged.com/articles/rss
+  rss: https://linuxunplugged.com/rss
   youtube: https://youtube.com/jupiterbroadcasting
   spotify: https://open.spotify.com/show/7bVFJvj8A2ZuYVs5lS992b
   apple_podcast: https://podcasts.apple.com/us/podcast/linux-unplugged/id687598126?uo=4
@@ -2246,72 +2246,72 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/linux-unplugged/5006542
   amazon_music: null
   castbox: https://castbox.fm/channel/LINUX-Unplugged-id2120644?country=us
-  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ee/92/e7/ee92e7ec-41bf-e302-0fb0-4550fd5c7ae2/mza_1280668358667393986.jpg/600x600bb.jpg
+  image: https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg
   author: Jupiter Broadcasting
-  description: LINUX Unplugged Blog
-  last_episode: '2023-12-16'
-  last_episode_title: 32-Bit Challenge
-  last_episode_url: https://linuxunplugged.com/articles/32bit
+  description: Weekly Linux talk show with no script, no limits, surprise guests and tons of opinion.
+  last_episode: '2026-12-07'
+  last_episode_title: '696: Pickled Picks for Picky People'
+  last_episode_url: https://linuxunplugged.com/696
   last_episode_audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/40aeec1d-dfeb-461f-86a6-e7062573d7b7.mp3
   last_episode_duration: 84
   episodes:
-  - title: 32-Bit Challenge
-    published: '2023-12-16'
-    url: https://linuxunplugged.com/articles/32bit
-    audio: null
-    duration: null
-  - title: Build your own desktop in the terminal
-    published: '2020-01-17'
-    url: https://linuxunplugged.com/articles/build-your-own-desktop-in-the-terminal
-    audio: null
-    duration: null
-  - title: System76 Superfan 3
-    published: '2019-11-25'
-    url: https://linuxunplugged.com/articles/system76-superfan-3
-    audio: null
-    duration: null
-  - title: Pinebook Pro Review
-    published: '2019-11-21'
-    url: https://linuxunplugged.com/articles/pinebook-pro-review
-    audio: null
-    duration: null
-  - title: Summer Sprint 2019
-    published: '2019-08-27'
-    url: https://linuxunplugged.com/articles/summer-sprint-2019
-    audio: null
-    duration: null
-  - title: BSides San Antonio 2019
-    published: '2019-06-10'
-    url: https://linuxunplugged.com/articles/bsidessatx-2019
-    audio: null
-    duration: null
-  - title: Texas Linuxfest 2019
-    published: '2019-06-04'
-    url: https://linuxunplugged.com/articles/texas-linuxfest-2019
-    audio: null
-    duration: null
-  - title: KubeCon + CloudNativeCon Europe 2019
-    published: '2019-05-28'
-    url: https://linuxunplugged.com/articles/kubecon-cloudnativecon-europe-2019
-    audio: null
-    duration: null
-  - title: Clear Linux OS 2019
-    published: '2019-05-28'
-    url: https://linuxunplugged.com/articles/clear-linux-os-2019
-    audio: null
-    duration: null
-  - title: Red Hat Summit 2019
-    published: '2019-05-10'
-    url: https://linuxunplugged.com/articles/red-hat-summit-2019
-    audio: null
-    duration: null
-  frequency: monthly
-  frequency_days: 36
+  - title: '696: Pickled Picks for Picky People'
+    published: '2026-12-07'
+    url: https://linuxunplugged.com/696
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/40aeec1d-dfeb-461f-86a6-e7062573d7b7.mp3
+    duration: 84
+  - title: '695: Crouching Echo, Hidden Mouse'
+    published: '2026-11-30'
+    url: https://linuxunplugged.com/695
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/af2b3a08-257f-4b06-a70d-767e1adce3d6.mp3
+    duration: 81
+  - title: '694: First Class Citizen'
+    published: '2026-11-23'
+    url: https://linuxunplugged.com/694
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/41164051-4b14-4434-ae2b-4dc30085babf.mp3
+    duration: 81
+  - title: '693: Two Cities, One Linux'
+    published: '2026-11-16'
+    url: https://linuxunplugged.com/693
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/103abf56-1b3d-4f70-a2f0-2f47e90da128.mp3
+    duration: 101
+  - title: '692: Ubuntu’s Core Reset'
+    published: '2026-11-08'
+    url: https://linuxunplugged.com/692
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/063c8438-44c7-469a-ac86-9f2de37fc74e.mp3
+    duration: 83
+  - title: '691: Fedora''s Hidden Upgrades'
+    published: '2026-11-02'
+    url: https://linuxunplugged.com/691
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/b6a6899c-93e0-412a-9222-6ad13baca403.mp3
+    duration: 81
+  - title: '690: The S in PHP is for Security'
+    published: '2026-10-25'
+    url: https://linuxunplugged.com/690
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/17d09551-573f-472f-b74e-0372a14d9a89.mp3
+    duration: 72
+  - title: '689: First Kontact'
+    published: '2026-10-18'
+    url: https://linuxunplugged.com/689
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/2617b837-aefb-41e2-bba6-bdbfe53a4ca4.mp3
+    duration: 79
+  - title: '688: Eyes on Deck'
+    published: '2026-10-11'
+    url: https://linuxunplugged.com/688
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/525f07a5-c927-43a7-a8cb-4d1fc601c78d.mp3
+    duration: 81
+  - title: '687: Linux by Proxy'
+    published: '2026-10-05'
+    url: https://linuxunplugged.com/687
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/165f1728-286b-4f37-96a3-6220c16b15b7.mp3
+    duration: 83
+  frequency: weekly
+  frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-13'
   episode_count: 696
   average_duration: 80
-  status: archived
+  status: active
   community_rating: 4.5
   community_rating_count: 293
   platform: Fireside
@@ -2325,8 +2325,9 @@ podcasts:
   - Linux
   - DevOps
   tags:
-  - Linux
-  - DevOps
+  - Technology
+  - News
+  - Tech News
 - id: ask-noah-show
   name: The Ask Noah Show
   category:
@@ -2454,66 +2455,66 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2026-12-13'
-  last_episode_title: Nerval, l'angle mort des IA
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Nerval--langle-mort-des-IA-e3q5o7a
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/127114922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F79223263-7598-8573-acea-596fed95aa17.mp3
-  last_episode_duration: 24
+  last_episode_title: 'Failles cyber : faut-il moins punir pour faire avouer ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Failles-cyber--faut-il-moins-punir-pour-faire-avouer-e3u4dph
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131265777/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F5c610004-24c3-474b-829c-1f5a923bfd99.mp3
+  last_episode_duration: 7
   episodes:
-  - title: Nerval, l'angle mort des IA
+  - title: 'Failles cyber : faut-il moins punir pour faire avouer ?'
     published: '2026-12-13'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Nerval--langle-mort-des-IA-e3q5o7a
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/127114922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F79223263-7598-8573-acea-596fed95aa17.mp3
-    duration: 24
-  - title: 'Essaims d''agents : le piège de la transparence totale'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Essaims-dagents--le-pige-de-la-transparence-totale-e3u2a0q
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131196378/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F2df45afd-6adc-3f18-9822-b033cde618c9.mp3
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Failles-cyber--faut-il-moins-punir-pour-faire-avouer-e3u4dph
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131265777/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F5c610004-24c3-474b-829c-1f5a923bfd99.mp3
     duration: 7
-  - title: 'PANAME et CNIL : qui paie la preuve qu''un modèle n''a rien mémorisé ?'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PANAME-et-CNIL--qui-paie-la-preuve-quun-modle-na-rien-mmoris-e3u29v0
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131196320/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fd4b8f9b8-5657-92f3-13d1-a6ec5d3f3f83.mp3
+  - title: 'Pharmacovigilance : le biais caché qui fausse les alertes'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Pharmacovigilance--le-biais-cach-qui-fausse-les-alertes-e3u4dm6
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131265670/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fbeebc3af-01d4-3aa0-3f7e-9af37a224a85.mp3
+    duration: 7
+  - title: 'AISI : qui signe le risque quand l’IA tourne en interne ?'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AISI--qui-signe-le-risque-quand-lIA-tourne-en-interne-e3u4dki
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131265618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fd3cc8034-9502-fa7d-176d-44efe3beaa7b.mp3
+    duration: 7
+  - title: 'Cloud souverain : 75 M€ pour la R&D ou pour la commande ?'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cloud-souverain--75-M-pour-la-RD-ou-pour-la-commande-e3u586u
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131292830/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2Fa785c69c-9de6-e782-9bf5-75b1d4306720.mp3
+    duration: 7
+  - title: 'OpenAI et Anthropic : 240 M$ pour loger San Francisco ?'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-et-Anthropic--240-M-pour-loger-San-Francisco-e3u4dh5
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131265509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F664609c5-3655-a6c9-d857-30a6e6607fa3.mp3
+    duration: 7
+  - title: 'Chain-of-Thought : quand l''IA raisonne juste sur la mauvaise requête'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Chain-of-Thought--quand-lIA-raisonne-juste-sur-la-mauvaise-requte-e3u57sn
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131292503/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F4b55d848-b10d-914b-dee5-a226abec8122.mp3
+    duration: 7
+  - title: 'Metric Shift : prédire des mesures rares en AI for Science'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Metric-Shift--prdire-des-mesures-rares-en-AI-for-Science-e3u4dfi
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131265458/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F1f2c986a-a2b6-2e28-3d25-d219cf759ed6.mp3
     duration: 8
-  - title: 'Marché de Noël de Bordeaux : le piège des vitrines à bas coût'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/March-de-Nol-de-Bordeaux--le-pige-des-vitrines--bas-cot-e3u3u2s
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131249692/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fad69883d-eb12-31ce-d270-b43ea041c5c6.mp3
+  - title: 'ERCOT au Texas : 177 GW demandés, quelle demande réelle ?'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ERCOT-au-Texas--177-GW-demands--quelle-demande-relle-e3u4de4
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131265412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fb937b044-7976-cc74-8fa0-0d6a0690d5c0.mp3
     duration: 7
-  - title: 'Google et le Samu : qui paie la prudence d''un assistant ?'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Google-et-le-Samu--qui-paie-la-prudence-dun-assistant-e3u3toj
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131249363/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F1eeacfb7-ac1a-c7ec-1386-57e8bcad3320.mp3
+  - title: 'Colossus 2 : un satellite prouve-t-il la pollution d’un data center ?'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Colossus-2--un-satellite-prouve-t-il-la-pollution-dun-data-center-e3u2bcj
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131197779/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F1ac66910-5a01-a5ad-ec29-e4bece242c25.mp3
     duration: 7
-  - title: 'Anthropic Model 7 : que vaut un contrôle qui perd sa portée ?'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic-Model-7--que-vaut-un-contrle-qui-perd-sa-porte-e3u29ss
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131196252/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F056a5c57-3688-a3f5-eb2a-e24c6c7599d3.mp3
-    duration: 7
-  - title: 'Emploi et Goldman Sachs : le piège des 319 000 postes'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Emploi-et-Goldman-Sachs--le-pige-des-319-000-postes-e3u29qp
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131196185/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F24d4c87e-fc63-8b59-ef53-2faa63a9fdbf.mp3
-    duration: 8
-  - title: 'Benchmaxxing : quand le test devient le cahier des charges'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Benchmaxxing--quand-le-test-devient-le-cahier-des-charges-e3u4dj4
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131265572/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fa609166e-5a30-1f2f-0062-49435e50513f.mp3
-    duration: 8
-  - title: 'OpenAI : pourquoi une requête à 0,33 Wh en coûte 2,9 en moyenne'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--pourquoi-une-requte--0-33-Wh-en-cote-2-9-en-moyenne-e3u29oi
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131196114/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fd8232617-d652-0389-5623-9cc6188c52ff.mp3
-    duration: 7
-  - title: 'ChatGPT : que cache la baisse de 43 % des messages à risque ?'
-    published: '2026-12-12'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ChatGPT--que-cache-la-baisse-de-43--des-messages--risque-e3u29le
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131196014/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F6e38aa98-2b63-5e2a-ca9a-b2e47963944b.mp3
+  - title: 'TSMC en Arizona : 265 milliards suffisent-ils à cloner un écosystème ?'
+    published: '2026-12-13'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/TSMC-en-Arizona--265-milliards-suffisent-ils--cloner-un-cosystme-e3u2a5o
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131196536/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Ff7c4da05-13bb-e613-d506-84426354063f.mp3
     duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-13'
-  episode_count: 1468
+  episode_count: 1480
   average_duration: 7
   status: active
   community_rating: null
@@ -3608,12 +3609,12 @@ podcasts:
   author: La cybersécurité expliquée à ma grand-mère
   description: La cybersécurité éxpliquée à ceux qui n'y comprennent rien
   last_episode: '2026-11-30'
-  last_episode_title: '# 49 : Le dîner de con (Les risques de l''IA)'
+  last_episode_title: '#49 : Le dîner de con (Les risques de l''IA)'
   last_episode_url: https://podcast.ausha.co/la-cyber-securite-expliquee-a-ma-grand-mere/49-le-diner-de-con-les-risques-de-l-ia
   last_episode_audio: https://tr.ausha.co/bjlgAI892Dzq/api.soundcast.io/v1/stitch/ausha.mp3?tags=C06E4408&kw_applecategory=Technology&kw_episodeid=bjlgAI892Dzq&kw_language=fr&kw_podcastid=7zMxQFOPzR9O&kw_position=preroll&kw_showname=La+cybers%C3%A9curit%C3%A9+expliqu%C3%A9e+%C3%A0+ma+grand-m%C3%A8re&kw_showid=7zMxQFOPzR9O&kw_showrss=https%3A%2F%2Ffeed.ausha.co%2F7zMxQFOPzR9O&apiKey=c1a94b3301c64853868548ac73233ca1&podcastUrl=https%3A%2F%2Faudio.ausha.co%2FbjlgAI892Dzq.mp3%3Ft%3D1795977602
   last_episode_duration: 18
   episodes:
-  - title: '# 49 : Le dîner de con (Les risques de l''IA)'
+  - title: '#49 : Le dîner de con (Les risques de l''IA)'
     published: '2026-11-30'
     url: https://podcast.ausha.co/la-cyber-securite-expliquee-a-ma-grand-mere/49-le-diner-de-con-les-risques-de-l-ia
     audio: https://tr.ausha.co/bjlgAI892Dzq/api.soundcast.io/v1/stitch/ausha.mp3?tags=C06E4408&kw_applecategory=Technology&kw_episodeid=bjlgAI892Dzq&kw_language=fr&kw_podcastid=7zMxQFOPzR9O&kw_position=preroll&kw_showname=La+cybers%C3%A9curit%C3%A9+expliqu%C3%A9e+%C3%A0+ma+grand-m%C3%A8re&kw_showid=7zMxQFOPzR9O&kw_showrss=https%3A%2F%2Ffeed.ausha.co%2F7zMxQFOPzR9O&apiKey=c1a94b3301c64853868548ac73233ca1&podcastUrl=https%3A%2F%2Faudio.ausha.co%2FbjlgAI892Dzq.mp3%3Ft%3D1795977602
@@ -4812,12 +4813,17 @@ podcasts:
   image: https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png
   author: Marc Frédéric GOMEZ
   description: Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.
-  last_episode: '2026-12-12'
-  last_episode_title: Ep.818 - Microsoft IIS et ASP.NET, Catalogue KEV - Flash info du samedi 12 décembre 2026
-  last_episode_url: https://www.radiocsirt.org/podcast/ep-818-microsoft-iis-et-asp-net-catalogue-kev-flash-info-du-samedi-12-decembre-2026/
-  last_episode_audio: https://track.podcastics.com/7830/445750.mp3
-  last_episode_duration: 14
+  last_episode: '2026-12-13'
+  last_episode_title: Ep.819 - Épisode spécial du 13 décembre 2026 - VOC en PME de 50 salariés, Assurance cyber
+  last_episode_url: https://www.radiocsirt.org/podcast/ep-819-voc-en-pme-de-50-salaries-assurance-cyber-episode-special-du-dimanche-13-decembre-2026/
+  last_episode_audio: https://track.podcastics.com/7830/445784.mp3
+  last_episode_duration: 65
   episodes:
+  - title: Ep.819 - Épisode spécial du 13 décembre 2026 - VOC en PME de 50 salariés, Assurance cyber
+    published: '2026-12-13'
+    url: https://www.radiocsirt.org/podcast/ep-819-voc-en-pme-de-50-salaries-assurance-cyber-episode-special-du-dimanche-13-decembre-2026/
+    audio: https://track.podcastics.com/7830/445784.mp3
+    duration: 65
   - title: Ep.818 - Microsoft IIS et ASP.NET, Catalogue KEV - Flash info du samedi 12 décembre 2026
     published: '2026-12-12'
     url: https://www.radiocsirt.org/podcast/ep-818-microsoft-iis-et-asp-net-catalogue-kev-flash-info-du-samedi-12-decembre-2026/
@@ -4863,17 +4869,12 @@ podcasts:
     url: https://www.radiocsirt.org/podcast/ep-810-kev-de-la-cisa-mitel-micollab-xen-orchestra-jeudi-26-novembre-2026/
     audio: https://track.podcastics.com/7830/441119.mp3
     duration: 23
-  - title: Ep.809 -Drupal et Optimizely, GeoServer - Flash info du mercredi 25 novembre 2026
-    published: '2026-11-25'
-    url: https://www.radiocsirt.org/podcast/ep-809-drupal-et-optimizely-geoserver-flash-info-du-mercredi-25-novembre-2026/
-    audio: https://track.podcastics.com/7830/441101.mp3
-    duration: 10
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2026-12-13'
-  episode_count: 824
-  average_duration: 13
+  episode_count: 825
+  average_duration: 14
   status: active
   community_rating: 4.9
   community_rating_count: 63
@@ -5073,12 +5074,17 @@ podcasts:
   image: https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj
   author: CyberPodcast
   description: CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.
-  last_episode: '2026-12-12'
-  last_episode_title: 'AI Security Risks: From Prompt Injection to Hallucinations'
-  last_episode_url: https://www.youtube.com/shorts/VP3EiRsZptU
+  last_episode: '2026-12-13'
+  last_episode_title: 'Securing AI Dev Pipeline: Scope, Data & Validation'
+  last_episode_url: https://www.youtube.com/shorts/9GBtjCHVOhU
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: 'Securing AI Dev Pipeline: Scope, Data & Validation'
+    published: '2026-12-13'
+    url: https://www.youtube.com/shorts/9GBtjCHVOhU
+    audio: null
+    duration: null
   - title: 'AI Security Risks: From Prompt Injection to Hallucinations'
     published: '2026-12-12'
     url: https://www.youtube.com/shorts/VP3EiRsZptU
@@ -5122,11 +5128,6 @@ podcasts:
   - title: 'OWASP AI Security Episode 16 | Paper Breakdown #16 | OWASP AI Security | CyberPodcast'
     published: '2026-12-07'
     url: https://www.youtube.com/watch?v=CLBWXc0kah4
-    audio: null
-    duration: null
-  - title: OWASP AIUC1 Crosswalk to Agentic Top10 | Paper Breakdown
-    published: '2026-12-06'
-    url: https://www.youtube.com/shorts/Q0N9R1SweZ8
     audio: null
     duration: null
   frequency: daily
@@ -7951,7 +7952,7 @@ podcasts:
   average_duration: 83
   status: active
   community_rating: 4.5
-  community_rating_count: 109
+  community_rating_count: 110
   platform: Substack
   hosting_platform: Substack
   listening_platforms:

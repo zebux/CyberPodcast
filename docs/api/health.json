@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T07:52:51.204364+00:00",
+  "generated_at": "2026-12-16T03:22:34.908666+00:00",
   "mode": "network",
-  "duration_seconds": 10.38,
+  "duration_seconds": 10.83,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -375,7 +375,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/10fb9928/podcast/play/129345159/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436609594-44100-2-6c0fa1aa098c18.mp3"
+          "url": "https://anchor.fm/s/10fb9928/podcast/play/131383838/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439475990-44100-2-ebccb6e20cad28.mp3"
         }
       }
     },
@@ -559,7 +559,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/040bed86-fa6b-4d55-beeb-0a8891042ef2.mp3"
+          "url": "https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/b704e651-7106-4691-913c-74289f44ca2c.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131365582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F77e0b9fd-da7c-6f19-a927-22c8acbcc1c0.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131465800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff9421bca-be76-0952-a39d-f176066d0525.mp3"
         }
       }
     },
@@ -739,7 +739,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7e/e0/98/7ee098da-d542-a497-af84-003408b51418/mza_17549359862406947922.jpg/600x600bb.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7c/67/73/7c6773c7-f273-9967-8fb7-a7a4978e24ce/mza_13979046317024402648.jpg/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1034,7 +1034,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://www.nolimitsecu.fr/feed/podcast/"
+          "url": "https://www.nolimitsecu.fr/feed/podcast/index.html"
         },
         "image": {
           "status": "unchecked",
@@ -1088,7 +1088,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes/PolySecure-0x375.m4a"
+          "url": "https://polysecure.ca/episodes/PolySecure-0x376.m4a"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/445784.mp3"
+          "url": "https://track.podcastics.com/7830/446121.mp3"
         }
       }
     },
@@ -1410,7 +1410,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://traffic.libsyn.com/lescastcodeurs/LesCastCodeurs-Episode-345.mp3"
+          "url": "https://traffic.libsyn.com/lescastcodeurs/LesCastCodeurs-Episode-346.mp3"
         }
       }
     },
@@ -1548,7 +1548,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/8eaf8f30/86410b21.mp3"
+          "url": "https://media.transistor.fm/aa7e8945/bff0c668.mp3"
         }
       }
     },
@@ -1640,7 +1640,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/508/its-not-theft.mp3"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/509/patch-some-things.mp3"
         }
       }
     },

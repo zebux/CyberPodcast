@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T14:44:19.534992+00:00",
+  "generated_at": "2026-12-16T22:28:34.986697+00:00",
   "mode": "network",
-  "duration_seconds": 13.26,
+  "duration_seconds": 14.33,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -191,7 +191,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://www.buzzsprout.com/3195/episodes/20264396-ai-news-mid-december-2026.mp3"
+          "url": "https://www.buzzsprout.com/3195/episodes/20286064-the-state-of-ai-token-usage.mp3"
         }
       }
     },
@@ -206,7 +206,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://www.arresteddevops.com/feed/podcast"
+          "url": "https://www.arresteddevops.com/episode/index.xml"
         },
         "image": {
           "status": "unchecked",
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131457101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F452855e9-4163-544e-ad49-b555ba0aea1e.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131457326/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F5ef00a96-921d-950a-218a-8e4b2393ed86.mp3"
         }
       }
     },
@@ -835,7 +835,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/YKg6Lc8D7L37.mp3?t=1796373284"
+          "url": "https://audio.ausha.co/B1PZL1S0gOJD.mp3?t=1797268825"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/446121.mp3"
+          "url": "https://track.podcastics.com/7830/446259.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1847,7 +1847,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3"
+          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3"
         }
       }
     },
@@ -1870,7 +1870,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN7229781978.mp3"
+          "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3"
         }
       }
     },

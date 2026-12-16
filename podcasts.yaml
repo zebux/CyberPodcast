@@ -699,12 +699,17 @@ podcasts:
   image: https://storage.buzzsprout.com/o7ob0wr1sj5uz1ituy46uejhxrzw?.jpg
   author: Massive Studios
   description: The Enterprise AI Show explores the AI journey for Enterprise companies around the world. [formerly The Cloudcast] As the AI revolution moves from experimentation to execution, The Enterprise AI Show…
-  last_episode: '2026-12-13'
-  last_episode_title: AI News - Mid-December 2026
+  last_episode: '2026-12-16'
+  last_episode_title: The State of AI Token Usage
   last_episode_url: null
-  last_episode_audio: https://www.buzzsprout.com/3195/episodes/20264396-ai-news-mid-december-2026.mp3
-  last_episode_duration: 33
+  last_episode_audio: https://www.buzzsprout.com/3195/episodes/20286064-the-state-of-ai-token-usage.mp3
+  last_episode_duration: 35
   episodes:
+  - title: The State of AI Token Usage
+    published: '2026-12-16'
+    url: null
+    audio: https://www.buzzsprout.com/3195/episodes/20286064-the-state-of-ai-token-usage.mp3
+    duration: 35
   - title: AI News - Mid-December 2026
     published: '2026-12-13'
     url: null
@@ -750,16 +755,11 @@ podcasts:
     url: null
     audio: https://www.buzzsprout.com/3195/episodes/20124143-ai-news-mid-november-2026.mp3
     duration: 46
-  - title: 'AI’s Netflix Moment: What Early Cloud Teaches Us About the Next Phase'
-    published: '2026-11-11'
-    url: null
-    audio: https://www.buzzsprout.com/3195/episodes/20106552-ai-s-netflix-moment-what-early-cloud-teaches-us-about-the-next-phase.mp3
-    duration: 22
   frequency: weekly
-  frequency_days: 4
+  frequency_days: 3
   first_seen: '2026-11-09'
   updated_at: '2026-12-16'
-  episode_count: 1123
+  episode_count: 1124
   average_duration: 42
   status: active
   community_rating: 4.6
@@ -791,7 +791,7 @@ podcasts:
   - Trevor Hess
   - Bridget Kromhout
   website: https://www.arresteddevops.com/
-  rss: https://www.arresteddevops.com/feed/podcast
+  rss: https://www.arresteddevops.com/episode/index.xml
   youtube: null
   spotify: https://open.spotify.com/show/7hHA2ZlfOmbwv96wEBaMR2
   apple_podcast: https://podcasts.apple.com/us/podcast/arrested-devops/id773888088?uo=4
@@ -1696,13 +1696,9 @@ podcasts:
   - Pocket Casts
   topics:
   - Cloud
-  - AWS
-  - Azure
-  - DevOps
-  - Réseau
   tags:
-  - Azure
-  - AWS
+  - Cloud
+  - Infrastructure
 - id: heavy-strategies
   name: Heavy Strategy
   category:
@@ -2455,11 +2451,21 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2026-12-16'
-  last_episode_title: 'IA de décision : le vrai prix d''un modèle qui s''abstient'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-de-dcision--le-vrai-prix-dun-modle-qui-sabstient-e3ua8kd
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131457101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F452855e9-4163-544e-ad49-b555ba0aea1e.mp3
-  last_episode_duration: 7
+  last_episode_title: 'Diplômes et universités : que vaut encore un devoir ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Diplmes-et-universits--que-vaut-encore-un-devoir-e3ua8re
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131457326/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F5ef00a96-921d-950a-218a-8e4b2393ed86.mp3
+  last_episode_duration: 8
   episodes:
+  - title: 'Diplômes et universités : que vaut encore un devoir ?'
+    published: '2026-12-16'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Diplmes-et-universits--que-vaut-encore-un-devoir-e3ua8re
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131457326/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F5ef00a96-921d-950a-218a-8e4b2393ed86.mp3
+    duration: 8
+  - title: 'IA médicale à Parkland : qui paie la surveillance clinique ?'
+    published: '2026-12-16'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-mdicale--Parkland--qui-paie-la-surveillance-clinique-e3ua8ns
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131457212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff60da985-9122-610d-7fc8-43171c17f2fe.mp3
+    duration: 7
   - title: 'IA de décision : le vrai prix d''un modèle qui s''abstient'
     published: '2026-12-16'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-de-dcision--le-vrai-prix-dun-modle-qui-sabstient-e3ua8kd
@@ -2500,21 +2506,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CloudGym--pourquoi-lagent-parfait-choue-sur-un-cloud-partag-e3uah48
     audio: https://anchor.fm/s/11065f6ec/podcast/play/131465800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff9421bca-be76-0952-a39d-f176066d0525.mp3
     duration: 7
-  - title: 'Auto-distillation : quand raccourcir le raisonnement brise l''effort'
-    published: '2026-12-15'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Auto-distillation--quand-raccourcir-le-raisonnement-brise-leffort-e3u7fuf
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131366287/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F90eaee3c-b6b0-a034-c2a8-4361f02ad1bc.mp3
-    duration: 7
-  - title: 'P-value et IA : faut-il exiger une preuve formelle du test ?'
-    published: '2026-12-15'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/P-value-et-IA--faut-il-exiger-une-preuve-formelle-du-test-e3u7fsf
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131366223/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fde71fb7b-4771-ba29-6970-3f49cb110c93.mp3
-    duration: 8
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-16'
-  episode_count: 1510
+  episode_count: 1512
   average_duration: 7
   status: active
   community_rating: null
@@ -3508,12 +3504,17 @@ podcasts:
   image: https://image.ausha.co/UmjONms2O6yvvssNOdEXazwTxejnYcft1pZ3DXuw_1400x1400.jpeg?t=1768305932
   author: Fabrice Bourdelon
   description: La Box du RSSI est un podcast 🎙️ dédié à la cybersécurité pour les TPE, PME et ETI. Je suis ravi de vous accueillir dans cet espace où nous allons partager, échanger et surtout VULGARISER les…
-  last_episode: '2026-12-04'
-  last_episode_title: '#062 - SAISON 3 - EP.11 - CAMILLE GUY-ROUX'
-  last_episode_url: https://podcast.ausha.co/laboxdurssi/062
-  last_episode_audio: https://audio.ausha.co/YKg6Lc8D7L37.mp3?t=1796373284
-  last_episode_duration: 22
+  last_episode: '2026-12-16'
+  last_episode_title: '#063 - SAISON 3 - EP.12 - VALERY NAKHAL'
+  last_episode_url: https://podcast.ausha.co/laboxdurssi/063
+  last_episode_audio: https://audio.ausha.co/B1PZL1S0gOJD.mp3?t=1797268825
+  last_episode_duration: 18
   episodes:
+  - title: '#063 - SAISON 3 - EP.12 - VALERY NAKHAL'
+    published: '2026-12-16'
+    url: https://podcast.ausha.co/laboxdurssi/063
+    audio: https://audio.ausha.co/B1PZL1S0gOJD.mp3?t=1797268825
+    duration: 18
   - title: '#062 - SAISON 3 - EP.11 - CAMILLE GUY-ROUX'
     published: '2026-12-04'
     url: https://podcast.ausha.co/laboxdurssi/062
@@ -3559,17 +3560,12 @@ podcasts:
     url: https://podcast.ausha.co/laboxdurssi/054
     audio: https://audio.ausha.co/YKg6LcxddLam.mp3?t=1790229717
     duration: 23
-  - title: '#053 - SAISON 3 - EP.02 - MATHIAS MAHE'
-    published: '2026-09-14'
-    url: https://podcast.ausha.co/laboxdurssi/053
-    audio: https://audio.ausha.co/GZj6MhMwdamX.mp3?t=1789378564
-    duration: 25
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
   updated_at: '2026-12-16'
-  episode_count: 63
-  average_duration: 26
+  episode_count: 64
+  average_duration: 25
   status: active
   community_rating: null
   community_rating_count: null
@@ -4813,12 +4809,17 @@ podcasts:
   image: https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png
   author: Marc Frédéric GOMEZ
   description: Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.
-  last_episode: '2026-12-15'
-  last_episode_title: Ep.820 - Samba AD, Dell CSM, G7 et ANSSI - Flash info du mardi 15 décembre 2026
-  last_episode_url: https://www.radiocsirt.org/podcast/ep-820-samba-ad-dell-csm-g7-et-anssi-flash-info-du-mardi-15-decembre-2026/
-  last_episode_audio: https://track.podcastics.com/7830/446121.mp3
-  last_episode_duration: 14
+  last_episode: '2026-12-16'
+  last_episode_title: Ep.821 - SAP NetWeaver, SimpleHelp - Flash info du mercredi 16 décembre 2026
+  last_episode_url: https://www.radiocsirt.org/podcast/ep-821-sap-netweaver-simplehelp-flash-info-du-mercredi-16-decembre-2026/
+  last_episode_audio: https://track.podcastics.com/7830/446259.mp3
+  last_episode_duration: 16
   episodes:
+  - title: Ep.821 - SAP NetWeaver, SimpleHelp - Flash info du mercredi 16 décembre 2026
+    published: '2026-12-16'
+    url: https://www.radiocsirt.org/podcast/ep-821-sap-netweaver-simplehelp-flash-info-du-mercredi-16-decembre-2026/
+    audio: https://track.podcastics.com/7830/446259.mp3
+    duration: 16
   - title: Ep.820 - Samba AD, Dell CSM, G7 et ANSSI - Flash info du mardi 15 décembre 2026
     published: '2026-12-15'
     url: https://www.radiocsirt.org/podcast/ep-820-samba-ad-dell-csm-g7-et-anssi-flash-info-du-mardi-15-decembre-2026/
@@ -4864,16 +4865,11 @@ podcasts:
     url: https://www.radiocsirt.org/podcast/ep-812-libheif-dell-sonic-flash-info-du-lundi-30-novembre-2026/
     audio: https://track.podcastics.com/7830/441736.mp3
     duration: 17
-  - title: Ep.811 - GeoServer et Drupal, Synology DSM - Flash info du vendredi 27 novembre 2026
-    published: '2026-11-27'
-    url: https://www.radiocsirt.org/podcast/ep-811-geoserver-et-drupal-synology-dsm-flash-info-du-vendredi-27-novembre-2026/
-    audio: https://track.podcastics.com/7830/441328.mp3
-    duration: 17
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2026-12-16'
-  episode_count: 826
+  episode_count: 827
   average_duration: 14
   status: active
   community_rating: 4.9
@@ -5473,7 +5469,7 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/les-chiens-de-garde/3588010
   amazon_music: null
   castbox: null
-  image: https://crypto.quebec/podcastgen/images/itunes_image.jpg
+  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg
   author: Crypto.Québec
   description: Cedant Arma Tagae
   last_episode: '2025-07-15'
@@ -5538,7 +5534,7 @@ podcasts:
   updated_at: '2026-12-16'
   episode_count: 60
   average_duration: 35
-  status: slow
+  status: archived
   community_rating: 4.8
   community_rating_count: 5
   platform: autre
@@ -5550,7 +5546,7 @@ podcasts:
   topics:
   - Cybersécurité
   tags:
-  - Arts
+  - Cybersécurité
 - id: les-minutes-cyber
   name: Les Minutes Cyber
   category:
@@ -7888,12 +7884,22 @@ podcasts:
   image: https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818
   author: Latent.Space
   description: 'The main Latent Space podcast: AI engineering, Forward Deployed Engineering, AI for science, and ⚡ Lightning episodes. Other feeds: Engineering and FDE: https://podcast.latent.space/eng.xml; Science…'
-  last_episode: '2026-12-10'
-  last_episode_title: 'Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special'
-  last_episode_url: https://latent.space/p/lovable
-  last_episode_audio: https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3
-  last_episode_duration: 36
+  last_episode: '2026-12-15'
+  last_episode_title: How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest
+  last_episode_url: https://latent.space/p/harbor
+  last_episode_audio: https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3
+  last_episode_duration: 57
   episodes:
+  - title: How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest
+    published: '2026-12-15'
+    url: https://latent.space/p/harbor
+    audio: https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3
+    duration: 57
+  - title: ⚡ Silicon Valley Is Reward Hacking — Jessy Huang
+    published: '2026-12-13'
+    url: https://www.youtube.com/watch?v=c6005rsvdAg
+    audio: https://podcast.latent.space/audio/c6005rsvdAg.m4a
+    duration: 33
   - title: 'Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special'
     published: '2026-12-10'
     url: https://latent.space/p/lovable
@@ -7934,22 +7940,12 @@ podcasts:
     url: https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant
     audio: https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a239ac-d265-7dba-9dc4-f3661d10ee19/01a239ac-d5f0-7465-8fc8-76875f66c377.mp3
     duration: 89
-  - title: How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero
-    published: '2026-12-01'
-    url: https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero
-    audio: https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23329-d529-7187-b6a0-53461ed9b728/01a23329-d924-790d-8ad6-7ea6efa93fac.mp3
-    duration: 29
-  - title: '🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research'
-    published: '2026-11-30'
-    url: https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research
-    audio: https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3
-    duration: 82
   frequency: daily
-  frequency_days: 1
+  frequency_days: 2
   first_seen: '2026-11-09'
   updated_at: '2026-12-16'
-  episode_count: 313
-  average_duration: 83
+  episode_count: 315
+  average_duration: 74
   status: active
   community_rating: 4.5
   community_rating_count: 110
@@ -7960,6 +7956,7 @@ podcasts:
   - Spotify
   - YouTube
   topics:
+  - IA
   - LLM
   tags:
   - LLM
@@ -7986,12 +7983,17 @@ podcasts:
   image: https://megaphone-images.spotifycdn.com/podcasts/35230150-ee98-11eb-ad1a-b38cbabcd053/image/TWIML_AI_Podcast_Official_Cover_Art_1400px.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
   author: TWIML
   description: Machine learning and artificial intelligence are dramatically changing the way businesses operate and people live. The TWIML AI Podcast brings the top minds and ideas from the world of ML and AI to a…
-  last_episode: '2026-12-08'
-  last_episode_title: 'The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788'
-  last_episode_url: https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation
-  last_episode_audio: https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN7229781978.mp3
-  last_episode_duration: 64
+  last_episode: '2026-12-16'
+  last_episode_title: 'How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789'
+  last_episode_url: https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve
+  last_episode_audio: https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3
+  last_episode_duration: 73
   episodes:
+  - title: 'How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789'
+    published: '2026-12-16'
+    url: https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve
+    audio: https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3
+    duration: 73
   - title: 'The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788'
     published: '2026-12-08'
     url: https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation
@@ -8037,17 +8039,12 @@ podcasts:
     url: https://twimlai.com/podcast/twimlai/your-ranking-model-optimizing-wrong-thing
     audio: https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3444789572.mp3
     duration: 53
-  - title: 'Why Jev Is Changing How We Build With AI with Diogo Almeida - #779'
-    published: '2026-10-06'
-    url: https://twimlai.com/podcast/twimlai/jev-changing-how-we-build-ai
-    audio: https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN2040611678.mp3
-    duration: 90
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-16'
-  episode_count: 806
-  average_duration: 58
+  episode_count: 807
+  average_duration: 59
   status: active
   community_rating: 4.7
   community_rating_count: 428

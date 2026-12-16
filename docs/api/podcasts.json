@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:22:35.010971+00:00",
+  "generated_at": "2026-12-16T14:44:19.673010+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3117,12 +3117,61 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-15",
-      "last_episode_title": "CloudGym : pourquoi l’agent parfait échoue sur un cloud partagé",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CloudGym--pourquoi-lagent-parfait-choue-sur-un-cloud-partag-e3uah48",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131465800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff9421bca-be76-0952-a39d-f176066d0525.mp3",
+      "last_episode": "2026-12-16",
+      "last_episode_title": "IA de décision : le vrai prix d'un modèle qui s'abstient",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-de-dcision--le-vrai-prix-dun-modle-qui-sabstient-e3ua8kd",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131457101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F452855e9-4163-544e-ad49-b555ba0aea1e.mp3",
       "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "IA de décision : le vrai prix d'un modèle qui s'abstient",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-de-dcision--le-vrai-prix-dun-modle-qui-sabstient-e3ua8kd",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131457101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F452855e9-4163-544e-ad49-b555ba0aea1e.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Meta et le RGPD : quand l’Europe coupe court au délai national",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Meta-et-le-RGPD--quand-lEurope-coupe-court-au-dlai-national-e3ua8i3",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131457027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ffa879560-e28e-52d6-1368-2b591e99a714.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Modèles chinois, inférence US : où se loge la dépendance ?",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Modles-chinois--infrence-US--o-se-loge-la-dpendance-e3ua8fh",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Fc78c8e1a-ecc6-47f3-f3fe-b2ed5eae4a85.mp3",
+          "duration": 7
+        },
+        {
+          "title": "CLAIM Act : qui paie quand l'IA blesse un tiers sans faute ?",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CLAIM-Act--qui-paie-quand-lIA-blesse-un-tiers-sans-faute-e3ua8cm",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F7f375efe-93f4-22a2-c0e4-6b5ba4fa9ad7.mp3",
+          "duration": 7
+        },
+        {
+          "title": "TRACE Act : tracer le téléchargement de poids copiables ?",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/TRACE-Act--tracer-le-tlchargement-de-poids-copiables-e3ua8a7",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff5fe9403-2f3e-49a3-8cb2-1b88817850cf.mp3",
+          "duration": 7
+        },
+        {
+          "title": "NemesIIS (CVE-2026-142748) : du point d'entrée au chiffrement",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NemesIIS-CVE-2026-142748--du-point-dentre-au-chiffrement-e3ua87n",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456695/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F8df3aebd-3e64-5e1a-9d96-7b04db10cf7b.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Césaire, l'angle mort des IA",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Csaire--langle-mort-des-IA-e3q6b3v",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127134271/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F38340516-c373-c860-3552-637ff00e9f65.mp3",
+          "duration": 17
+        },
         {
           "title": "CloudGym : pourquoi l’agent parfait échoue sur un cloud partagé",
           "published": "2026-12-15",
@@ -3143,62 +3192,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/P-value-et-IA--faut-il-exiger-une-preuve-formelle-du-test-e3u7fsf",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131366223/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fde71fb7b-4771-ba29-6970-3f49cb110c93.mp3",
           "duration": 8
-        },
-        {
-          "title": "ICO et décisions automatisées : contrôler avant ou après ?",
-          "published": "2026-12-15",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ICO-et-dcisions-automatises--contrler-avant-ou-aprs-e3u7fq4",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131366148/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F9edc0e90-6a3d-cbf9-8899-4082085e8a8e.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Achats de médicaments à l'hôpital : quand l'IA pré-note",
-          "published": "2026-12-15",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Achats-de-mdicaments--lhpital--quand-lIA-pr-note-e3u7fnr",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131366075/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F3e901d53-2c29-2274-495d-d7ee71f15172.mp3",
-          "duration": 7
-        },
-        {
-          "title": "PostHog : pourquoi 329 clés se trouvaient dans les traces",
-          "published": "2026-12-15",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PostHog--pourquoi-329-cls-se-trouvaient-dans-les-traces-e3u7flb",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131365995/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fe2efd18a-c300-f35b-dfba-85fa80622763.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Cancer du sein et chimiothérapie : l’IA peut-elle décider ?",
-          "published": "2026-12-15",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cancer-du-sein-et-chimiothrapie--lIA-peut-elle-dcider-e3u7fig",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131365904/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fc4558c94-d29f-cbbb-51f7-fa623960fb65.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Cache KV et mémoire IA : le vrai bilan des 19 Mo",
-          "published": "2026-12-15",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cache-KV-et-mmoire-IA--le-vrai-bilan-des-19-Mo-e3u7fe4",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131365764/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fe0e49a3c-584b-d504-9997-4447c711f43f.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Google Cloud, Claude, OpenAI : le piège de l'agent unique ?",
-          "published": "2026-12-15",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Google-Cloud--Claude--OpenAI--le-pige-de-lagent-unique-e3u7fbe",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131365678/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F6bb85a11-ead3-a916-2f30-a265ba60e7d3.mp3",
-          "duration": 7
-        },
-        {
-          "title": "FDA et logiciels de santé : un bilan sans tous les incidents ?",
-          "published": "2026-12-15",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/FDA-et-logiciels-de-sant--un-bilan-sans-tous-les-incidents-e3u7f8e",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131365582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F77e0b9fd-da7c-6f19-a927-22c8acbcc1c0.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-16",
-      "episode_count": 1503,
+      "episode_count": 1510,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -3739,12 +3739,19 @@
       "image": "https://image.ausha.co/ZhBXHkkoSaY6hQTwfE13kxJNfOyoGJEZj5jl4x13_1400x1400.jpeg?t=1701792440",
       "author": "Anne-Laure de La Rivière",
       "description": "Dans l’œil de la cyber est un podcast d’exploration du numérique, de ses promesses et de ses zones d’ombre. Animé par Anne-Laure de La Rivière, il donne la parole à celles et ceux qui façonnent le…",
-      "last_episode": "2026-11-09",
-      "last_episode_title": "[S5E3] Narcotrafic, Temu, IA : la Douane peut-elle encore tout contrôler ?",
-      "last_episode_url": "https://podcast.ausha.co/dans-l-oeil-de-la-cyber/s5e3-narcotrafic-temu-ia-la-douane-peut-elle-encore-tout-controler",
-      "last_episode_audio": "https://audio.ausha.co/BQZNGF9lep0K.mp3?t=1794217578",
-      "last_episode_duration": 34,
+      "last_episode": "2026-12-16",
+      "last_episode_title": "[BUSINESS] Cybersécurité : qui gardera le contrôle à l’heure de l’IA ? avec Microsoft",
+      "last_episode_url": "https://podcast.ausha.co/dans-l-oeil-de-la-cyber/cybersecurite-qui-gardera-le-controle-a-l-heure-de-l-ia-philippe-limantour-microsoft",
+      "last_episode_audio": "https://audio.ausha.co/oaM2NFrOrJwD.mp3?t=1797343130",
+      "last_episode_duration": 47,
       "episodes": [
+        {
+          "title": "[BUSINESS] Cybersécurité : qui gardera le contrôle à l’heure de l’IA ? avec Microsoft",
+          "published": "2026-12-16",
+          "url": "https://podcast.ausha.co/dans-l-oeil-de-la-cyber/cybersecurite-qui-gardera-le-controle-a-l-heure-de-l-ia-philippe-limantour-microsoft",
+          "audio": "https://audio.ausha.co/oaM2NFrOrJwD.mp3?t=1797343130",
+          "duration": 47
+        },
         {
           "title": "[S5E3] Narcotrafic, Temu, IA : la Douane peut-elle encore tout contrôler ?",
           "published": "2026-11-09",
@@ -3807,20 +3814,13 @@
           "url": "https://podcast.ausha.co/dans-l-oeil-de-la-cyber/s4e1-ratp-dans-les-coulisses-numeriques-de-la-mobilite-urbaine",
           "audio": "https://audio.ausha.co/bVWQrfWY0w4n.mp3?t=1762783646",
           "duration": 42
-        },
-        {
-          "title": "[Extrait] ChatGPT en classe : l’avenir de l’apprentissage en question",
-          "published": "2025-09-03",
-          "url": "https://podcast.ausha.co/dans-l-oeil-de-la-cyber/extrait-chatgpt-en-classe-l-avenir-de-l-apprentissage-en-question",
-          "audio": "https://audio.ausha.co/bWGzYIV70MR3.mp3?t=1755783397",
-          "duration": 5
         }
       ],
       "frequency": "bimonthly",
-      "frequency_days": 49,
+      "frequency_days": 48,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-16",
-      "episode_count": 52,
+      "episode_count": 53,
       "average_duration": 35,
       "status": "active",
       "community_rating": 5.0,
@@ -6446,12 +6446,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-15",
-      "last_episode_title": "Why Internet Freedom Is Never Neutral | Tor Network Attacks #29 | CyberPodcast",
-      "last_episode_url": "https://www.youtube.com/watch?v=kbUUseN1aB4",
+      "last_episode": "2026-12-16",
+      "last_episode_title": "AI Security in Production: Red, Blue, and Purple Teams in Action",
+      "last_episode_url": "https://www.youtube.com/shorts/R95UsUa_B8E",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "AI Security in Production: Red, Blue, and Purple Teams in Action",
+          "published": "2026-12-16",
+          "url": "https://www.youtube.com/shorts/R95UsUa_B8E",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "Why Internet Freedom Is Never Neutral | Tor Network Attacks #29 | CyberPodcast",
           "published": "2026-12-15",
@@ -6512,13 +6519,6 @@
           "title": "Data Isolation as Frontline Defense in Agentic Architecture",
           "published": "2026-12-10",
           "url": "https://www.youtube.com/shorts/Zx1Un18E8KQ",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "OWASP AI Security: Gemini Memory Attack Explained",
-          "published": "2026-12-09",
-          "url": "https://www.youtube.com/shorts/JfhfK-Xshf0",
           "audio": null,
           "duration": null
         }
@@ -7790,7 +7790,7 @@
       ],
       "website": "https://techcafe.fr",
       "rss": "https://feeds.audiomeans.fr/feed/d6ddb849-3100-43b2-91a5-93f54fe4c4b5.xml",
-      "youtube": "https://youtu.be/3_xDHIrY9ZE",
+      "youtube": "https://youtu.be/7cdho_xcg_U",
       "spotify": "https://open.spotify.com/show/1MidB71rbYIRDIrcej073j",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/tech-caf%C3%A9-tech-ia/id916491698?uo=4",
       "linkedin": null,
@@ -7802,12 +7802,19 @@
       "image": "https://static.audiomeans.fr/img/podcast/6babef68-0aa0-4a2a-879a-97ff3bd55131.jpg",
       "author": "Guillaume Vendé",
       "description": "Tech Café : votre veille sur les nouvelles technologies chaque semaine",
-      "last_episode": "2026-12-12",
-      "last_episode_title": "Pico Space Pro : mieux que l'Apple Vision Pro, moins cher",
-      "last_episode_url": "https://techcafe.fr/pico-space-pro-mieux-que-lapple-vision-pro-moins-cher/",
-      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/25e2a8b8-ca34-4972-b735-61554d0c0aed.mp3?_=1796984746",
-      "last_episode_duration": 82,
+      "last_episode": "2026-12-16",
+      "last_episode_title": "Contrôle ton Mac à la voix à la vitesse de l'éclair avec ChatGPT Skydive",
+      "last_episode_url": "https://techcafe.fr/controle-ton-mac-a-la-voix-a-la-vitesse-de-leclair-avec-chatgpt-skydive/",
+      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/bd204570-4b81-4293-a4ca-ed92b40233d8.mp3?_=1797377406",
+      "last_episode_duration": 105,
       "episodes": [
+        {
+          "title": "Contrôle ton Mac à la voix à la vitesse de l'éclair avec ChatGPT Skydive",
+          "published": "2026-12-16",
+          "url": "https://techcafe.fr/controle-ton-mac-a-la-voix-a-la-vitesse-de-leclair-avec-chatgpt-skydive/",
+          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/bd204570-4b81-4293-a4ca-ed92b40233d8.mp3?_=1797377406",
+          "duration": 105
+        },
         {
           "title": "Pico Space Pro : mieux que l'Apple Vision Pro, moins cher",
           "published": "2026-12-12",
@@ -7870,21 +7877,14 @@
           "url": "https://techcafe.fr/le-kiki-de-jensen-huang-gouverne-le-monde/",
           "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/34345859-1ef6-4234-96bb-c1f3d5f135e4.mp3?_=1794348402",
           "duration": 95
-        },
-        {
-          "title": "L’IA nous fait gagner du temps. Pour quoi faire ? (interview Duduf)",
-          "published": "2026-11-08",
-          "url": "https://techcafe.fr/lia-nous-fait-gagner-du-temps-pour-quoi-faire-interview-duduf/",
-          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/4b14fdb4-aa33-4f0a-82c5-61514fe7927e.mp3?_=1794072971",
-          "duration": 108
         }
       ],
       "frequency": "weekly",
-      "frequency_days": 3,
+      "frequency_days": 4,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-16",
-      "episode_count": 567,
-      "average_duration": 86,
+      "episode_count": 568,
+      "average_duration": 87,
       "status": "active",
       "community_rating": 4.6,
       "community_rating_count": 14,
@@ -8080,12 +8080,19 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "author": "Wes Bos",
       "description": "Tasty treats for web developers and AI engineers.",
-      "last_episode": "2026-12-14",
-      "last_episode_title": "1063: XBOX Gatekeeping Nothing",
-      "last_episode_url": "https://syntax.fm/1063",
-      "last_episode_audio": "https://traffic.megaphone.fm/FSI3794023912.mp3",
-      "last_episode_duration": 72,
+      "last_episode": "2026-12-16",
+      "last_episode_title": "1064: Stop writing markdown for your AI",
+      "last_episode_url": "https://syntax.fm/1064",
+      "last_episode_audio": "https://traffic.megaphone.fm/FSI5471447919.mp3",
+      "last_episode_duration": 29,
       "episodes": [
+        {
+          "title": "1064: Stop writing markdown for your AI",
+          "published": "2026-12-16",
+          "url": "https://syntax.fm/1064",
+          "audio": "https://traffic.megaphone.fm/FSI5471447919.mp3",
+          "duration": 29
+        },
         {
           "title": "1063: XBOX Gatekeeping Nothing",
           "published": "2026-12-14",
@@ -8148,21 +8155,14 @@
           "url": "https://syntax.fm/1055",
           "audio": "https://traffic.megaphone.fm/FSI3647670844.mp3",
           "duration": 31
-        },
-        {
-          "title": "1054: Reddit Closing it’s Doors",
-          "published": "2026-11-09",
-          "url": "https://syntax.fm/1054",
-          "audio": "https://traffic.megaphone.fm/FSI5980748523.mp3",
-          "duration": 96
         }
       ],
       "frequency": "weekly",
       "frequency_days": 5,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-16",
-      "episode_count": 1063,
-      "average_duration": 69,
+      "episode_count": 1064,
+      "average_duration": 62,
       "status": "active",
       "community_rating": 4.5,
       "community_rating_count": 72,
@@ -8470,12 +8470,19 @@
       "image": "https://cdn.changelog.com/static/images/podcasts/podcast-original-f16d0363067166f241d080ee2e2d4a28.png",
       "author": "Changelog Media",
       "description": "Software's best weekly news brief, deep technical interviews & talk show.",
-      "last_episode": "2026-12-03",
-      "last_episode_title": "My wife made me build this (Interview)",
-      "last_episode_url": "https://changelog.com/podcast/694",
-      "last_episode_audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3",
-      "last_episode_duration": 140,
+      "last_episode": "2026-12-15",
+      "last_episode_title": "Let Detail sweat the details (Interview)",
+      "last_episode_url": "https://changelog.com/podcast/695",
+      "last_episode_audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3",
+      "last_episode_duration": 150,
       "episodes": [
+        {
+          "title": "Let Detail sweat the details (Interview)",
+          "published": "2026-12-15",
+          "url": "https://changelog.com/podcast/695",
+          "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3",
+          "duration": 150
+        },
         {
           "title": "My wife made me build this (Interview)",
           "published": "2026-12-03",
@@ -8538,21 +8545,14 @@
           "url": "https://changelog.com/podcast/686",
           "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/686/the-changelog-686.mp3",
           "duration": 163
-        },
-        {
-          "title": "Forking Cal.com to closed source (Interview)",
-          "published": "2026-09-03",
-          "url": "https://changelog.com/podcast/685",
-          "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/685/the-changelog-685.mp3",
-          "duration": 115
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-16",
-      "episode_count": 1023,
-      "average_duration": 107,
+      "episode_count": 1024,
+      "average_duration": 111,
       "status": "active",
       "community_rating": 4.7,
       "community_rating_count": 293,
@@ -9195,7 +9195,7 @@
       "average_duration": 58,
       "status": "active",
       "community_rating": 4.7,
-      "community_rating_count": 144,
+      "community_rating_count": 145,
       "platform": "autre",
       "hosting_platform": null,
       "listening_platforms": [

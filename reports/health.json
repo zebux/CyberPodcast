@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T03:22:34.908666+00:00",
+  "generated_at": "2026-12-16T14:44:19.534992+00:00",
   "mode": "network",
-  "duration_seconds": 10.83,
+  "duration_seconds": 13.26,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131465800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff9421bca-be76-0952-a39d-f176066d0525.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131457101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F452855e9-4163-544e-ad49-b555ba0aea1e.mp3"
         }
       }
     },
@@ -697,7 +697,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/BQZNGF9lep0K.mp3?t=1794217578"
+          "url": "https://audio.ausha.co/oaM2NFrOrJwD.mp3?t=1797343130"
         }
       }
     },
@@ -1456,7 +1456,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/25e2a8b8-ca34-4972-b735-61554d0c0aed.mp3?_=1796984746"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/bd204570-4b81-4293-a4ca-ed92b40233d8.mp3?_=1797377406"
         }
       }
     },
@@ -1502,7 +1502,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://traffic.megaphone.fm/FSI3794023912.mp3"
+          "url": "https://traffic.megaphone.fm/FSI5471447919.mp3"
         }
       }
     },
@@ -1571,7 +1571,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3"
+          "url": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3"
         }
       }
     },

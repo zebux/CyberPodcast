@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T20:15:27.983734+00:00",
+  "generated_at": "2026-12-17T23:46:23.522465+00:00",
   "mode": "network",
-  "duration_seconds": 8.26,
+  "duration_seconds": 26.02,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131608720/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fdba0e341-e5c6-4c72-16d7-283c22633713.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131610068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fb917005f-8f40-108e-5f5a-e4491f46c5b6.mp3"
         }
       }
     },
@@ -712,15 +712,15 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://dialogues-imaginaires.net/feed/"
+          "url": "https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg"
+          "url": "https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3"
+          "url": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3"
         }
       }
     },
@@ -743,7 +743,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://securite.fm/episodes/FrenchConnectionPodcast-Episode0x303.mp3"
+          "url": "https://securite.fm/episodes/FrenchConnectionPodcast-Episode0x304.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1663,7 +1663,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/572/stario-real-time-hypermedia-apps-in-python.mp3?v=2"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/573/polars-2.0-and-the-nanook-release.mp3?v=2"
         }
       }
     },
@@ -1682,7 +1682,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://files.realpython.com/media/real-python-logo-square.28474fda9228.png"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/3b/e2/6e/3be26e50-eb10-aee7-fd82-63d351127c77/mza_3921033404436162939.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1847,7 +1847,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3"
+          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3"
         }
       }
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:41:26.766438+00:00",
+  "generated_at": "2026-12-17T09:05:58.441822+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3115,12 +3115,19 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-16",
-      "last_episode_title": "Diplômes et universités : que vaut encore un devoir ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Diplmes-et-universits--que-vaut-encore-un-devoir-e3ua8re",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131457326/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F5ef00a96-921d-950a-218a-8e4b2393ed86.mp3",
-      "last_episode_duration": 8,
+      "last_episode": "2026-12-17",
+      "last_episode_title": "Laennec, le stéthoscope inventé par pudeur",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Laennec--le-stthoscope-invent-par-pudeur-e3q6b7d",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/127134381/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Facf9d94a-2248-3edf-ce41-75bffb09b33c.mp3",
+      "last_episode_duration": 16,
       "episodes": [
+        {
+          "title": "Laennec, le stéthoscope inventé par pudeur",
+          "published": "2026-12-17",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Laennec--le-stthoscope-invent-par-pudeur-e3q6b7d",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127134381/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Facf9d94a-2248-3edf-ce41-75bffb09b33c.mp3",
+          "duration": 16
+        },
         {
           "title": "Diplômes et universités : que vaut encore un devoir ?",
           "published": "2026-12-16",
@@ -3183,20 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Csaire--langle-mort-des-IA-e3q6b3v",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127134271/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F38340516-c373-c860-3552-637ff00e9f65.mp3",
           "duration": 17
-        },
-        {
-          "title": "CloudGym : pourquoi l’agent parfait échoue sur un cloud partagé",
-          "published": "2026-12-15",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CloudGym--pourquoi-lagent-parfait-choue-sur-un-cloud-partag-e3uah48",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131465800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff9421bca-be76-0952-a39d-f176066d0525.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-17",
-      "episode_count": 1512,
+      "episode_count": 1513,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -6114,12 +6114,19 @@
       "image": "https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png",
       "author": "Marc Frédéric GOMEZ",
       "description": "Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.",
-      "last_episode": "2026-12-16",
-      "last_episode_title": "Ep.821 - SAP NetWeaver, SimpleHelp - Flash info du mercredi 16 décembre 2026",
-      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-821-sap-netweaver-simplehelp-flash-info-du-mercredi-16-decembre-2026/",
-      "last_episode_audio": "https://track.podcastics.com/7830/446259.mp3",
-      "last_episode_duration": 16,
+      "last_episode": "2026-12-17",
+      "last_episode_title": "Ep.822 - Windows HTTP.sys, Cisco, F5 et Zyxel - Flash info du jeudi 17 décembre 2026",
+      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-822-windows-http-sys-cisco-f5-et-zyxel-flash-info-du-jeudi-17-decembre-2026/",
+      "last_episode_audio": "https://track.podcastics.com/7830/446285.mp3",
+      "last_episode_duration": 12,
       "episodes": [
+        {
+          "title": "Ep.822 - Windows HTTP.sys, Cisco, F5 et Zyxel - Flash info du jeudi 17 décembre 2026",
+          "published": "2026-12-17",
+          "url": "https://www.radiocsirt.org/podcast/ep-822-windows-http-sys-cisco-f5-et-zyxel-flash-info-du-jeudi-17-decembre-2026/",
+          "audio": "https://track.podcastics.com/7830/446285.mp3",
+          "duration": 12
+        },
         {
           "title": "Ep.821 - SAP NetWeaver, SimpleHelp - Flash info du mercredi 16 décembre 2026",
           "published": "2026-12-16",
@@ -6182,20 +6189,13 @@
           "url": "https://www.radiocsirt.org/podcast/ep-813-rejetto-hfs-typo3-flash-info-du-mardi-1er-decembre-2026/",
           "audio": "https://track.podcastics.com/7830/441934.mp3",
           "duration": 21
-        },
-        {
-          "title": "Ep.812 - libheif, Dell SONiC - Flash info du lundi 30 novembre 2026",
-          "published": "2026-11-30",
-          "url": "https://www.radiocsirt.org/podcast/ep-812-libheif-dell-sonic-flash-info-du-lundi-30-novembre-2026/",
-          "audio": "https://track.podcastics.com/7830/441736.mp3",
-          "duration": 17
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-17",
-      "episode_count": 827,
+      "episode_count": 828,
       "average_duration": 14,
       "status": "active",
       "community_rating": 4.9,
@@ -8730,12 +8730,19 @@
       "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d609b60f7cc16bfd0e6416ce8d5596ec.jpg",
       "author": "Carl Franklin",
       "description": ".NET Rocks! is an Internet Audio Talk Show for Microsoft .NET Developers.",
-      "last_episode": "2026-12-10",
-      "last_episode_title": "Azure Durable Tasks with Tamir Dresher",
-      "last_episode_url": "https://www.spreaker.com/episode/azure-durable-tasks-with-tamir-dresher--76880449",
-      "last_episode_audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76880449/dotnetrocks_2032_azure_durable_tasks.mp3",
-      "last_episode_duration": 54,
+      "last_episode": "2026-12-17",
+      "last_episode_title": "Do IDEs Still Matter with Isaac Levin",
+      "last_episode_url": "https://www.spreaker.com/episode/do-ides-still-matter-with-isaac-levin--77101342",
+      "last_episode_audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77101342/dotnetrocks_2033_do_ides_still_matter.mp3",
+      "last_episode_duration": 68,
       "episodes": [
+        {
+          "title": "Do IDEs Still Matter with Isaac Levin",
+          "published": "2026-12-17",
+          "url": "https://www.spreaker.com/episode/do-ides-still-matter-with-isaac-levin--77101342",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77101342/dotnetrocks_2033_do_ides_still_matter.mp3",
+          "duration": 68
+        },
         {
           "title": "Azure Durable Tasks with Tamir Dresher",
           "published": "2026-12-10",
@@ -8798,20 +8805,13 @@
           "url": "https://www.spreaker.com/episode/ai-in-live-broadcast-with-tim-huckaby--75613699",
           "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75613699/dotnetrocks_2024_ai_in_live_broadcast.mp3",
           "duration": 67
-        },
-        {
-          "title": "Critter Stack Update with Jeremy Miller",
-          "published": "2026-10-07",
-          "url": "https://www.spreaker.com/episode/critter-stack-update-with-jeremy-miller--75608463",
-          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75608463/dotnetrocks_2023_critter_stack_update.mp3",
-          "duration": 55
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-17",
-      "episode_count": 2026,
+      "episode_count": 2027,
       "average_duration": 57,
       "status": "active",
       "community_rating": 4.6,

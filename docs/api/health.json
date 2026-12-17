@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T02:41:26.651140+00:00",
+  "generated_at": "2026-12-17T09:05:58.307890+00:00",
   "mode": "network",
-  "duration_seconds": 10.31,
+  "duration_seconds": 17.96,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131457326/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F5ef00a96-921d-950a-218a-8e4b2393ed86.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/127134381/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Facf9d94a-2248-3edf-ce41-75bffb09b33c.mp3"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/446259.mp3"
+          "url": "https://track.podcastics.com/7830/446285.mp3"
         }
       }
     },
@@ -1617,7 +1617,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76880449/dotnetrocks_2032_azure_durable_tasks.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77101342/dotnetrocks_2033_do_ides_still_matter.mp3"
         }
       }
     },

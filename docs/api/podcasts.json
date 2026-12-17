@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:58:40.513225+00:00",
+  "generated_at": "2026-12-17T20:15:28.111832+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -1280,12 +1280,19 @@
       "image": "https://static.feedpress.com/logo/packetpushersweeklypodcast-653bc236a0040.png",
       "author": "Packet Pushers",
       "description": "Heavy Networking is an unabashedly nerdy dive into all things networking. On air since 2010, it’s the flagship show of the Packet Pushers podcast network.",
-      "last_episode": "2026-12-11",
-      "last_episode_title": "HN854: How HPE Networking Is Extending Agentic AI Across Its Portfolio (Sponsored)",
-      "last_episode_url": "https://packetpushers.net/podcasts/heavy-networking/hn854-how-hpe-networking-is-extending-agentic-ai-across-its-portfolio-sponsored/",
-      "last_episode_audio": "https://feeds.packetpushers.net/link/12486/17568685/HN854.mp3",
-      "last_episode_duration": 50,
+      "last_episode": "2026-12-17",
+      "last_episode_title": "HN855: Enabling The Software Defined Vehicle",
+      "last_episode_url": "https://packetpushers.net/podcasts/heavy-networking/hn855-enabling-the-software-defined-vehicle/",
+      "last_episode_audio": "https://feeds.packetpushers.net/link/12486/17571812/HN855.mp3",
+      "last_episode_duration": 49,
       "episodes": [
+        {
+          "title": "HN855: Enabling The Software Defined Vehicle",
+          "published": "2026-12-17",
+          "url": "https://packetpushers.net/podcasts/heavy-networking/hn855-enabling-the-software-defined-vehicle/",
+          "audio": "https://feeds.packetpushers.net/link/12486/17571812/HN855.mp3",
+          "duration": 49
+        },
         {
           "title": "HN854: How HPE Networking Is Extending Agentic AI Across Its Portfolio (Sponsored)",
           "published": "2026-12-11",
@@ -1348,13 +1355,6 @@
           "url": "https://packetpushers.net/podcasts/heavy-networking/hn846-how-meter-built-a-topology-design-tool-to-speed-deployments-from-hours-to-seconds-sponsored/",
           "audio": "https://feeds.packetpushers.net/link/12486/17499034/HN846.mp3",
           "duration": 60
-        },
-        {
-          "title": "HN845: Real Life Use Cases for BGP Monitoring Protocol (BMP)",
-          "published": "2026-10-09",
-          "url": "https://packetpushers.net/podcasts/heavy-networking/hn845-real-life-use-cases-for-bgp-monitoring-protocol-bmp/",
-          "audio": "https://feeds.packetpushers.net/link/12486/17492860/HN845.mp3",
-          "duration": 59
         }
       ],
       "frequency": "weekly",
@@ -3116,32 +3116,11 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-17",
-      "last_episode_title": "OUTSCALE sur AWS Marketplace : souverain sous guichet ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OUTSCALE-sur-AWS-Marketplace--souverain-sous-guichet-e3ueufr",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F4ddbc3f9-8d5d-9126-e467-e2fc190762cf.mp3",
+      "last_episode_title": "OpenAI : qui peut payer le permis d’entraîner les modèles ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--qui-peut-payer-le-permis-dentraner-les-modles-e3uesmg",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131608720/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fdba0e341-e5c6-4c72-16d7-283c22633713.mp3",
       "last_episode_duration": 7,
       "episodes": [
-        {
-          "title": "OUTSCALE sur AWS Marketplace : souverain sous guichet ?",
-          "published": "2026-12-17",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OUTSCALE-sur-AWS-Marketplace--souverain-sous-guichet-e3ueufr",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F4ddbc3f9-8d5d-9126-e467-e2fc190762cf.mp3",
-          "duration": 7
-        },
-        {
-          "title": "NVIDIA CUDA : OpenAssembler ouvre le code mais perd le duel",
-          "published": "2026-12-17",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NVIDIA-CUDA--OpenAssembler-ouvre-le-code-mais-perd-le-duel-e3uetli",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131609714/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F40f00bf6-f41c-123e-a1a8-addfa297a185.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Claude Code : pourquoi l’outil de code rédige plus de docs",
-          "published": "2026-12-17",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-Code--pourquoi-loutil-de-code-rdige-plus-de-docs-e3uespi",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131608818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F42474e6a-11e1-7254-cbc7-6b9840212cec.mp3",
-          "duration": 7
-        },
         {
           "title": "OpenAI : qui peut payer le permis d’entraîner les modèles ?",
           "published": "2026-12-17",
@@ -3190,13 +3169,34 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Modles-chinois--infrence-US--o-se-loge-la-dpendance-e3ua8fh",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Fc78c8e1a-ecc6-47f3-f3fe-b2ed5eae4a85.mp3",
           "duration": 7
+        },
+        {
+          "title": "CLAIM Act : qui paie quand l'IA blesse un tiers sans faute ?",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CLAIM-Act--qui-paie-quand-lIA-blesse-un-tiers-sans-faute-e3ua8cm",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F7f375efe-93f4-22a2-c0e4-6b5ba4fa9ad7.mp3",
+          "duration": 7
+        },
+        {
+          "title": "TRACE Act : tracer le téléchargement de poids copiables ?",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/TRACE-Act--tracer-le-tlchargement-de-poids-copiables-e3ua8a7",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff5fe9403-2f3e-49a3-8cb2-1b88817850cf.mp3",
+          "duration": 7
+        },
+        {
+          "title": "NemesIIS (CVE-2026-142748) : du point d'entrée au chiffrement",
+          "published": "2026-12-16",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NemesIIS-CVE-2026-142748--du-point-dentre-au-chiffrement-e3ua87n",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456695/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F8df3aebd-3e64-5e1a-9d96-7b04db10cf7b.mp3",
+          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-17",
-      "episode_count": 1517,
+      "episode_count": 1516,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -9981,16 +9981,11 @@
         "Castbox"
       ],
       "topics": [
-        "IA"
+        "IA",
+        "LLM"
       ],
       "tags": [
-        "Technology",
-        "ai",
-        "machine learning",
-        "deep learning",
-        "artificial intelligence",
-        "neural networks",
-        "computer vision"
+        "LLM"
       ]
     },
     {

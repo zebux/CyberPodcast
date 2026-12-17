@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T15:58:40.410537+00:00",
+  "generated_at": "2026-12-17T20:15:27.983734+00:00",
   "mode": "network",
-  "duration_seconds": 16.95,
+  "duration_seconds": 8.26,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -260,7 +260,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://feeds.packetpushers.net/link/12486/17568685/HN854.mp3"
+          "url": "https://feeds.packetpushers.net/link/12486/17571812/HN855.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131610555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F4ddbc3f9-8d5d-9126-e467-e2fc190762cf.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131608720/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fdba0e341-e5c6-4c72-16d7-283c22633713.mp3"
         }
       }
     },

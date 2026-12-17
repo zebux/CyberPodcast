@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:05:58.441822+00:00",
+  "generated_at": "2026-12-17T15:58:40.513225+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3116,11 +3116,39 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-17",
-      "last_episode_title": "Laennec, le stéthoscope inventé par pudeur",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Laennec--le-stthoscope-invent-par-pudeur-e3q6b7d",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/127134381/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Facf9d94a-2248-3edf-ce41-75bffb09b33c.mp3",
-      "last_episode_duration": 16,
+      "last_episode_title": "OUTSCALE sur AWS Marketplace : souverain sous guichet ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OUTSCALE-sur-AWS-Marketplace--souverain-sous-guichet-e3ueufr",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F4ddbc3f9-8d5d-9126-e467-e2fc190762cf.mp3",
+      "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "OUTSCALE sur AWS Marketplace : souverain sous guichet ?",
+          "published": "2026-12-17",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OUTSCALE-sur-AWS-Marketplace--souverain-sous-guichet-e3ueufr",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F4ddbc3f9-8d5d-9126-e467-e2fc190762cf.mp3",
+          "duration": 7
+        },
+        {
+          "title": "NVIDIA CUDA : OpenAssembler ouvre le code mais perd le duel",
+          "published": "2026-12-17",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NVIDIA-CUDA--OpenAssembler-ouvre-le-code-mais-perd-le-duel-e3uetli",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131609714/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F40f00bf6-f41c-123e-a1a8-addfa297a185.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Claude Code : pourquoi l’outil de code rédige plus de docs",
+          "published": "2026-12-17",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-Code--pourquoi-loutil-de-code-rdige-plus-de-docs-e3uespi",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131608818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F42474e6a-11e1-7254-cbc7-6b9840212cec.mp3",
+          "duration": 7
+        },
+        {
+          "title": "OpenAI : qui peut payer le permis d’entraîner les modèles ?",
+          "published": "2026-12-17",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--qui-peut-payer-le-permis-dentraner-les-modles-e3uesmg",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131608720/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fdba0e341-e5c6-4c72-16d7-283c22633713.mp3",
+          "duration": 7
+        },
         {
           "title": "Laennec, le stéthoscope inventé par pudeur",
           "published": "2026-12-17",
@@ -3162,41 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Modles-chinois--infrence-US--o-se-loge-la-dpendance-e3ua8fh",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Fc78c8e1a-ecc6-47f3-f3fe-b2ed5eae4a85.mp3",
           "duration": 7
-        },
-        {
-          "title": "CLAIM Act : qui paie quand l'IA blesse un tiers sans faute ?",
-          "published": "2026-12-16",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CLAIM-Act--qui-paie-quand-lIA-blesse-un-tiers-sans-faute-e3ua8cm",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F7f375efe-93f4-22a2-c0e4-6b5ba4fa9ad7.mp3",
-          "duration": 7
-        },
-        {
-          "title": "TRACE Act : tracer le téléchargement de poids copiables ?",
-          "published": "2026-12-16",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/TRACE-Act--tracer-le-tlchargement-de-poids-copiables-e3ua8a7",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff5fe9403-2f3e-49a3-8cb2-1b88817850cf.mp3",
-          "duration": 7
-        },
-        {
-          "title": "NemesIIS (CVE-2026-142748) : du point d'entrée au chiffrement",
-          "published": "2026-12-16",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NemesIIS-CVE-2026-142748--du-point-dentre-au-chiffrement-e3ua87n",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131456695/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F8df3aebd-3e64-5e1a-9d96-7b04db10cf7b.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Césaire, l'angle mort des IA",
-          "published": "2026-12-16",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Csaire--langle-mort-des-IA-e3q6b3v",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127134271/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F38340516-c373-c860-3552-637ff00e9f65.mp3",
-          "duration": 17
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-17",
-      "episode_count": 1513,
+      "episode_count": 1517,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -3340,7 +3340,7 @@
       ],
       "website": null,
       "rss": "https://feed.ausha.co/DEzWetYgJnD2",
-      "youtube": "https://www.youtube.com/channel/UCd0NPBi7F6XdCmBUFUYRjXA",
+      "youtube": "https://www.youtube.com/@compliancewithoutcoma",
       "spotify": "https://open.spotify.com/show/73rT4qSCdNDq3fiambhIC1",
       "apple_podcast": "https://podcasts.apple.com/fr/podcast/compliance-without-coma/id1809743806?uo=4",
       "linkedin": null,
@@ -3724,7 +3724,7 @@
       ],
       "website": null,
       "rss": "https://feed.ausha.co/BxpxZc2aQMrl",
-      "youtube": "https://www.youtube.com/channel/UC0oNjS8u8sYl4mH_YlycE1A",
+      "youtube": "https://www.youtube.com/@gatewatcherofficial",
       "spotify": "https://open.spotify.com/show/5AA4H4YspoRu4MZ4K0QRld",
       "apple_podcast": "https://podcasts.apple.com/fr/podcast/dans-l%C5%93il-de-la-cyber/id1594557345?uo=4",
       "linkedin": null,
@@ -6443,12 +6443,26 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-16",
-      "last_episode_title": "AI Security in Production: Red, Blue, and Purple Teams in Action",
-      "last_episode_url": "https://www.youtube.com/shorts/R95UsUa_B8E",
+      "last_episode": "2026-12-17",
+      "last_episode_title": "OWASP AI Security: Why Traditional Cybersecurity Fails Against Generative AI",
+      "last_episode_url": "https://www.youtube.com/shorts/-xWiUHOWOa8",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "OWASP AI Security: Why Traditional Cybersecurity Fails Against Generative AI",
+          "published": "2026-12-17",
+          "url": "https://www.youtube.com/shorts/-xWiUHOWOa8",
+          "audio": null,
+          "duration": null
+        },
+        {
+          "title": "13 Years of Tor Attacks Explained | Paper Breakdown #25 | CyberPodcast",
+          "published": "2026-12-17",
+          "url": "https://www.youtube.com/watch?v=PTU1iz8zTHM",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "AI Security in Production: Red, Blue, and Purple Teams in Action",
           "published": "2026-12-16",
@@ -6502,20 +6516,6 @@
           "title": "AI Agents & Tool Misuse in Cloud Security",
           "published": "2026-12-11",
           "url": "https://www.youtube.com/shorts/a8E82ShEU8k",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "Topology of Dark Networks: How Criminal Networks Stay Resilient | Paper Breakdown #24 | CyberPodcast",
-          "published": "2026-12-10",
-          "url": "https://www.youtube.com/watch?v=hYShqwyfT40",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "Data Isolation as Frontline Defense in Agentic Architecture",
-          "published": "2026-12-10",
-          "url": "https://www.youtube.com/shorts/Zx1Un18E8KQ",
           "audio": null,
           "duration": null
         }
@@ -7486,7 +7486,7 @@
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-17",
-      "episode_count": 770,
+      "episode_count": 771,
       "average_duration": 61,
       "status": "active",
       "community_rating": 4.8,
@@ -7652,7 +7652,7 @@
       ],
       "website": null,
       "rss": "https://feed.ausha.co/aOeG3uNw2QrW",
-      "youtube": "https://www.youtube.com/channel/UCQZ9fN69sDNl1oItZmn7dAw",
+      "youtube": "https://www.youtube.com/@alec-agile-gardener",
       "spotify": "https://open.spotify.com/show/0btVq1hBSKAgsLTuSFecLO",
       "apple_podcast": "https://podcasts.apple.com/fr/podcast/la-cave/id1788778471?uo=4",
       "linkedin": null,
@@ -8336,12 +8336,19 @@
       "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png",
       "author": "Software Engineering Daily",
       "description": "Technical interviews about software topics.",
-      "last_episode": "2026-12-15",
-      "last_episode_title": "Python 3.15 and the Future of the Language",
-      "last_episode_url": "https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/",
-      "last_episode_audio": "https://media.transistor.fm/aa7e8945/bff0c668.mp3",
-      "last_episode_duration": 52,
+      "last_episode": "2026-12-17",
+      "last_episode_title": "Inside Meta’s Open-Source Build System",
+      "last_episode_url": "https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/",
+      "last_episode_audio": "https://media.transistor.fm/28d7c44b/7a20e98e.mp3",
+      "last_episode_duration": 53,
       "episodes": [
+        {
+          "title": "Inside Meta’s Open-Source Build System",
+          "published": "2026-12-17",
+          "url": "https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/",
+          "audio": "https://media.transistor.fm/28d7c44b/7a20e98e.mp3",
+          "duration": 53
+        },
         {
           "title": "Python 3.15 and the Future of the Language",
           "published": "2026-12-15",
@@ -8404,17 +8411,10 @@
           "url": "https://softwareengineeringdaily.com/podcasts/the-technical-interview-is-broken/",
           "audio": "https://media.transistor.fm/50acc20a/0fdf3086.mp3",
           "duration": 54
-        },
-        {
-          "title": "Fraud Prevention in the Age of AI Agents",
-          "published": "2026-11-12",
-          "url": "https://softwareengineeringdaily.com/podcasts/fraud-prevention-in-the-age-of-ai-agents/",
-          "audio": "https://media.transistor.fm/3f1bbc6b/58868328.mp3",
-          "duration": 42
         }
       ],
-      "frequency": "weekly",
-      "frequency_days": 5,
+      "frequency": "daily",
+      "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-17",
       "episode_count": 104,
@@ -9885,12 +9885,19 @@
       "image": "https://img.transistorcdn.com/WMlp2ug34XB6LDJ3-vnzti_-_y144LUlFW0Xzzn3fss/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wMTZi/ZWJmNWIwNDdmYTcw/NGJjMTExZjNjZmYy/M2ZjNS5wbmc.jpg",
       "author": "Daniel Whitenack and Chris Benson",
       "description": "Making artificial intelligence practical, productive & accessible to everyone.",
-      "last_episode": "2026-12-10",
-      "last_episode_title": "Building Safer AI Agents: Zero Trust & Risk Management",
-      "last_episode_url": "https://share.transistor.fm/s/0c5ed172",
-      "last_episode_audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3",
-      "last_episode_duration": 46,
+      "last_episode": "2026-12-17",
+      "last_episode_title": "An AI Agent Walks Into a Bank…",
+      "last_episode_url": "https://share.transistor.fm/s/687949d4",
+      "last_episode_audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/687949d4/fee7ab4b.mp3",
+      "last_episode_duration": 51,
       "episodes": [
+        {
+          "title": "An AI Agent Walks Into a Bank…",
+          "published": "2026-12-17",
+          "url": "https://share.transistor.fm/s/687949d4",
+          "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/687949d4/fee7ab4b.mp3",
+          "duration": 51
+        },
         {
           "title": "Building Safer AI Agents: Zero Trust & Risk Management",
           "published": "2026-12-10",
@@ -9953,21 +9960,14 @@
           "url": "https://share.transistor.fm/s/4f81adfa",
           "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/4f81adfa/85758bdc.mp3",
           "duration": 44
-        },
-        {
-          "title": "Narrative intelligence and the human advantage",
-          "published": "2026-10-08",
-          "url": "https://share.transistor.fm/s/f2fcb677",
-          "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/f2fcb677/ee0419b3.mp3",
-          "duration": 44
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-17",
-      "episode_count": 386,
-      "average_duration": 47,
+      "episode_count": 387,
+      "average_duration": 48,
       "status": "active",
       "community_rating": 4.3,
       "community_rating_count": 204,
@@ -10008,7 +10008,7 @@
       ],
       "website": "https://www.latent.space/",
       "rss": "https://api.substack.com/feed/podcast/1084089.rss",
-      "youtube": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+      "youtube": "https://www.youtube.com/watch?v=SX1e13JPYvA",
       "spotify": "https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350",
       "linkedin": null,

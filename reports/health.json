@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T09:05:58.307890+00:00",
+  "generated_at": "2026-12-17T15:58:40.410537+00:00",
   "mode": "network",
-  "duration_seconds": 17.96,
+  "duration_seconds": 16.95,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/127134381/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Facf9d94a-2248-3edf-ce41-75bffb09b33c.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131610555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F4ddbc3f9-8d5d-9126-e467-e2fc190762cf.mp3"
         }
       }
     },
@@ -1548,7 +1548,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/aa7e8945/bff0c668.mp3"
+          "url": "https://media.transistor.fm/28d7c44b/7a20e98e.mp3"
         }
       }
     },
@@ -1824,7 +1824,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/687949d4/fee7ab4b.mp3"
         }
       }
     },

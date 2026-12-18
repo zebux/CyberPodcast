@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T03:14:44.036178+00:00",
+  "generated_at": "2026-12-18T09:56:57.219397+00:00",
   "mode": "network",
-  "duration_seconds": 8.33,
+  "duration_seconds": 9.98,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -237,7 +237,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/1a5f4cb9-ffdf-421a-9c20-bd154fa82ad9.mp3"
+          "url": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/38f18001-b66b-494f-8d2f-3be6b37c96f4.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131610068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fb917005f-8f40-108e-5f5a-e4491f46c5b6.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131610555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F4ddbc3f9-8d5d-9126-e467-e2fc190762cf.mp3"
         }
       }
     },
@@ -628,7 +628,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/l2eKRClnX0V2.mp3?t=1796846493"
+          "url": "https://audio.ausha.co/Oqg9RiEn14Yw.mp3?t=1797531245"
         }
       }
     },
@@ -1157,7 +1157,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/DPG6wTzPk2Yp.mp3?t=1796812311"
+          "url": "https://audio.ausha.co/lDR1LF6NG72p.mp3?t=1797586009"
         }
       }
     },

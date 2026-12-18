@@ -905,12 +905,17 @@ podcasts:
   image: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/9/9b74150b-3553-49dc-8332-f89bbbba9f92/cover.jpg?v=1
   author: Software Defined Talk LLC
   description: A podcast about Enterprise Software and Cloud Computing that doesn't take itself too seriously.
-  last_episode: '2026-12-11'
-  last_episode_title: 'Episode 602: It''s the Outcome Machine'
-  last_episode_url: https://www.softwaredefinedtalk.com/602
-  last_episode_audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/1a5f4cb9-ffdf-421a-9c20-bd154fa82ad9.mp3
-  last_episode_duration: 66
+  last_episode: '2026-12-18'
+  last_episode_title: 'Episode 603: It''s the Robot''s Fault'
+  last_episode_url: https://www.softwaredefinedtalk.com/603
+  last_episode_audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/38f18001-b66b-494f-8d2f-3be6b37c96f4.mp3
+  last_episode_duration: 57
   episodes:
+  - title: 'Episode 603: It''s the Robot''s Fault'
+    published: '2026-12-18'
+    url: https://www.softwaredefinedtalk.com/603
+    audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/38f18001-b66b-494f-8d2f-3be6b37c96f4.mp3
+    duration: 57
   - title: 'Episode 602: It''s the Outcome Machine'
     published: '2026-12-11'
     url: https://www.softwaredefinedtalk.com/602
@@ -956,17 +961,12 @@ podcasts:
     url: https://www.softwaredefinedtalk.com/594
     audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/bf37b187-8b2c-46f1-833f-0001038d2cb5.mp3
     duration: 47
-  - title: 'Episode 593: Markdown for the Masses'
-    published: '2026-10-09'
-    url: https://www.softwaredefinedtalk.com/593
-    audio: https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/2de6f331-e510-488e-84e8-15a092a8ed2b.mp3
-    duration: 67
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-18'
-  episode_count: 549
-  average_duration: 61
+  episode_count: 550
+  average_duration: 60
   status: active
   community_rating: 4.7
   community_rating_count: 69
@@ -2453,36 +2453,11 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2026-12-17'
-  last_episode_title: 'Akira : casser l’hébergeur stoppe-t-il un ransomware ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Akira--casser-lhbergeur-stoppe-t-il-un-ransomware-e3ueu0k
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131610068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fb917005f-8f40-108e-5f5a-e4491f46c5b6.mp3
+  last_episode_title: 'OUTSCALE sur AWS Marketplace : souverain sous guichet ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OUTSCALE-sur-AWS-Marketplace--souverain-sous-guichet-e3ueufr
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131610555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F4ddbc3f9-8d5d-9126-e467-e2fc190762cf.mp3
   last_episode_duration: 7
   episodes:
-  - title: 'Akira : casser l’hébergeur stoppe-t-il un ransomware ?'
-    published: '2026-12-17'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Akira--casser-lhbergeur-stoppe-t-il-un-ransomware-e3ueu0k
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131610068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fb917005f-8f40-108e-5f5a-e4491f46c5b6.mp3
-    duration: 7
-  - title: 'Tax AI Data Centers Act : faut-il taxer les kWh de l’IA ?'
-    published: '2026-12-17'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tax-AI-Data-Centers-Act--faut-il-taxer-les-kWh-de-lIA-e3uetuh
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131610001/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F1f4c6347-323f-b5ad-c9ed-a1e3cd402cd1.mp3
-    duration: 7
-  - title: 'Services publics : Gemini devient-il un guichet officieux ?'
-    published: '2026-12-17'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Services-publics--Gemini-devient-il-un-guichet-officieux-e3uetr3
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131609891/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F02aff76c-1750-3619-5e20-c929154ad8de.mp3
-    duration: 8
-  - title: 'Anthropic, OpenAI, Meta : vers une police interplateformes ?'
-    published: '2026-12-17'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic--OpenAI--Meta--vers-une-police-interplateformes-e3uev9k
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131611380/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F654426c3-d9a5-c314-a0e3-67ce49f5ee49.mp3
-    duration: 7
-  - title: 'Hugging Face : comment le cache ampute les téléchargements'
-    published: '2026-12-17'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Hugging-Face--comment-le-cache-ampute-les-tlchargements-e3ueto7
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131609799/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F12091117-0240-1972-bc25-10078f02803a.mp3
-    duration: 7
   - title: 'OUTSCALE sur AWS Marketplace : souverain sous guichet ?'
     published: '2026-12-17'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OUTSCALE-sur-AWS-Marketplace--souverain-sous-guichet-e3ueufr
@@ -2508,11 +2483,36 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Laennec--le-stthoscope-invent-par-pudeur-e3q6b7d
     audio: https://anchor.fm/s/11065f6ec/podcast/play/127134381/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Facf9d94a-2248-3edf-ce41-75bffb09b33c.mp3
     duration: 16
+  - title: 'Diplômes et universités : que vaut encore un devoir ?'
+    published: '2026-12-16'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Diplmes-et-universits--que-vaut-encore-un-devoir-e3ua8re
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131457326/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F5ef00a96-921d-950a-218a-8e4b2393ed86.mp3
+    duration: 8
+  - title: 'IA médicale à Parkland : qui paie la surveillance clinique ?'
+    published: '2026-12-16'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-mdicale--Parkland--qui-paie-la-surveillance-clinique-e3ua8ns
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131457212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ff60da985-9122-610d-7fc8-43171c17f2fe.mp3
+    duration: 7
+  - title: 'IA de décision : le vrai prix d''un modèle qui s''abstient'
+    published: '2026-12-16'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-de-dcision--le-vrai-prix-dun-modle-qui-sabstient-e3ua8kd
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131457101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F452855e9-4163-544e-ad49-b555ba0aea1e.mp3
+    duration: 7
+  - title: 'Meta et le RGPD : quand l’Europe coupe court au délai national'
+    published: '2026-12-16'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Meta-et-le-RGPD--quand-lEurope-coupe-court-au-dlai-national-e3ua8i3
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131457027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Ffa879560-e28e-52d6-1368-2b591e99a714.mp3
+    duration: 8
+  - title: 'Modèles chinois, inférence US : où se loge la dépendance ?'
+    published: '2026-12-16'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Modles-chinois--infrence-US--o-se-loge-la-dpendance-e3ua8fh
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131456945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Fc78c8e1a-ecc6-47f3-f3fe-b2ed5eae4a85.mp3
+    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-18'
-  episode_count: 1522
+  episode_count: 1517
   average_duration: 7
   status: active
   community_rating: null
@@ -2639,12 +2639,17 @@ podcasts:
   image: https://image.ausha.co/hNH1ZYD9kDdqrWgFHAufGnZUjq7wpZN8gNVJdajQ_1400x1400.jpeg?t=1795087059
   author: Fabrice De Paepe
   description: 🔐 Normes. Risques. Gouvernance. Sans prise de tête. Bienvenue dans Compliance Without Coma®, le podcast qui parle de sécurité de l’information, de conformité, de risques et de normes… sans jargon et…
-  last_episode: '2026-12-11'
-  last_episode_title: Dans les coulisses d'un comité ISO20000 avec Dominick Boutet | EP90
-  last_episode_url: https://podcast.ausha.co/compliance-without-coma/dans-les-coulisse-d-un-comite-iso20000-avec-dominick-boutet-ep90
-  last_episode_audio: https://audio.ausha.co/l2eKRClnX0V2.mp3?t=1796846493
-  last_episode_duration: 83
+  last_episode: '2026-12-18'
+  last_episode_title: Le business voulait que les clients puissent insérer des clés USB dans les magasins | EP91
+  last_episode_url: https://podcast.ausha.co/compliance-without-coma/le-business-voulait-que-les-clients-puissent-inserer-des-cles-usb-dans-les-magasins-ep91
+  last_episode_audio: https://audio.ausha.co/Oqg9RiEn14Yw.mp3?t=1797531245
+  last_episode_duration: 20
   episodes:
+  - title: Le business voulait que les clients puissent insérer des clés USB dans les magasins | EP91
+    published: '2026-12-18'
+    url: https://podcast.ausha.co/compliance-without-coma/le-business-voulait-que-les-clients-puissent-inserer-des-cles-usb-dans-les-magasins-ep91
+    audio: https://audio.ausha.co/Oqg9RiEn14Yw.mp3?t=1797531245
+    duration: 20
   - title: Dans les coulisses d'un comité ISO20000 avec Dominick Boutet | EP90
     published: '2026-12-11'
     url: https://podcast.ausha.co/compliance-without-coma/dans-les-coulisse-d-un-comite-iso20000-avec-dominick-boutet-ep90
@@ -2690,17 +2695,12 @@ podcasts:
     url: https://podcast.ausha.co/compliance-without-coma/bug-bounty-l-intelligence-artificielle-va-t-elle-vraiment-tuer-les-hackers-ethiques-demain-ep82
     audio: https://audio.ausha.co/o9GAmNSWDjLL.mp3?t=1792085636
     duration: 9
-  - title: Le RSSI veut garder tous les logs. Le DPO veut tout effacer | EP81
-    published: '2026-10-09'
-    url: https://podcast.ausha.co/compliance-without-coma/le-rssi-veut-garder-tous-les-logs-le-dpo-veut-tout-effacer-ep81
-    audio: https://audio.ausha.co/xArKZIk03jWr.mp3?t=1791435770
-    duration: 9
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-18'
-  episode_count: 91
-  average_duration: 10
+  episode_count: 92
+  average_duration: 11
   status: active
   community_rating: null
   community_rating_count: null
@@ -4910,12 +4910,17 @@ podcasts:
   image: https://image.ausha.co/c3yW5F56nIhAY9CDNIzAvfwemve0u3qpH8ZClSNI_1400x1400.jpeg?t=1736074692
   author: Maya Douadi
   description: De la cybersécurité aux affrontements économiques, en passant par les stratégies d’espionnage et les défis liés aux technologies disruptives, Riskintel Media décortique des thématiques complexes pour…
-  last_episode: '2026-12-09'
-  last_episode_title: Pourquoi la cybersécurité a un problème de recrutement
-  last_episode_url: https://podcast.ausha.co/riskintel-media/pourquoi-la-cybersecurite-a-un-probleme-de-recrutement
-  last_episode_audio: https://audio.ausha.co/DPG6wTzPk2Yp.mp3?t=1796812311
-  last_episode_duration: 51
+  last_episode: '2026-12-18'
+  last_episode_title: Comment gouverner les agents IA en cybersécurité ?
+  last_episode_url: https://podcast.ausha.co/riskintel-media/comment-gouverner-les-agents-ia-en-cybersecurite
+  last_episode_audio: https://audio.ausha.co/lDR1LF6NG72p.mp3?t=1797586009
+  last_episode_duration: 24
   episodes:
+  - title: Comment gouverner les agents IA en cybersécurité ?
+    published: '2026-12-18'
+    url: https://podcast.ausha.co/riskintel-media/comment-gouverner-les-agents-ia-en-cybersecurite
+    audio: https://audio.ausha.co/lDR1LF6NG72p.mp3?t=1797586009
+    duration: 24
   - title: Pourquoi la cybersécurité a un problème de recrutement
     published: '2026-12-09'
     url: https://podcast.ausha.co/riskintel-media/pourquoi-la-cybersecurite-a-un-probleme-de-recrutement
@@ -4961,16 +4966,11 @@ podcasts:
     url: https://podcast.ausha.co/riskintel-media/soc-agentique-le-risque-de-ne-rien-faire-est-plus-eleve-john-white-torq
     audio: https://audio.ausha.co/Jd56ETwzx2k1.mp3?t=1792661806
     duration: 36
-  - title: 'AEV, IA et DGFiP : Arnaud Le Men (Erium) décrypte la cybersécurité de demain'
-    published: '2026-10-06'
-    url: https://podcast.ausha.co/riskintel-media/aev-ia-et-dgfip-arnaud-le-men-erium-decrypte-la-cybersecurite-de-demain
-    audio: https://audio.ausha.co/10XLGUlP0OGN.mp3?t=1791280236
-    duration: 50
   frequency: weekly
   frequency_days: 6
   first_seen: '2026-11-09'
   updated_at: '2026-12-18'
-  episode_count: 194
+  episode_count: 195
   average_duration: 36
   status: active
   community_rating: 4.7

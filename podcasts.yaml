@@ -84,7 +84,7 @@ podcasts:
   frequency: irregular
   frequency_days: 338
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 11
   average_duration: 59
   status: slow
@@ -186,7 +186,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 97
   average_duration: 16
   status: slow
@@ -276,7 +276,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 8
   average_duration: 12
   status: archived
@@ -378,7 +378,7 @@ podcasts:
   frequency: monthly
   frequency_days: 22
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 142
   average_duration: 21
   status: slow
@@ -485,7 +485,7 @@ podcasts:
   frequency: weekly
   frequency_days: 5
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 229
   average_duration: 23
   status: active
@@ -557,7 +557,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 61
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 5
   average_duration: 43
   status: active
@@ -656,7 +656,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 16
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 275
   average_duration: 34
   status: active
@@ -756,7 +756,7 @@ podcasts:
   frequency: weekly
   frequency_days: 3
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 1124
   average_duration: 42
   status: active
@@ -861,7 +861,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 214
   average_duration: 38
   status: active
@@ -964,7 +964,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 549
   average_duration: 61
   status: active
@@ -1068,7 +1068,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 250
   average_duration: 59
   status: active
@@ -1169,7 +1169,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 682
   average_duration: 31
   status: active
@@ -1268,7 +1268,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 622
   average_duration: 32
   status: slow
@@ -1372,7 +1372,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 102
   average_duration: 22
   status: slow
@@ -1472,7 +1472,7 @@ podcasts:
   frequency: monthly
   frequency_days: 21
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 335
   average_duration: 35
   status: archived
@@ -1572,7 +1572,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 367
   average_duration: 42
   status: active
@@ -1679,7 +1679,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 250
   average_duration: 46
   status: active
@@ -1694,9 +1694,13 @@ podcasts:
   - Pocket Casts
   topics:
   - Cloud
+  - AWS
+  - Azure
+  - DevOps
+  - Réseau
   tags:
-  - Cloud
-  - Infrastructure
+  - Azure
+  - AWS
 - id: heavy-strategies
   name: Heavy Strategy
   category:
@@ -1780,7 +1784,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 152
   average_duration: 38
   status: active
@@ -1887,7 +1891,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 77
   average_duration: 23
   status: archived
@@ -1992,7 +1996,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 300
   average_duration: 15
   status: archived
@@ -2097,7 +2101,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 151
   average_duration: 58
   status: slow
@@ -2141,12 +2145,17 @@ podcasts:
   image: http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg
   author: Late Night Linux
   description: Podcast britannique d'actualité Linux, open source et administration système.
-  last_episode: '2026-12-15'
-  last_episode_title: Late Night Linux – Episode 416
-  last_episode_url: https://latenightlinux.com/late-night-linux-episode-416/
+  last_episode: '2026-12-18'
+  last_episode_title: '2.5 Admins 330: PQC PDQ'
+  last_episode_url: https://latenightlinux.com/2-5-admins-330/
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: '2.5 Admins 330: PQC PDQ'
+    published: '2026-12-18'
+    url: https://latenightlinux.com/2-5-admins-330/
+    audio: null
+    duration: null
   - title: Late Night Linux – Episode 416
     published: '2026-12-15'
     url: https://latenightlinux.com/late-night-linux-episode-416/
@@ -2192,16 +2201,11 @@ podcasts:
     url: https://latenightlinux.com/late-night-linux-episode-414/
     audio: null
     duration: null
-  - title: Linux Dev Time – Episode 164
-    published: '2026-11-29'
-    url: https://latenightlinux.com/linux-dev-time-episode-164/
-    audio: null
-    duration: null
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
-  episode_count: 1074
+  updated_at: '2026-12-18'
+  episode_count: 1075
   average_duration: null
   status: active
   community_rating: 4.6
@@ -2302,7 +2306,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 697
   average_duration: 81
   status: active
@@ -2404,7 +2408,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 518
   average_duration: 54
   status: active
@@ -2507,7 +2511,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 1522
   average_duration: 7
   status: active
@@ -2591,7 +2595,7 @@ podcasts:
   frequency: monthly
   frequency_days: 21
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 7
   average_duration: 36
   status: slow
@@ -2694,7 +2698,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 91
   average_duration: 10
   status: active
@@ -2797,7 +2801,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 10
   average_duration: 90
   status: slow
@@ -2894,7 +2898,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 63
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 77
   average_duration: 37
   status: active
@@ -2994,7 +2998,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 48
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 53
   average_duration: 35
   status: active
@@ -3025,7 +3029,7 @@ podcasts:
   hosts:
   - L'Ours
   website: https://dialogues-imaginaires.net/
-  rss: https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5
+  rss: https://dialogues-imaginaires.net/feed/
   youtube: null
   spotify: https://open.spotify.com/show/0GsWrnmK4JalGP2TCcyy9Q
   apple_podcast: https://podcasts.apple.com/fr/podcast/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/id1797567024?uo=4
@@ -3035,46 +3039,46 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/dialogues-imaginaires-du-monde-merveilleux-de-la-cyber/5932799
   amazon_music: null
   castbox: null
-  image: https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg
+  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg
   author: Patron De La Taverne
-  description: Nous sommes ravis de pouvoir vous recevoir dans notre petit nid douillet, plein de plumes, de papillons, de miel et d’abeilles. Cet endroit préservé, cet Eden, ce havre de paix chatoyant et…
-  last_episode: '2026-06-26'
-  last_episode_title: DORAX
-  last_episode_url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax
-  last_episode_audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3
-  last_episode_duration: 31
+  description: M'en fous !
+  last_episode: '2026-06-23'
+  last_episode_title: 'Épisode #5 – DORAX'
+  last_episode_url: https://dialogues-imaginaires.net/episode-5-dorax/
+  last_episode_audio: https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3
+  last_episode_duration: 47
   episodes:
-  - title: DORAX
-    published: '2026-06-26'
-    url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax
-    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3
-    duration: 31
-  - title: La directrice NIVE 2
-    published: '2025-05-14'
-    url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/la-directrice-nive-2
-    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/68220139ca72734652210df6/media.mp3
-    duration: 22
-  - title: Pentest (pas le truc porno, l’autre…)
+  - title: 'Épisode #5 – DORAX'
+    published: '2026-06-23'
+    url: https://dialogues-imaginaires.net/episode-5-dorax/
+    audio: https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3
+    duration: 47
+  - title: 'Épisode #4 – La directrice NIV 2'
+    published: '2025-05-12'
+    url: https://dialogues-imaginaires.net/episode-4-la-directrice-niv-2/
+    audio: https://dialogues-imaginaires.net/wp-content/uploads/2025/05/EP04-final.mp3
+    duration: 33
+  - title: 'Épisode #03 – pentest (pas le truc porno, l’autre…)'
     published: '2024-12-06'
     url: https://dialogues-imaginaires.net/episode-03-pentest-pas-le-truc-porno-lautre/
-    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/675317bac640aa434ca6495b/media.mp3
-    duration: 15
-  - title: Le scan de porc et la notation cyber
-    published: '2024-02-24'
-    url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/episode-02-le-scan-de-porc-et-la-notation-cyber
-    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65cce4b749352e0016a3e318/media.mp3
-    duration: 11
-  - title: Le Nhacker z’éthique
-    published: '2024-01-25'
-    url: https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/le-nhacker-zethique
-    audio: https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65b25e50c7999a001606c2a2/media.mp3
-    duration: 7
+    audio: https://dialogues-imaginaires.net/wp-content/uploads/2024/12/EP03-final.mp3
+    duration: 23
+  - title: 'Épisode #02 – le scan de porc et la notassion cyber'
+    published: '2024-02-23'
+    url: https://dialogues-imaginaires.net/episode-02-le-scan-de-porc-et-la-notassion-cyber/
+    audio: https://dialogues-imaginaires.net/wp-content/uploads/2024/02/S01E02-Scan-de-porc.mp3
+    duration: 14
+  - title: 'Épisode #01 – Le n’hacker z’éthique'
+    published: '2024-01-24'
+    url: https://dialogues-imaginaires.net/episode-1-le-nhacker-zethique/
+    audio: http://dialogues-imaginaires.net/wp-content/uploads/2024/01/nhacker-zhetique.mp3
+    duration: null
   frequency: irregular
   frequency_days: 222
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 5
-  average_duration: 15
+  average_duration: 28
   status: active
   community_rating: null
   community_rating_count: null
@@ -3084,19 +3088,8 @@ podcasts:
   - Spotify
   topics:
   - Cybersécurité
-  - Histoire
   tags:
-  - rpg
-  - cyber
-  - sécurité
-  - parodie
-  - histoire mp3
-  - fantasy
-  - Comedy
-  - Comedy Interviews
-  - Technology
-  - Fiction
-  - Comedy Fiction
+  - Cybersécurité
 - id: french-connection
   name: French Connection
   category:
@@ -3178,7 +3171,7 @@ podcasts:
   frequency: monthly
   frequency_days: 23
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 301
   average_duration: null
   status: active
@@ -3278,7 +3271,7 @@ podcasts:
   frequency: monthly
   frequency_days: 36
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 58
   average_duration: 53
   status: active
@@ -3376,7 +3369,7 @@ podcasts:
   frequency: weekly
   frequency_days: 9
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 51
   average_duration: 82
   status: slow
@@ -3473,7 +3466,7 @@ podcasts:
   frequency: monthly
   frequency_days: 23
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 23
   average_duration: 22
   status: active
@@ -3571,7 +3564,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 64
   average_duration: 25
   status: active
@@ -3671,7 +3664,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 87
   average_duration: 30
   status: active
@@ -3774,7 +3767,7 @@ podcasts:
   frequency: irregular
   frequency_days: 124
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 13
   average_duration: 37
   status: active
@@ -3880,7 +3873,7 @@ podcasts:
   frequency: monthly
   frequency_days: 22
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 123
   average_duration: 17
   status: archived
@@ -3979,7 +3972,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 20
   average_duration: 63
   status: slow
@@ -4071,7 +4064,7 @@ podcasts:
   frequency: monthly
   frequency_days: 30
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 9
   average_duration: 4
   status: slow
@@ -4170,7 +4163,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 140
   average_duration: 41
   status: active
@@ -4264,7 +4257,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 4
   average_duration: 27
   status: active
@@ -4365,7 +4358,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 51
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 16
   average_duration: 55
   status: active
@@ -4465,7 +4458,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 302
   average_duration: 23
   status: active
@@ -4563,7 +4556,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 26
   average_duration: 37
   status: slow
@@ -4666,7 +4659,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 885
   average_duration: 51
   status: active
@@ -4768,7 +4761,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 20
   average_duration: 32
   status: active
@@ -4876,7 +4869,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 828
   average_duration: 14
   status: active
@@ -4976,7 +4969,7 @@ podcasts:
   frequency: weekly
   frequency_days: 6
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 194
   average_duration: 36
   status: active
@@ -5039,7 +5032,7 @@ podcasts:
   frequency: null
   frequency_days: null
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 2
   average_duration: null
   status: archived
@@ -5137,7 +5130,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-10'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 15
   average_duration: null
   status: active
@@ -5235,7 +5228,7 @@ podcasts:
   frequency: monthly
   frequency_days: 41
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 21
   average_duration: 12
   status: slow
@@ -5331,7 +5324,7 @@ podcasts:
   frequency: quarterly
   frequency_days: 100
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 15
   average_duration: 64
   status: archived
@@ -5443,7 +5436,7 @@ podcasts:
   frequency: null
   frequency_days: null
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 100
   average_duration: null
   status: archived
@@ -5476,7 +5469,7 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/les-chiens-de-garde/3588010
   amazon_music: null
   castbox: null
-  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg
+  image: https://crypto.quebec/podcastgen/images/itunes_image.jpg
   author: Crypto.Québec
   description: Cedant Arma Tagae
   last_episode: '2025-07-15'
@@ -5538,10 +5531,10 @@ podcasts:
   frequency: monthly
   frequency_days: 44
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 60
   average_duration: 35
-  status: archived
+  status: slow
   community_rating: 4.8
   community_rating_count: 5
   platform: autre
@@ -5553,7 +5546,7 @@ podcasts:
   topics:
   - Cybersécurité
   tags:
-  - Cybersécurité
+  - Arts
 - id: les-minutes-cyber
   name: Les Minutes Cyber
   category:
@@ -5610,7 +5603,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 5
   average_duration: 33
   status: archived
@@ -5704,7 +5697,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 7
   average_duration: 32
   status: archived
@@ -5795,7 +5788,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 71
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 8
   average_duration: 45
   status: archived
@@ -5895,7 +5888,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 771
   average_duration: 61
   status: active
@@ -6001,7 +5994,7 @@ podcasts:
   frequency: monthly
   frequency_days: 32
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 365
   average_duration: 71
   status: active
@@ -6098,7 +6091,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 18
   average_duration: 65
   status: slow
@@ -6204,7 +6197,7 @@ podcasts:
   frequency: weekly
   frequency_days: 4
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 568
   average_duration: 87
   status: active
@@ -6317,7 +6310,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 110
   average_duration: 86
   status: active
@@ -6426,7 +6419,7 @@ podcasts:
   frequency: weekly
   frequency_days: 5
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 1064
   average_duration: 62
   status: active
@@ -6529,7 +6522,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 242
   average_duration: 5
   status: archived
@@ -6630,7 +6623,7 @@ podcasts:
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 104
   average_duration: 53
   status: active
@@ -6732,7 +6725,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 1024
   average_duration: 111
   status: active
@@ -6839,7 +6832,7 @@ podcasts:
   frequency: monthly
   frequency_days: 28
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 413
   average_duration: 63
   status: active
@@ -6940,7 +6933,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 2027
   average_duration: 57
   status: active
@@ -7038,7 +7031,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 509
   average_duration: 33
   status: active
@@ -7135,7 +7128,7 @@ podcasts:
   frequency: weekly
   frequency_days: 10
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 572
   average_duration: 65
   status: active
@@ -7170,7 +7163,7 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/2561845
   amazon_music: null
   castbox: https://castbox.fm/vic/1501905538
-  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/3b/e2/6e/3be26e50-eb10-aee7-fd82-63d351127c77/mza_3921033404436162939.png/600x600bb.jpg
+  image: https://files.realpython.com/media/real-python-logo-square.28474fda9228.png
   author: Real Python
   description: A weekly Python podcast The show covers a wide range of topics including Python…
   last_episode: '2026-12-11'
@@ -7232,7 +7225,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 323
   average_duration: 58
   status: active
@@ -7248,7 +7241,10 @@ podcasts:
   - Podcast Addict
   - Castbox
   topics:
+  - Open Source
+  - Développement
   - Python
+  - Data
   tags:
   - Python
 - id: go-time
@@ -7336,10 +7332,10 @@ podcasts:
   frequency: weekly
   frequency_days: 9
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 347
   average_duration: 66
-  status: slow
+  status: archived
   community_rating: 4.8
   community_rating_count: 20
   platform: autre
@@ -7441,7 +7437,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 738
   average_duration: 69
   status: slow
@@ -7540,7 +7536,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 123
   average_duration: 58
   status: archived
@@ -7641,7 +7637,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 309
   average_duration: 53
   status: active
@@ -7739,7 +7735,7 @@ podcasts:
   frequency: weekly
   frequency_days: 10
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 82
   average_duration: 60
   status: active
@@ -7840,7 +7836,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 387
   average_duration: 48
   status: active
@@ -7942,7 +7938,7 @@ podcasts:
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 317
   average_duration: 74
   status: active
@@ -7955,7 +7951,6 @@ podcasts:
   - Spotify
   - YouTube
   topics:
-  - IA
   - LLM
   tags:
   - LLM
@@ -8041,7 +8036,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 807
   average_duration: 59
   status: active
@@ -8145,7 +8140,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 13
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 521
   average_duration: 54
   status: active
@@ -8246,7 +8241,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 296
   average_duration: 47
   status: archived
@@ -8356,7 +8351,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 542
   average_duration: 33
   status: active
@@ -8465,7 +8460,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 236
   average_duration: 55
   status: active
@@ -8582,7 +8577,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-17'
+  updated_at: '2026-12-18'
   episode_count: 136
   average_duration: 70
   status: slow

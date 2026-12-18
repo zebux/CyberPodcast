@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:03:03.255738+00:00",
+  "generated_at": "2026-12-18T20:25:12.954332+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -2450,7 +2450,7 @@
       "rss": "https://linuxactionnews.com/rss",
       "youtube": "https://www.youtube.com/playlist?list=PLUW3LUwQvegxyaQeHQuMrDq94CT2ZZm9F",
       "spotify": "https://open.spotify.com/show/68XBAETFokMZUYfcCc8CcB",
-      "apple_podcast": "https://podcasts.apple.com/us/podcast/linux-action-news/id160075139?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/us/podcast/linux-action-news/id1235143849?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": "http://pca.st/QL3r",
@@ -2544,8 +2544,8 @@
       "episode_count": 300,
       "average_duration": 15,
       "status": "archived",
-      "community_rating": 4.5,
-      "community_rating_count": 202,
+      "community_rating": 4.8,
+      "community_rating_count": 65,
       "platform": "Fireside",
       "hosting_platform": "Fireside",
       "listening_platforms": [
@@ -6114,12 +6114,19 @@
       "image": "https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png",
       "author": "Marc Frédéric GOMEZ",
       "description": "Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.",
-      "last_episode": "2026-12-17",
-      "last_episode_title": "Ep.822 - Windows HTTP.sys, Cisco, F5 et Zyxel - Flash info du jeudi 17 décembre 2026",
-      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-822-windows-http-sys-cisco-f5-et-zyxel-flash-info-du-jeudi-17-decembre-2026/",
-      "last_episode_audio": "https://track.podcastics.com/7830/446285.mp3",
-      "last_episode_duration": 12,
+      "last_episode": "2026-12-18",
+      "last_episode_title": "Ep.823 - Barracuda ESG, Drupal Core - Flash info du vendredi 18 décembre 2026",
+      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-823-barracuda-esg-drupal-core-flash-info-du-vendredi-18-decembre-2026/",
+      "last_episode_audio": "https://track.podcastics.com/7830/446479.mp3",
+      "last_episode_duration": 14,
       "episodes": [
+        {
+          "title": "Ep.823 - Barracuda ESG, Drupal Core - Flash info du vendredi 18 décembre 2026",
+          "published": "2026-12-18",
+          "url": "https://www.radiocsirt.org/podcast/ep-823-barracuda-esg-drupal-core-flash-info-du-vendredi-18-decembre-2026/",
+          "audio": "https://track.podcastics.com/7830/446479.mp3",
+          "duration": 14
+        },
         {
           "title": "Ep.822 - Windows HTTP.sys, Cisco, F5 et Zyxel - Flash info du jeudi 17 décembre 2026",
           "published": "2026-12-17",
@@ -6182,20 +6189,13 @@
           "url": "https://www.radiocsirt.org/podcast/ep-814-google-chrome-exim-flash-info-du-mercredi-2-decembre-2026/",
           "audio": "https://track.podcastics.com/7830/442066.mp3",
           "duration": 12
-        },
-        {
-          "title": "Ep.813 - Rejetto HFS, TYPO3 - Flash info du mardi 1er décembre 2026",
-          "published": "2026-12-01",
-          "url": "https://www.radiocsirt.org/podcast/ep-813-rejetto-hfs-typo3-flash-info-du-mardi-1er-decembre-2026/",
-          "audio": "https://track.podcastics.com/7830/441934.mp3",
-          "duration": 21
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-18",
-      "episode_count": 828,
+      "episode_count": 829,
       "average_duration": 14,
       "status": "active",
       "community_rating": 4.9,
@@ -8466,12 +8466,19 @@
       "image": "https://cdn.changelog.com/static/images/podcasts/podcast-original-f16d0363067166f241d080ee2e2d4a28.png",
       "author": "Changelog Media",
       "description": "Software's best weekly news brief, deep technical interviews & talk show.",
-      "last_episode": "2026-12-15",
-      "last_episode_title": "Let Detail sweat the details (Interview)",
-      "last_episode_url": "https://changelog.com/podcast/695",
-      "last_episode_audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3",
-      "last_episode_duration": 150,
+      "last_episode": "2026-12-17",
+      "last_episode_title": "Cooking for other cooks (Interview)",
+      "last_episode_url": "https://changelog.com/podcast/696",
+      "last_episode_audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/696/the-changelog-696.mp3",
+      "last_episode_duration": 104,
       "episodes": [
+        {
+          "title": "Cooking for other cooks (Interview)",
+          "published": "2026-12-17",
+          "url": "https://changelog.com/podcast/696",
+          "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/696/the-changelog-696.mp3",
+          "duration": 104
+        },
         {
           "title": "Let Detail sweat the details (Interview)",
           "published": "2026-12-15",
@@ -8534,20 +8541,13 @@
           "url": "https://changelog.com/podcast/687",
           "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/687/the-changelog-687.mp3",
           "duration": 120
-        },
-        {
-          "title": "From zero to NanoClaw (Interview)",
-          "published": "2026-10-09",
-          "url": "https://changelog.com/podcast/686",
-          "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/686/the-changelog-686.mp3",
-          "duration": 163
         }
       ],
       "frequency": "weekly",
-      "frequency_days": 7,
+      "frequency_days": 6,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-18",
-      "episode_count": 1024,
+      "episode_count": 1025,
       "average_duration": 111,
       "status": "active",
       "community_rating": 4.7,
@@ -10003,7 +10003,7 @@
       ],
       "website": "https://www.latent.space/",
       "rss": "https://api.substack.com/feed/podcast/1084089.rss",
-      "youtube": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+      "youtube": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
       "spotify": "https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350",
       "linkedin": null,

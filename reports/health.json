@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T19:15:42.458503+00:00",
+  "generated_at": "2026-12-19T22:27:35.901540+00:00",
   "mode": "network",
-  "duration_seconds": 8.71,
+  "duration_seconds": 10.74,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131758405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F50b45ed4-4995-d97c-96df-dd8e3e46c804.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131646516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F3da4c515-8ec0-40dd-4d80-304f3488ab36.mp3"
         }
       }
     },

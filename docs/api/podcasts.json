@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:15:42.582446+00:00",
+  "generated_at": "2026-12-19T22:27:36.018451+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3115,80 +3115,80 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-19",
-      "last_episode_title": "Allstate : cyberpanne indolore au bilan, et pour l'assuré ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Allstate--cyberpanne-indolore-au-bilan--et-pour-lassur-e3ujes5",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F50b45ed4-4995-d97c-96df-dd8e3e46c804.mp3",
-      "last_episode_duration": 8,
+      "last_episode": "2026-12-18",
+      "last_episode_title": "Rutgers : enseigner un cours ou superviser l’IA ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Rutgers--enseigner-un-cours-ou-superviser-lIA-e3ug1jk",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131646516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F3da4c515-8ec0-40dd-4d80-304f3488ab36.mp3",
+      "last_episode_duration": 7,
       "episodes": [
         {
-          "title": "Allstate : cyberpanne indolore au bilan, et pour l'assuré ?",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Allstate--cyberpanne-indolore-au-bilan--et-pour-lassur-e3ujes5",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F50b45ed4-4995-d97c-96df-dd8e3e46c804.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Anthropic prive les chercheurs LLM de son futur Opus",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic-prive-les-chercheurs-LLM-de-son-futur-Opus-e3ujeqm",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F64eefce1-c2fe-a1fd-f81c-5e74d2f489ef.mp3",
+          "title": "Rutgers : enseigner un cours ou superviser l’IA ?",
+          "published": "2026-12-18",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Rutgers--enseigner-un-cours-ou-superviser-lIA-e3ug1jk",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131646516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F3da4c515-8ec0-40dd-4d80-304f3488ab36.mp3",
           "duration": 7
         },
         {
-          "title": "Gemini et enfants : la fin de l'IA par défaut à 1 milliard ?",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Gemini-et-enfants--la-fin-de-lIA-par-dfaut--1-milliard-e3ujeot",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758301/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F3ad551ee-9f8a-fda1-1a15-d441e035fc8a.mp3",
+          "title": "Claude et richesse des pays : ce que cachent les 85 %",
+          "published": "2026-12-18",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-et-richesse-des-pays--ce-que-cachent-les-85-e3ufnhk",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131636212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F96b541db-a9f5-a15d-67e5-991a5c74b2d1.mp3",
           "duration": 7
         },
         {
-          "title": "LAION devant la CJUE : qui paiera le tri des datasets ?",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LAION-devant-la-CJUE--qui-paiera-le-tri-des-datasets-e3ujemq",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F7a79c01e-c5ce-5d15-6c5a-8cd88d7d5a2c.mp3",
+          "title": "Benchmarks IA : pourquoi l'accord s'effondre au sommet",
+          "published": "2026-12-18",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Benchmarks-IA--pourquoi-laccord-seffondre-au-sommet-e3ueubp",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610425/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F1fa05262-f9a4-98e4-8e2b-e77921378e3a.mp3",
           "duration": 7
         },
         {
-          "title": "Gemini à la maison : moins de dépenses ou plus de corvées ?",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Gemini--la-maison--moins-de-dpenses-ou-plus-de-corves-e3ujefa",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757994/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc321b934-8c1a-f487-4c8d-f254b84aae6d.mp3",
+          "title": "Oracle : le prêt fournisseur à 5,5 % achète-t-il du temps ?",
+          "published": "2026-12-18",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Oracle--le-prt-fournisseur--5-5--achte-t-il-du-temps-e3ueu99",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610345/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F2d0a8caf-1cb7-55ec-84ce-4733feabf72a.mp3",
           "duration": 7
         },
         {
-          "title": "Portes dérobées : quand la défense masque le poison au test",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Portes-drobes--quand-la-dfense-masque-le-poison-au-test-e3uje07",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4f01779a-c5db-1abd-ab37-035930385113.mp3",
+          "title": "Quota de calcul : 10 % de GPU garantissent-ils la sûreté ?",
+          "published": "2026-12-18",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Quota-de-calcul--10--de-GPU-garantissent-ils-la-sret-e3ueu6m",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610262/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F7a32ca84-466b-2008-3700-b8d4295afdb8.mp3",
           "duration": 7
         },
         {
-          "title": "Reward hacking : laisser le modèle filtrer sa triche ?",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Reward-hacking--laisser-le-modle-filtrer-sa-triche-e3ujdu8",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757448/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc2f8b748-9e0a-289f-6250-2140bee15086.mp3",
+          "title": "Blessures sportives : le coût caché d'une alerte prédictive",
+          "published": "2026-12-18",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Blessures-sportives--le-cot-cach-dune-alerte-prdictive-e3ueu35",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Feebebbb9-89e4-e55f-c6fe-155623cf5f20.mp3",
           "duration": 7
         },
         {
-          "title": "Apprentissage visuel : quand les légendes coûtent 10x plus",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Apprentissage-visuel--quand-les-lgendes-cotent-10x-plus-e3ujdit",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F8b71a412-c46d-09b1-9125-a093a13f3763.mp3",
+          "title": "Les poètes de Finlande, l'angle mort des IA",
+          "published": "2026-12-18",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Les-potes-de-Finlande--langle-mort-des-IA-e3qbfhm",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127302646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F0c16fb1d-f2a4-cf85-d044-86933c1581bd.mp3",
+          "duration": 44
+        },
+        {
+          "title": "Akira : casser l’hébergeur stoppe-t-il un ransomware ?",
+          "published": "2026-12-17",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Akira--casser-lhbergeur-stoppe-t-il-un-ransomware-e3ueu0k",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fb917005f-8f40-108e-5f5a-e4491f46c5b6.mp3",
           "duration": 7
         },
         {
-          "title": "Scalingo : quand le correctif cyber fait tomber PostgreSQL",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Scalingo--quand-le-correctif-cyber-fait-tomber-PostgreSQL-e3ujdgq",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757018/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa5ce06cd-afb1-df71-651d-aabb0ab0a03b.mp3",
+          "title": "Tax AI Data Centers Act : faut-il taxer les kWh de l’IA ?",
+          "published": "2026-12-17",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tax-AI-Data-Centers-Act--faut-il-taxer-les-kWh-de-lIA-e3uetuh",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610001/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F1f4c6347-323f-b5ad-c9ed-a1e3cd402cd1.mp3",
           "duration": 7
         },
         {
-          "title": "Anthropic et Arm : qui gouverne l'interface des robots ?",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic-et-Arm--qui-gouverne-linterface-des-robots-e3ujcjt",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131756093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F5b0a5618-ac12-5b5f-3eb3-ab485d7cf00f.mp3",
+          "title": "Services publics : Gemini devient-il un guichet officieux ?",
+          "published": "2026-12-17",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Services-publics--Gemini-devient-il-un-guichet-officieux-e3uetr3",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131609891/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F02aff76c-1750-3619-5e20-c929154ad8de.mp3",
           "duration": 8
         }
       ],

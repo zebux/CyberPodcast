@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T15:10:16.261088+00:00",
+  "generated_at": "2026-12-19T19:15:42.458503+00:00",
   "mode": "network",
-  "duration_seconds": 16.5,
+  "duration_seconds": 8.71,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131757511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4f01779a-c5db-1abd-ab37-035930385113.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131758405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F50b45ed4-4995-d97c-96df-dd8e3e46c804.mp3"
         }
       }
     },
@@ -1314,7 +1314,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/32/f7/9e/32f79e39-ac42-e62f-0960-845a5caddd19/mza_1255259516582340945.jpg/600x600bb.jpg"
+          "url": "https://uploads.podcloud.fr/uploads/covers/30/4c/304cd4963c078adb249ca360121f12229def1bd9.jpg"
         },
         "audio": {
           "status": "unchecked",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:10:16.385314+00:00",
+  "generated_at": "2026-12-19T19:15:42.582446+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3116,11 +3116,46 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-19",
-      "last_episode_title": "Portes dérobées : quand la défense masque le poison au test",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Portes-drobes--quand-la-dfense-masque-le-poison-au-test-e3uje07",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4f01779a-c5db-1abd-ab37-035930385113.mp3",
-      "last_episode_duration": 7,
+      "last_episode_title": "Allstate : cyberpanne indolore au bilan, et pour l'assuré ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Allstate--cyberpanne-indolore-au-bilan--et-pour-lassur-e3ujes5",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F50b45ed4-4995-d97c-96df-dd8e3e46c804.mp3",
+      "last_episode_duration": 8,
       "episodes": [
+        {
+          "title": "Allstate : cyberpanne indolore au bilan, et pour l'assuré ?",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Allstate--cyberpanne-indolore-au-bilan--et-pour-lassur-e3ujes5",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F50b45ed4-4995-d97c-96df-dd8e3e46c804.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Anthropic prive les chercheurs LLM de son futur Opus",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic-prive-les-chercheurs-LLM-de-son-futur-Opus-e3ujeqm",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F64eefce1-c2fe-a1fd-f81c-5e74d2f489ef.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Gemini et enfants : la fin de l'IA par défaut à 1 milliard ?",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Gemini-et-enfants--la-fin-de-lIA-par-dfaut--1-milliard-e3ujeot",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758301/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F3ad551ee-9f8a-fda1-1a15-d441e035fc8a.mp3",
+          "duration": 7
+        },
+        {
+          "title": "LAION devant la CJUE : qui paiera le tri des datasets ?",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LAION-devant-la-CJUE--qui-paiera-le-tri-des-datasets-e3ujemq",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F7a79c01e-c5ce-5d15-6c5a-8cd88d7d5a2c.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Gemini à la maison : moins de dépenses ou plus de corvées ?",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Gemini--la-maison--moins-de-dpenses-ou-plus-de-corves-e3ujefa",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757994/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc321b934-8c1a-f487-4c8d-f254b84aae6d.mp3",
+          "duration": 7
+        },
         {
           "title": "Portes dérobées : quand la défense masque le poison au test",
           "published": "2026-12-19",
@@ -3155,48 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic-et-Arm--qui-gouverne-linterface-des-robots-e3ujcjt",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131756093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F5b0a5618-ac12-5b5f-3eb3-ab485d7cf00f.mp3",
           "duration": 8
-        },
-        {
-          "title": "Poe, l'angle mort des IA",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Poe--langle-mort-des-IA-e3qbfk2",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127302722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fa8311182-6a94-07c0-c81c-1ee5e29b8cab.mp3",
-          "duration": 22
-        },
-        {
-          "title": "Rutgers : enseigner un cours ou superviser l’IA ?",
-          "published": "2026-12-18",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Rutgers--enseigner-un-cours-ou-superviser-lIA-e3ug1jk",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131646516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F3da4c515-8ec0-40dd-4d80-304f3488ab36.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Claude et richesse des pays : ce que cachent les 85 %",
-          "published": "2026-12-18",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-et-richesse-des-pays--ce-que-cachent-les-85-e3ufnhk",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131636212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F96b541db-a9f5-a15d-67e5-991a5c74b2d1.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Benchmarks IA : pourquoi l'accord s'effondre au sommet",
-          "published": "2026-12-18",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Benchmarks-IA--pourquoi-laccord-seffondre-au-sommet-e3ueubp",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610425/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F1fa05262-f9a4-98e4-8e2b-e77921378e3a.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Oracle : le prêt fournisseur à 5,5 % achète-t-il du temps ?",
-          "published": "2026-12-18",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Oracle--le-prt-fournisseur--5-5--achte-t-il-du-temps-e3ueu99",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610345/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F2d0a8caf-1cb7-55ec-84ce-4733feabf72a.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-19",
-      "episode_count": 1535,
+      "episode_count": 1540,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -7078,7 +7078,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/les-minutes-cyber/4603868",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/32/f7/9e/32f79e39-ac42-e62f-0960-845a5caddd19/mza_1255259516582340945.jpg/600x600bb.jpg",
+      "image": "https://uploads.podcloud.fr/uploads/covers/30/4c/304cd4963c078adb249ca360121f12229def1bd9.jpg",
       "author": "Kedros Cybersécurité",
       "description": "Le podcast français dédié aux acteurs clés de la cybersécurité",
       "last_episode": "2024-02-12",
@@ -7143,7 +7143,19 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Cybersécurité"
+        "Cybersécurité",
+        "SSI",
+        "Podcast",
+        "Interview",
+        "France",
+        "ISO27001",
+        "Gouvernance",
+        "Hack",
+        "RSSI",
+        "DSI",
+        "ISO27005",
+        "ISO19011",
+        "Technology"
       ]
     },
     {

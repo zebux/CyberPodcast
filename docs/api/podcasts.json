@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:32:17.577026+00:00",
+  "generated_at": "2026-12-19T15:10:16.385314+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -2154,11 +2154,15 @@
         "Pocket Casts"
       ],
       "topics": [
-        "Cloud"
+        "Cloud",
+        "AWS",
+        "Azure",
+        "DevOps",
+        "Réseau"
       ],
       "tags": [
-        "Cloud",
-        "Infrastructure"
+        "Azure",
+        "AWS"
       ]
     },
     {
@@ -3112,11 +3116,46 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-19",
-      "last_episode_title": "Poe, l'angle mort des IA",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Poe--langle-mort-des-IA-e3qbfk2",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/127302722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fa8311182-6a94-07c0-c81c-1ee5e29b8cab.mp3",
-      "last_episode_duration": 22,
+      "last_episode_title": "Portes dérobées : quand la défense masque le poison au test",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Portes-drobes--quand-la-dfense-masque-le-poison-au-test-e3uje07",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4f01779a-c5db-1abd-ab37-035930385113.mp3",
+      "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "Portes dérobées : quand la défense masque le poison au test",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Portes-drobes--quand-la-dfense-masque-le-poison-au-test-e3uje07",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4f01779a-c5db-1abd-ab37-035930385113.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Reward hacking : laisser le modèle filtrer sa triche ?",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Reward-hacking--laisser-le-modle-filtrer-sa-triche-e3ujdu8",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757448/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc2f8b748-9e0a-289f-6250-2140bee15086.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Apprentissage visuel : quand les légendes coûtent 10x plus",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Apprentissage-visuel--quand-les-lgendes-cotent-10x-plus-e3ujdit",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F8b71a412-c46d-09b1-9125-a093a13f3763.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Scalingo : quand le correctif cyber fait tomber PostgreSQL",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Scalingo--quand-le-correctif-cyber-fait-tomber-PostgreSQL-e3ujdgq",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757018/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa5ce06cd-afb1-df71-651d-aabb0ab0a03b.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Anthropic et Arm : qui gouverne l'interface des robots ?",
+          "published": "2026-12-19",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic-et-Arm--qui-gouverne-linterface-des-robots-e3ujcjt",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131756093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F5b0a5618-ac12-5b5f-3eb3-ab485d7cf00f.mp3",
+          "duration": 8
+        },
         {
           "title": "Poe, l'angle mort des IA",
           "published": "2026-12-19",
@@ -3151,48 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Oracle--le-prt-fournisseur--5-5--achte-t-il-du-temps-e3ueu99",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610345/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F2d0a8caf-1cb7-55ec-84ce-4733feabf72a.mp3",
           "duration": 7
-        },
-        {
-          "title": "Quota de calcul : 10 % de GPU garantissent-ils la sûreté ?",
-          "published": "2026-12-18",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Quota-de-calcul--10--de-GPU-garantissent-ils-la-sret-e3ueu6m",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610262/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F7a32ca84-466b-2008-3700-b8d4295afdb8.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Blessures sportives : le coût caché d'une alerte prédictive",
-          "published": "2026-12-18",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Blessures-sportives--le-cot-cach-dune-alerte-prdictive-e3ueu35",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Feebebbb9-89e4-e55f-c6fe-155623cf5f20.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Les poètes de Finlande, l'angle mort des IA",
-          "published": "2026-12-18",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Les-potes-de-Finlande--langle-mort-des-IA-e3qbfhm",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127302646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F0c16fb1d-f2a4-cf85-d044-86933c1581bd.mp3",
-          "duration": 44
-        },
-        {
-          "title": "Akira : casser l’hébergeur stoppe-t-il un ransomware ?",
-          "published": "2026-12-17",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Akira--casser-lhbergeur-stoppe-t-il-un-ransomware-e3ueu0k",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fb917005f-8f40-108e-5f5a-e4491f46c5b6.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Tax AI Data Centers Act : faut-il taxer les kWh de l’IA ?",
-          "published": "2026-12-17",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tax-AI-Data-Centers-Act--faut-il-taxer-les-kWh-de-lIA-e3uetuh",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131610001/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F1f4c6347-323f-b5ad-c9ed-a1e3cd402cd1.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-19",
-      "episode_count": 1530,
+      "episode_count": 1535,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -3850,7 +3854,7 @@
         "L'Ours"
       ],
       "website": "https://dialogues-imaginaires.net/",
-      "rss": "https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5",
+      "rss": "https://dialogues-imaginaires.net/feed/",
       "youtube": null,
       "spotify": "https://open.spotify.com/show/0GsWrnmK4JalGP2TCcyy9Q",
       "apple_podcast": "https://podcasts.apple.com/fr/podcast/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/id1797567024?uo=4",
@@ -3860,49 +3864,49 @@
       "podcast_addict": "https://podcastaddict.com/podcast/dialogues-imaginaires-du-monde-merveilleux-de-la-cyber/5932799",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg",
       "author": "Patron De La Taverne",
-      "description": "Nous sommes ravis de pouvoir vous recevoir dans notre petit nid douillet, plein de plumes, de papillons, de miel et d’abeilles. Cet endroit préservé, cet Eden, ce havre de paix chatoyant et…",
-      "last_episode": "2026-06-26",
-      "last_episode_title": "DORAX",
-      "last_episode_url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax",
-      "last_episode_audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3",
-      "last_episode_duration": 31,
+      "description": "M'en fous !",
+      "last_episode": "2026-06-23",
+      "last_episode_title": "Épisode #5 – DORAX",
+      "last_episode_url": "https://dialogues-imaginaires.net/episode-5-dorax/",
+      "last_episode_audio": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3",
+      "last_episode_duration": 47,
       "episodes": [
         {
-          "title": "DORAX",
-          "published": "2026-06-26",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3",
-          "duration": 31
+          "title": "Épisode #5 – DORAX",
+          "published": "2026-06-23",
+          "url": "https://dialogues-imaginaires.net/episode-5-dorax/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3",
+          "duration": 47
         },
         {
-          "title": "La directrice NIVE 2",
-          "published": "2025-05-14",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/la-directrice-nive-2",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/68220139ca72734652210df6/media.mp3",
-          "duration": 22
+          "title": "Épisode #4 – La directrice NIV 2",
+          "published": "2025-05-12",
+          "url": "https://dialogues-imaginaires.net/episode-4-la-directrice-niv-2/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2025/05/EP04-final.mp3",
+          "duration": 33
         },
         {
-          "title": "Pentest (pas le truc porno, l’autre…)",
+          "title": "Épisode #03 – pentest (pas le truc porno, l’autre…)",
           "published": "2024-12-06",
           "url": "https://dialogues-imaginaires.net/episode-03-pentest-pas-le-truc-porno-lautre/",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/675317bac640aa434ca6495b/media.mp3",
-          "duration": 15
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2024/12/EP03-final.mp3",
+          "duration": 23
         },
         {
-          "title": "Le scan de porc et la notation cyber",
-          "published": "2024-02-24",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/episode-02-le-scan-de-porc-et-la-notation-cyber",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65cce4b749352e0016a3e318/media.mp3",
-          "duration": 11
+          "title": "Épisode #02 – le scan de porc et la notassion cyber",
+          "published": "2024-02-23",
+          "url": "https://dialogues-imaginaires.net/episode-02-le-scan-de-porc-et-la-notassion-cyber/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2024/02/S01E02-Scan-de-porc.mp3",
+          "duration": 14
         },
         {
-          "title": "Le Nhacker z’éthique",
-          "published": "2024-01-25",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/le-nhacker-zethique",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65b25e50c7999a001606c2a2/media.mp3",
-          "duration": 7
+          "title": "Épisode #01 – Le n’hacker z’éthique",
+          "published": "2024-01-24",
+          "url": "https://dialogues-imaginaires.net/episode-1-le-nhacker-zethique/",
+          "audio": "http://dialogues-imaginaires.net/wp-content/uploads/2024/01/nhacker-zhetique.mp3",
+          "duration": null
         }
       ],
       "frequency": "irregular",
@@ -3910,7 +3914,7 @@
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-19",
       "episode_count": 5,
-      "average_duration": 15,
+      "average_duration": 28,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -3920,21 +3924,10 @@
         "Spotify"
       ],
       "topics": [
-        "Cybersécurité",
-        "Histoire"
+        "Cybersécurité"
       ],
       "tags": [
-        "rpg",
-        "cyber",
-        "sécurité",
-        "parodie",
-        "histoire mp3",
-        "fantasy",
-        "Comedy",
-        "Comedy Interviews",
-        "Technology",
-        "Fiction",
-        "Comedy Fiction"
+        "Cybersécurité"
       ]
     },
     {
@@ -6450,12 +6443,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-18",
-      "last_episode_title": "Sleeper Vulnerabilities in AI: OWASP Framework Insights",
-      "last_episode_url": "https://www.youtube.com/shorts/FEhrMdBocE8",
+      "last_episode": "2026-12-19",
+      "last_episode_title": "AI Security: Red Teaming in Generative AI",
+      "last_episode_url": "https://www.youtube.com/shorts/Q2X4co6V28Q",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "AI Security: Red Teaming in Generative AI",
+          "published": "2026-12-19",
+          "url": "https://www.youtube.com/shorts/Q2X4co6V28Q",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "Sleeper Vulnerabilities in AI: OWASP Framework Insights",
           "published": "2026-12-18",
@@ -6516,13 +6516,6 @@
           "title": "AI Security: Validation Phase & Purple Team Tactics",
           "published": "2026-12-14",
           "url": "https://www.youtube.com/shorts/R908Z81AftM",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "Securing AI Dev Pipeline: Scope, Data & Validation",
-          "published": "2026-12-13",
-          "url": "https://www.youtube.com/shorts/9GBtjCHVOhU",
           "audio": null,
           "duration": null
         }
@@ -7085,7 +7078,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/les-minutes-cyber/4603868",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://uploads.podcloud.fr/uploads/covers/30/4c/304cd4963c078adb249ca360121f12229def1bd9.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/32/f7/9e/32f79e39-ac42-e62f-0960-845a5caddd19/mza_1255259516582340945.jpg/600x600bb.jpg",
       "author": "Kedros Cybersécurité",
       "description": "Le podcast français dédié aux acteurs clés de la cybersécurité",
       "last_episode": "2024-02-12",
@@ -7150,19 +7143,7 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Cybersécurité",
-        "SSI",
-        "Podcast",
-        "Interview",
-        "France",
-        "ISO27001",
-        "Gouvernance",
-        "Hack",
-        "RSSI",
-        "DSI",
-        "ISO27005",
-        "ISO19011",
-        "Technology"
+        "Cybersécurité"
       ]
     },
     {
@@ -7793,7 +7774,7 @@
       ],
       "website": "https://techcafe.fr",
       "rss": "https://feeds.audiomeans.fr/feed/d6ddb849-3100-43b2-91a5-93f54fe4c4b5.xml",
-      "youtube": "https://youtu.be/7cdho_xcg_U",
+      "youtube": "https://www.youtube.com/watch?v=rBb8rSjpI_s",
       "spotify": "https://open.spotify.com/show/1MidB71rbYIRDIrcej073j",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/tech-caf%C3%A9-tech-ia/id916491698?uo=4",
       "linkedin": null,
@@ -10116,7 +10097,6 @@
         "YouTube"
       ],
       "topics": [
-        "IA",
         "LLM"
       ],
       "tags": [

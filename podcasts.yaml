@@ -2453,11 +2453,26 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2026-12-20'
-  last_episode_title: 'OpenAI, R&D automatisée : entraîner sans comprendre ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--RD-automatise--entraner-sans-comprendre-e3ujif8
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131762088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4c624eba-ed8c-8a33-019d-25fc1089caf2.mp3
-  last_episode_duration: 8
+  last_episode_title: 'LiteLLM : centraliser les clés ou concentrer le risque ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LiteLLM--centraliser-les-cls-ou-concentrer-le-risque-e3ulgf1
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131825569/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1cd21c62-6818-1ed4-bf42-0887a17a3aff.mp3
+  last_episode_duration: 7
   episodes:
+  - title: 'LiteLLM : centraliser les clés ou concentrer le risque ?'
+    published: '2026-12-20'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LiteLLM--centraliser-les-cls-ou-concentrer-le-risque-e3ulgf1
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825569/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1cd21c62-6818-1ed4-bf42-0887a17a3aff.mp3
+    duration: 7
+  - title: 'Meta vs Ofcom : faire payer le groupe ou le seul service ?'
+    published: '2026-12-20'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Meta-vs-Ofcom--faire-payer-le-groupe-ou-le-seul-service-e3ulgc3
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825475/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F9f506f88-1d40-c169-e7c9-7a33b84ba954.mp3
+    duration: 7
+  - title: 'Huawei et la HBM : quand le client doit apporter sa mémoire'
+    published: '2026-12-20'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Huawei-et-la-HBM--quand-le-client-doit-apporter-sa-mmoire-e3ulg9q
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fffe67136-46d0-8624-15f5-b4b82f6b0958.mp3
+    duration: 7
   - title: 'OpenAI, R&D automatisée : entraîner sans comprendre ?'
     published: '2026-12-20'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--RD-automatise--entraner-sans-comprendre-e3ujif8
@@ -2493,26 +2508,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Galleri--un-test-cancer-approuv-ne-fait-pas-un-programme-e3ujf39
     audio: https://anchor.fm/s/11065f6ec/podcast/play/131758633/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F795574b0-a5cc-6fd2-e529-04a7040c6250.mp3
     duration: 7
-  - title: 'Nvidia–Run:ai : le piège des 15 jours pour l''antitrust UE'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NvidiaRunai--le-pige-des-15-jours-pour-lantitrust-UE-e3ujeva
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758506/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fabf6bd39-ca5e-c433-6589-97924b3cefdd.mp3
-    duration: 7
-  - title: 'Reverse acquihire : recruter une équipe vaut-il rachat ?'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Reverse-acquihire--recruter-une-quipe-vaut-il-rachat-e3ujeto
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F9a816370-485a-cc9f-e60c-8802fa3dd64e.mp3
-    duration: 8
-  - title: 'Fritz Haber : l''homme qui a nourri et gazé le monde'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Fritz-Haber--lhomme-qui-a-nourri-et-gaz-le-monde-e3qbh8n
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/127304407/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F5f6205e1-0b3e-5833-cf8b-94ea682ff1fe.mp3
-    duration: 16
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-20'
-  episode_count: 1550
+  episode_count: 1553
   average_duration: 7
   status: active
   community_rating: null

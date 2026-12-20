@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T13:00:11.963715+00:00",
+  "generated_at": "2026-12-20T17:39:30.250134+00:00",
   "mode": "network",
-  "duration_seconds": 12.17,
+  "duration_seconds": 9.64,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -536,7 +536,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/4dabab8b-aa83-4fab-ae2a-965a2bff594e.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/65d7f105-10b2-4e54-9118-4101fab42be5.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131758685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa422d7f6-c448-8c98-f25f-80328ffed0b5.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131762088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4c624eba-ed8c-8a33-019d-25fc1089caf2.mp3"
         }
       }
     },

@@ -2247,12 +2247,17 @@ podcasts:
   image: https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg
   author: Jupiter Broadcasting
   description: Weekly Linux talk show with no script, no limits, surprise guests and tons of opinion.
-  last_episode: '2026-12-14'
-  last_episode_title: '697: Holiday Homelab 2: Homelab Harder'
-  last_episode_url: https://linuxunplugged.com/697
-  last_episode_audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/4dabab8b-aa83-4fab-ae2a-965a2bff594e.mp3
-  last_episode_duration: 98
+  last_episode: '2026-12-20'
+  last_episode_title: '698: It Was The Best of Times'
+  last_episode_url: https://linuxunplugged.com/698
+  last_episode_audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/65d7f105-10b2-4e54-9118-4101fab42be5.mp3
+  last_episode_duration: 77
   episodes:
+  - title: '698: It Was The Best of Times'
+    published: '2026-12-20'
+    url: https://linuxunplugged.com/698
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/65d7f105-10b2-4e54-9118-4101fab42be5.mp3
+    duration: 77
   - title: '697: Holiday Homelab 2: Homelab Harder'
     published: '2026-12-14'
     url: https://linuxunplugged.com/697
@@ -2298,16 +2303,11 @@ podcasts:
     url: https://linuxunplugged.com/689
     audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/2617b837-aefb-41e2-bba6-bdbfe53a4ca4.mp3
     duration: 79
-  - title: '688: Eyes on Deck'
-    published: '2026-10-11'
-    url: https://linuxunplugged.com/688
-    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/525f07a5-c927-43a7-a8cb-4d1fc601c78d.mp3
-    duration: 81
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-20'
-  episode_count: 697
+  episode_count: 698
   average_duration: 81
   status: active
   community_rating: 4.5
@@ -2453,11 +2453,36 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2026-12-20'
-  last_episode_title: 'Aides à la création : déclarer l''IA filtre-t-il les petits ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Aides--la-cration--dclarer-lIA-filtre-t-il-les-petits-e3ujf4t
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131758685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa422d7f6-c448-8c98-f25f-80328ffed0b5.mp3
-  last_episode_duration: 7
+  last_episode_title: 'OpenAI, R&D automatisée : entraîner sans comprendre ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--RD-automatise--entraner-sans-comprendre-e3ujif8
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131762088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4c624eba-ed8c-8a33-019d-25fc1089caf2.mp3
+  last_episode_duration: 8
   episodes:
+  - title: 'OpenAI, R&D automatisée : entraîner sans comprendre ?'
+    published: '2026-12-20'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--RD-automatise--entraner-sans-comprendre-e3ujif8
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131762088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4c624eba-ed8c-8a33-019d-25fc1089caf2.mp3
+    duration: 8
+  - title: 'Bell Labs et le transistor : le ticket d''entrée à 25 000 $'
+    published: '2026-12-20'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Bell-Labs-et-le-transistor--le-ticket-dentre--25-000-e3ujidd
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131762029/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F0bdd85a4-5f36-4309-cf40-b01e5bf632b4.mp3
+    duration: 8
+  - title: 'Claude chez les commerciaux : 34 % d''IT contre 6 % de vente'
+    published: '2026-12-20'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-chez-les-commerciaux--34--dIT-contre-6--de-vente-e3ujib1
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131761953/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F7d6dd327-5fc2-b5e1-715c-c692378c6724.mp3
+    duration: 7
+  - title: 'Artisanat : transmettre le geste ou seulement la recette ?'
+    published: '2026-12-20'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Artisanat--transmettre-le-geste-ou-seulement-la-recette-e3uji8n
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131761879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fe2185aa7-9fa1-ee9b-2a3f-afdd4009efef.mp3
+    duration: 7
+  - title: 'Agents scientifiques : qui paie le tri des hypothèses ?'
+    published: '2026-12-20'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-scientifiques--qui-paie-le-tri-des-hypothses-e3ujf7i
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758770/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc7701da9-d847-9f58-91c3-9a5e193a865d.mp3
+    duration: 8
   - title: 'Aides à la création : déclarer l''IA filtre-t-il les petits ?'
     published: '2026-12-20'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Aides--la-cration--dclarer-lIA-filtre-t-il-les-petits-e3ujf4t
@@ -2483,36 +2508,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Fritz-Haber--lhomme-qui-a-nourri-et-gaz-le-monde-e3qbh8n
     audio: https://anchor.fm/s/11065f6ec/podcast/play/127304407/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F5f6205e1-0b3e-5833-cf8b-94ea682ff1fe.mp3
     duration: 16
-  - title: 'Allstate : cyberpanne indolore au bilan, et pour l''assuré ?'
-    published: '2026-12-19'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Allstate--cyberpanne-indolore-au-bilan--et-pour-lassur-e3ujes5
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F50b45ed4-4995-d97c-96df-dd8e3e46c804.mp3
-    duration: 8
-  - title: Anthropic prive les chercheurs LLM de son futur Opus
-    published: '2026-12-19'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Anthropic-prive-les-chercheurs-LLM-de-son-futur-Opus-e3ujeqm
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F64eefce1-c2fe-a1fd-f81c-5e74d2f489ef.mp3
-    duration: 7
-  - title: 'Gemini et enfants : la fin de l''IA par défaut à 1 milliard ?'
-    published: '2026-12-19'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Gemini-et-enfants--la-fin-de-lIA-par-dfaut--1-milliard-e3ujeot
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758301/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F3ad551ee-9f8a-fda1-1a15-d441e035fc8a.mp3
-    duration: 7
-  - title: 'LAION devant la CJUE : qui paiera le tri des datasets ?'
-    published: '2026-12-19'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LAION-devant-la-CJUE--qui-paiera-le-tri-des-datasets-e3ujemq
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F7a79c01e-c5ce-5d15-6c5a-8cd88d7d5a2c.mp3
-    duration: 7
-  - title: 'Gemini à la maison : moins de dépenses ou plus de corvées ?'
-    published: '2026-12-19'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Gemini--la-maison--moins-de-dpenses-ou-plus-de-corves-e3ujefa
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131757994/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc321b934-8c1a-f487-4c8d-f254b84aae6d.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-20'
-  episode_count: 1545
+  episode_count: 1550
   average_duration: 7
   status: active
   community_rating: null
@@ -5071,12 +5071,17 @@ podcasts:
   image: https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj
   author: CyberPodcast
   description: CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.
-  last_episode: '2026-12-19'
-  last_episode_title: 'AI Security: Red Teaming in Generative AI'
-  last_episode_url: https://www.youtube.com/shorts/Q2X4co6V28Q
+  last_episode: '2026-12-20'
+  last_episode_title: 'AI Red Teaming: Why Purple Fusion Matters'
+  last_episode_url: https://www.youtube.com/shorts/pp-nupuohoQ
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: 'AI Red Teaming: Why Purple Fusion Matters'
+    published: '2026-12-20'
+    url: https://www.youtube.com/shorts/pp-nupuohoQ
+    audio: null
+    duration: null
   - title: 'AI Security: Red Teaming in Generative AI'
     published: '2026-12-19'
     url: https://www.youtube.com/shorts/Q2X4co6V28Q
@@ -5120,11 +5125,6 @@ podcasts:
   - title: 'OWASP AI Security 17 | Paper Breakdown #17 | OWASP AI Security | CyberPodcast'
     published: '2026-12-14'
     url: https://www.youtube.com/watch?v=w3BPB-9DOpg
-    audio: null
-    duration: null
-  - title: 'AI Security: Validation Phase & Purple Team Tactics'
-    published: '2026-12-14'
-    url: https://www.youtube.com/shorts/R908Z81AftM
     audio: null
     duration: null
   frequency: daily

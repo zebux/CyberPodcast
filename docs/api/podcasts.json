@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:48:33.615527+00:00",
+  "generated_at": "2026-12-20T13:00:12.073383+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3116,11 +3116,39 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-20",
-      "last_episode_title": "Fritz Haber : l'homme qui a nourri et gazé le monde",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Fritz-Haber--lhomme-qui-a-nourri-et-gaz-le-monde-e3qbh8n",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/127304407/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F5f6205e1-0b3e-5833-cf8b-94ea682ff1fe.mp3",
-      "last_episode_duration": 16,
+      "last_episode_title": "Aides à la création : déclarer l'IA filtre-t-il les petits ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Aides--la-cration--dclarer-lIA-filtre-t-il-les-petits-e3ujf4t",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa422d7f6-c448-8c98-f25f-80328ffed0b5.mp3",
+      "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "Aides à la création : déclarer l'IA filtre-t-il les petits ?",
+          "published": "2026-12-20",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Aides--la-cration--dclarer-lIA-filtre-t-il-les-petits-e3ujf4t",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa422d7f6-c448-8c98-f25f-80328ffed0b5.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Galleri : un test cancer approuvé ne fait pas un programme",
+          "published": "2026-12-20",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Galleri--un-test-cancer-approuv-ne-fait-pas-un-programme-e3ujf39",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758633/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F795574b0-a5cc-6fd2-e529-04a7040c6250.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Nvidia–Run:ai : le piège des 15 jours pour l'antitrust UE",
+          "published": "2026-12-20",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NvidiaRunai--le-pige-des-15-jours-pour-lantitrust-UE-e3ujeva",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758506/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fabf6bd39-ca5e-c433-6589-97924b3cefdd.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Reverse acquihire : recruter une équipe vaut-il rachat ?",
+          "published": "2026-12-20",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Reverse-acquihire--recruter-une-quipe-vaut-il-rachat-e3ujeto",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131758456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F9a816370-485a-cc9f-e60c-8802fa3dd64e.mp3",
+          "duration": 8
+        },
         {
           "title": "Fritz Haber : l'homme qui a nourri et gazé le monde",
           "published": "2026-12-20",
@@ -3162,41 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Gemini--la-maison--moins-de-dpenses-ou-plus-de-corves-e3ujefa",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757994/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc321b934-8c1a-f487-4c8d-f254b84aae6d.mp3",
           "duration": 7
-        },
-        {
-          "title": "Portes dérobées : quand la défense masque le poison au test",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Portes-drobes--quand-la-dfense-masque-le-poison-au-test-e3uje07",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4f01779a-c5db-1abd-ab37-035930385113.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Reward hacking : laisser le modèle filtrer sa triche ?",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Reward-hacking--laisser-le-modle-filtrer-sa-triche-e3ujdu8",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757448/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc2f8b748-9e0a-289f-6250-2140bee15086.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Apprentissage visuel : quand les légendes coûtent 10x plus",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Apprentissage-visuel--quand-les-lgendes-cotent-10x-plus-e3ujdit",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F8b71a412-c46d-09b1-9125-a093a13f3763.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Scalingo : quand le correctif cyber fait tomber PostgreSQL",
-          "published": "2026-12-19",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Scalingo--quand-le-correctif-cyber-fait-tomber-PostgreSQL-e3ujdgq",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131757018/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa5ce06cd-afb1-df71-651d-aabb0ab0a03b.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-20",
-      "episode_count": 1541,
+      "episode_count": 1545,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,

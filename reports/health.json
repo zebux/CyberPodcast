@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T01:17:10.278639+00:00",
+  "generated_at": "2026-12-20T06:48:33.493486+00:00",
   "mode": "network",
-  "duration_seconds": 7.65,
+  "duration_seconds": 14.44,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -191,7 +191,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://www.buzzsprout.com/3195/episodes/20286064-the-state-of-ai-token-usage.mp3"
+          "url": "https://www.buzzsprout.com/3195/episodes/20300951-2026-ai-news-year-in-review.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131646516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F3da4c515-8ec0-40dd-4d80-304f3488ab36.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/127304407/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F5f6205e1-0b3e-5833-cf8b-94ea682ff1fe.mp3"
         }
       }
     },

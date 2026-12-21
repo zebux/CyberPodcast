@@ -2452,12 +2452,47 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-12-20'
-  last_episode_title: 'LiteLLM : centraliser les clés ou concentrer le risque ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LiteLLM--centraliser-les-cls-ou-concentrer-le-risque-e3ulgf1
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131825569/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1cd21c62-6818-1ed4-bf42-0887a17a3aff.mp3
+  last_episode: '2026-12-21'
+  last_episode_title: 'Medicare WISeR : faut-il payer 25 % des dépenses évitées ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Medicare-WISeR--faut-il-payer-25--des-dpenses-vites-e3ulgos
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131825884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F42f39af9-587a-af1c-a3f6-8ce8941d66c6.mp3
   last_episode_duration: 7
   episodes:
+  - title: 'Medicare WISeR : faut-il payer 25 % des dépenses évitées ?'
+    published: '2026-12-21'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Medicare-WISeR--faut-il-payer-25--des-dpenses-vites-e3ulgos
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F42f39af9-587a-af1c-a3f6-8ce8941d66c6.mp3
+    duration: 7
+  - title: 'Corpus d''entraînement : 12,4 % de texte IA sans détecteur ?'
+    published: '2026-12-21'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Corpus-dentranement--12-4--de-texte-IA-sans-dtecteur-e3ulgmc
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1c9e980c-7606-c9ae-18b0-dbb40bdeecf1.mp3
+    duration: 8
+  - title: 'STMicroelectronics–AWS : du capital contre des lasers ?'
+    published: '2026-12-21'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/STMicroelectronicsAWS--du-capital-contre-des-lasers-e3ulgk2
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825730/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F670e60f1-0ff4-57d0-db4c-ce24ec1924df.mp3
+    duration: 8
+  - title: 'Apple–Micron : 8,5 Md$ pour sécuriser ou figer sa mémoire ?'
+    published: '2026-12-21'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AppleMicron--8-5-Md-pour-scuriser-ou-figer-sa-mmoire-e3ulghn
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa5bb8d5a-197e-71e8-4234-1483bb0e8dd8.mp3
+    duration: 8
+  - title: 'Kodiak et IKEA : vendre au mile ou posséder ses camions ?'
+    published: '2026-12-21'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Kodiak-et-IKEA--vendre-au-mile-ou-possder-ses-camions-e3ukcrv
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131789119/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F612eed1a-c585-63d9-5939-d01ff0d2faf0.mp3
+    duration: 7
+  - title: 'Consentement médical : l''IA inspire confiance sans gain prouvé'
+    published: '2026-12-21'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Consentement-mdical--lIA-inspire-confiance-sans-gain-prouv-e3ujk4c
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131763788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F836b5e9d-e0e0-6d9f-4213-cf616899d1d2.mp3
+    duration: 7
+  - title: Cugnot, le fardier qui roulait tout seul
+    published: '2026-12-21'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Cugnot--le-fardier-qui-roulait-tout-seul-e3qbide
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/127305582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fa943ae7b-3abf-f10b-8bfb-32037e5423d4.mp3
+    duration: 16
   - title: 'LiteLLM : centraliser les clés ou concentrer le risque ?'
     published: '2026-12-20'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LiteLLM--centraliser-les-cls-ou-concentrer-le-risque-e3ulgf1
@@ -2473,46 +2508,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Huawei-et-la-HBM--quand-le-client-doit-apporter-sa-mmoire-e3ulg9q
     audio: https://anchor.fm/s/11065f6ec/podcast/play/131825402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fffe67136-46d0-8624-15f5-b4b82f6b0958.mp3
     duration: 7
-  - title: 'OpenAI, R&D automatisée : entraîner sans comprendre ?'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI--RD-automatise--entraner-sans-comprendre-e3ujif8
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131762088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4c624eba-ed8c-8a33-019d-25fc1089caf2.mp3
-    duration: 8
-  - title: 'Bell Labs et le transistor : le ticket d''entrée à 25 000 $'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Bell-Labs-et-le-transistor--le-ticket-dentre--25-000-e3ujidd
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131762029/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F0bdd85a4-5f36-4309-cf40-b01e5bf632b4.mp3
-    duration: 8
-  - title: 'Claude chez les commerciaux : 34 % d''IT contre 6 % de vente'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Claude-chez-les-commerciaux--34--dIT-contre-6--de-vente-e3ujib1
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131761953/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F7d6dd327-5fc2-b5e1-715c-c692378c6724.mp3
-    duration: 7
-  - title: 'Artisanat : transmettre le geste ou seulement la recette ?'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Artisanat--transmettre-le-geste-ou-seulement-la-recette-e3uji8n
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131761879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fe2185aa7-9fa1-ee9b-2a3f-afdd4009efef.mp3
-    duration: 7
-  - title: 'Agents scientifiques : qui paie le tri des hypothèses ?'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-scientifiques--qui-paie-le-tri-des-hypothses-e3ujf7i
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758770/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc7701da9-d847-9f58-91c3-9a5e193a865d.mp3
-    duration: 8
-  - title: 'Aides à la création : déclarer l''IA filtre-t-il les petits ?'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Aides--la-cration--dclarer-lIA-filtre-t-il-les-petits-e3ujf4t
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa422d7f6-c448-8c98-f25f-80328ffed0b5.mp3
-    duration: 7
-  - title: 'Galleri : un test cancer approuvé ne fait pas un programme'
-    published: '2026-12-20'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Galleri--un-test-cancer-approuv-ne-fait-pas-un-programme-e3ujf39
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131758633/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F795574b0-a5cc-6fd2-e529-04a7040c6250.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-21'
-  episode_count: 1553
+  episode_count: 1560
   average_duration: 7
   status: active
   community_rating: null
@@ -5071,12 +5071,22 @@ podcasts:
   image: https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj
   author: CyberPodcast
   description: CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.
-  last_episode: '2026-12-20'
-  last_episode_title: 'AI Red Teaming: Why Purple Fusion Matters'
-  last_episode_url: https://www.youtube.com/shorts/pp-nupuohoQ
+  last_episode: '2026-12-21'
+  last_episode_title: 'Agentic AI Threats and Mitigations | Paper Breakdown #18 | OWASP AI Security | CyberPodcast'
+  last_episode_url: https://www.youtube.com/watch?v=vRaByS1T2s0
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: 'Agentic AI Threats and Mitigations | Paper Breakdown #18 | OWASP AI Security | CyberPodcast'
+    published: '2026-12-21'
+    url: https://www.youtube.com/watch?v=vRaByS1T2s0
+    audio: null
+    duration: null
+  - title: 'AI Safety Vulnerabilities: Why Static Patches Fail'
+    published: '2026-12-21'
+    url: https://www.youtube.com/shorts/MtvVhqNzuiQ
+    audio: null
+    duration: null
   - title: 'AI Red Teaming: Why Purple Fusion Matters'
     published: '2026-12-20'
     url: https://www.youtube.com/shorts/pp-nupuohoQ
@@ -5115,16 +5125,6 @@ podcasts:
   - title: 'Why Internet Freedom Is Never Neutral | Tor Network Attacks #29 | CyberPodcast'
     published: '2026-12-15'
     url: https://www.youtube.com/watch?v=kbUUseN1aB4
-    audio: null
-    duration: null
-  - title: 'AI Security: Red, Blue & Purple Teams in Action'
-    published: '2026-12-15'
-    url: https://www.youtube.com/shorts/KHaXMl65ODw
-    audio: null
-    duration: null
-  - title: 'OWASP AI Security 17 | Paper Breakdown #17 | OWASP AI Security | CyberPodcast'
-    published: '2026-12-14'
-    url: https://www.youtube.com/watch?v=w3BPB-9DOpg
     audio: null
     duration: null
   frequency: daily
@@ -6126,7 +6126,7 @@ podcasts:
   - Guillaume Poggiaspalla
   website: https://techcafe.fr
   rss: https://feeds.audiomeans.fr/feed/d6ddb849-3100-43b2-91a5-93f54fe4c4b5.xml
-  youtube: https://www.youtube.com/watch?v=rBb8rSjpI_s
+  youtube: https://www.youtube.com/watch?v=5oKbqMe7PeY
   spotify: https://open.spotify.com/show/1MidB71rbYIRDIrcej073j
   apple_podcast: https://podcasts.apple.com/us/podcast/tech-caf%C3%A9-tech-ia/id916491698?uo=4
   linkedin: null
@@ -6360,12 +6360,17 @@ podcasts:
   image: https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
   author: Wes Bos
   description: Tasty treats for web developers and AI engineers.
-  last_episode: '2026-12-16'
-  last_episode_title: '1064: Stop writing markdown for your AI'
-  last_episode_url: https://syntax.fm/1064
-  last_episode_audio: https://traffic.megaphone.fm/FSI5471447919.mp3
-  last_episode_duration: 29
+  last_episode: '2026-12-21'
+  last_episode_title: '1065: GPT 6.3 Astra should not be trusted'
+  last_episode_url: https://syntax.fm/1065
+  last_episode_audio: https://traffic.megaphone.fm/FSI6996024530.mp3
+  last_episode_duration: 84
   episodes:
+  - title: '1065: GPT 6.3 Astra should not be trusted'
+    published: '2026-12-21'
+    url: https://syntax.fm/1065
+    audio: https://traffic.megaphone.fm/FSI6996024530.mp3
+    duration: 84
   - title: '1064: Stop writing markdown for your AI'
     published: '2026-12-16'
     url: https://syntax.fm/1064
@@ -6411,17 +6416,12 @@ podcasts:
     url: https://syntax.fm/1056
     audio: https://traffic.megaphone.fm/FSI7047632099.mp3
     duration: 51
-  - title: '1055: What the hell is going on with GitHub?'
-    published: '2026-11-11'
-    url: https://syntax.fm/1055
-    audio: https://traffic.megaphone.fm/FSI3647670844.mp3
-    duration: 31
   frequency: weekly
   frequency_days: 5
   first_seen: '2026-11-09'
   updated_at: '2026-12-21'
-  episode_count: 1064
-  average_duration: 62
+  episode_count: 1065
+  average_duration: 69
   status: active
   community_rating: 4.5
   community_rating_count: 72
@@ -8292,12 +8292,17 @@ podcasts:
   image: https://download.softskills.audio/sse-cover-art.png
   author: Jamison Dance and Dave Smith
   description: It takes more than great code to be a great engineer. Soft Skills Engineering is a weekly advice podcast for software developers about the non-technical stuff that goes into being a great software…
-  last_episode: '2026-12-14'
-  last_episode_title: 'Episode 541: I left for 4 months and came back to AI madness and I just monitor the robots now'
-  last_episode_url: https://softskills.audio/2026/12/14/episode-541-i-left-for-4-months-and-came-back-to-ai-madness-and-i-just-monitor-the-robots-now/
-  last_episode_audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-541.mp3?source=rss
-  last_episode_duration: 37
+  last_episode: '2026-12-21'
+  last_episode_title: 'Episode 542: I miss cat herding and what do I do at my dying company'
+  last_episode_url: https://softskills.audio/2026/12/21/episode-542-i-miss-cat-herding-and-what-do-i-do-at-my-dying-company/
+  last_episode_audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-542.mp3?source=rss
+  last_episode_duration: 32
   episodes:
+  - title: 'Episode 542: I miss cat herding and what do I do at my dying company'
+    published: '2026-12-21'
+    url: https://softskills.audio/2026/12/21/episode-542-i-miss-cat-herding-and-what-do-i-do-at-my-dying-company/
+    audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-542.mp3?source=rss
+    duration: 32
   - title: 'Episode 541: I left for 4 months and came back to AI madness and I just monitor the robots now'
     published: '2026-12-14'
     url: https://softskills.audio/2026/12/14/episode-541-i-left-for-4-months-and-came-back-to-ai-madness-and-i-just-monitor-the-robots-now/
@@ -8343,16 +8348,11 @@ podcasts:
     url: https://softskills.audio/2026/10/05/episode-533-i'm-drowning-in-ai-slop-from-lazy-coworkers/
     audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-533.mp3?source=rss
     duration: 33
-  - title: 'Episode 532: My new company is an absolute mess and should I get an English-speaking job as a Japanese engineer?'
-    published: '2026-09-28'
-    url: https://softskills.audio/2026/09/28/episode-532-my-new-company-is-an-absolute-mess-and-should-i-get-an-english-speaking-job-as-a-japanese-engineer/
-    audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-532.mp3?source=rss
-    duration: 31
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-21'
-  episode_count: 542
+  episode_count: 543
   average_duration: 33
   status: active
   community_rating: 4.8

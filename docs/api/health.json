@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T06:00:52.112258+00:00",
+  "generated_at": "2026-12-21T14:26:12.975654+00:00",
   "mode": "network",
-  "duration_seconds": 9.57,
+  "duration_seconds": 10.88,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131825569/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1cd21c62-6818-1ed4-bf42-0887a17a3aff.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131825884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F42f39af9-587a-af1c-a3f6-8ce8941d66c6.mp3"
         }
       }
     },
@@ -1502,7 +1502,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://traffic.megaphone.fm/FSI5471447919.mp3"
+          "url": "https://traffic.megaphone.fm/FSI6996024530.mp3"
         }
       }
     },
@@ -1939,7 +1939,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-541.mp3?source=rss"
+          "url": "https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-542.mp3?source=rss"
         }
       }
     },

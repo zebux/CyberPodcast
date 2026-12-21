@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T20:57:34.748737+00:00",
+  "generated_at": "2026-12-21T00:04:49.595702+00:00",
   "mode": "network",
-  "duration_seconds": 7.61,
+  "duration_seconds": 8.92,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -482,7 +482,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://selfhosted.show/rss"
+          "url": "https://feeds.fireside.fm/selfhosted/rss"
         },
         "image": {
           "status": "unchecked",
@@ -528,11 +528,11 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://linuxunplugged.com/rss"
+          "url": "https://linuxunplugged.com/articles/rss"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ee/92/e7/ee92e7ec-41bf-e302-0fb0-4550fd5c7ae2/mza_1280668358667393986.jpg/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",

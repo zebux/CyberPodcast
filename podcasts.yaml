@@ -426,12 +426,17 @@ podcasts:
   image: https://static.audiomeans.fr/img/podcast/6d33de64-9124-475c-9be7-b4a249107108.jpg
   author: Expertime
   description: Les Têtes Dans Le Cloud, un condensé de news tech fortement influencé par l'écosystème Microsoft et animé par des passionnés !
-  last_episode: '2026-12-14'
-  last_episode_title: Une IA Qui Prend Des Décisions à Votre Place (Microsoft-Decision-1 & Code de conduite)
+  last_episode: '2026-12-21'
+  last_episode_title: Executer des Pipelines En Cas d'Alerte (Microsoft Fabric)
   last_episode_url: null
-  last_episode_audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/37e66935-ae7e-4991-bf54-007153f728aa.mp3?_=1794473819
-  last_episode_duration: 13
+  last_episode_audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/abd48e7a-269b-49f1-9a1b-06e5a87665b8.mp3?_=1794473729
+  last_episode_duration: 21
   episodes:
+  - title: Executer des Pipelines En Cas d'Alerte (Microsoft Fabric)
+    published: '2026-12-21'
+    url: null
+    audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/abd48e7a-269b-49f1-9a1b-06e5a87665b8.mp3?_=1794473729
+    duration: 21
   - title: Une IA Qui Prend Des Décisions à Votre Place (Microsoft-Decision-1 & Code de conduite)
     published: '2026-12-14'
     url: null
@@ -477,17 +482,12 @@ podcasts:
     url: null
     audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/e290b824-17c2-4d26-a4b2-2970888d8618.mp3?_=1791878882
     duration: 24
-  - title: 'Fabcon 2026: Policies, Plan de Deploiement, New Power BI, Fabric Apps, Shared Quieres DataFlow GenII'
-    published: '2026-10-12'
-    url: null
-    audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/972aa8f2-c4c0-4866-b650-5275c57627f7.mp3?_=1791553226
-    duration: 79
   frequency: weekly
   frequency_days: 5
   first_seen: '2026-11-09'
   updated_at: '2026-12-21'
-  episode_count: 229
-  average_duration: 23
+  episode_count: 230
+  average_duration: 22
   status: active
   community_rating: 4.6
   community_rating_count: 5
@@ -2029,7 +2029,7 @@ podcasts:
   - Alex Kretzschmar
   - Chris Fisher
   website: https://selfhosted.show/
-  rss: https://feeds.fireside.fm/selfhosted/rss
+  rss: https://selfhosted.show/rss
   youtube: https://youtube.com/jupiterbroadcasting
   spotify: https://open.spotify.com/show/7n6M9laXHppo9WzEBt6Xiq
   apple_podcast: https://podcasts.apple.com/us/podcast/self-hosted/id1477997392?uo=4
@@ -2234,7 +2234,7 @@ podcasts:
   - Chris Fisher
   - Wes Payne
   website: https://linuxunplugged.com/
-  rss: https://linuxunplugged.com/articles/rss
+  rss: https://linuxunplugged.com/rss
   youtube: https://youtube.com/jupiterbroadcasting
   spotify: https://open.spotify.com/show/7bVFJvj8A2ZuYVs5lS992b
   apple_podcast: https://podcasts.apple.com/us/podcast/linux-unplugged/id687598126?uo=4
@@ -2244,72 +2244,72 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/linux-unplugged/5006542
   amazon_music: null
   castbox: https://castbox.fm/channel/LINUX-Unplugged-id2120644?country=us
-  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ee/92/e7/ee92e7ec-41bf-e302-0fb0-4550fd5c7ae2/mza_1280668358667393986.jpg/600x600bb.jpg
+  image: https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg
   author: Jupiter Broadcasting
-  description: LINUX Unplugged Blog
-  last_episode: '2023-12-16'
-  last_episode_title: 32-Bit Challenge
-  last_episode_url: https://linuxunplugged.com/articles/32bit
+  description: Weekly Linux talk show with no script, no limits, surprise guests and tons of opinion.
+  last_episode: '2026-12-20'
+  last_episode_title: '698: It Was The Best of Times'
+  last_episode_url: https://linuxunplugged.com/698
   last_episode_audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/65d7f105-10b2-4e54-9118-4101fab42be5.mp3
   last_episode_duration: 77
   episodes:
-  - title: 32-Bit Challenge
-    published: '2023-12-16'
-    url: https://linuxunplugged.com/articles/32bit
-    audio: null
-    duration: null
-  - title: Build your own desktop in the terminal
-    published: '2020-01-17'
-    url: https://linuxunplugged.com/articles/build-your-own-desktop-in-the-terminal
-    audio: null
-    duration: null
-  - title: System76 Superfan 3
-    published: '2019-11-25'
-    url: https://linuxunplugged.com/articles/system76-superfan-3
-    audio: null
-    duration: null
-  - title: Pinebook Pro Review
-    published: '2019-11-21'
-    url: https://linuxunplugged.com/articles/pinebook-pro-review
-    audio: null
-    duration: null
-  - title: Summer Sprint 2019
-    published: '2019-08-27'
-    url: https://linuxunplugged.com/articles/summer-sprint-2019
-    audio: null
-    duration: null
-  - title: BSides San Antonio 2019
-    published: '2019-06-10'
-    url: https://linuxunplugged.com/articles/bsidessatx-2019
-    audio: null
-    duration: null
-  - title: Texas Linuxfest 2019
-    published: '2019-06-04'
-    url: https://linuxunplugged.com/articles/texas-linuxfest-2019
-    audio: null
-    duration: null
-  - title: KubeCon + CloudNativeCon Europe 2019
-    published: '2019-05-28'
-    url: https://linuxunplugged.com/articles/kubecon-cloudnativecon-europe-2019
-    audio: null
-    duration: null
-  - title: Clear Linux OS 2019
-    published: '2019-05-28'
-    url: https://linuxunplugged.com/articles/clear-linux-os-2019
-    audio: null
-    duration: null
-  - title: Red Hat Summit 2019
-    published: '2019-05-10'
-    url: https://linuxunplugged.com/articles/red-hat-summit-2019
-    audio: null
-    duration: null
-  frequency: monthly
-  frequency_days: 36
+  - title: '698: It Was The Best of Times'
+    published: '2026-12-20'
+    url: https://linuxunplugged.com/698
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/65d7f105-10b2-4e54-9118-4101fab42be5.mp3
+    duration: 77
+  - title: '697: Holiday Homelab 2: Homelab Harder'
+    published: '2026-12-14'
+    url: https://linuxunplugged.com/697
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/4dabab8b-aa83-4fab-ae2a-965a2bff594e.mp3
+    duration: 98
+  - title: '696: Pickled Picks for Picky People'
+    published: '2026-12-07'
+    url: https://linuxunplugged.com/696
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/40aeec1d-dfeb-461f-86a6-e7062573d7b7.mp3
+    duration: 84
+  - title: '695: Crouching Echo, Hidden Mouse'
+    published: '2026-11-30'
+    url: https://linuxunplugged.com/695
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/af2b3a08-257f-4b06-a70d-767e1adce3d6.mp3
+    duration: 81
+  - title: '694: First Class Citizen'
+    published: '2026-11-23'
+    url: https://linuxunplugged.com/694
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/41164051-4b14-4434-ae2b-4dc30085babf.mp3
+    duration: 81
+  - title: '693: Two Cities, One Linux'
+    published: '2026-11-16'
+    url: https://linuxunplugged.com/693
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/103abf56-1b3d-4f70-a2f0-2f47e90da128.mp3
+    duration: 101
+  - title: '692: Ubuntu’s Core Reset'
+    published: '2026-11-08'
+    url: https://linuxunplugged.com/692
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/063c8438-44c7-469a-ac86-9f2de37fc74e.mp3
+    duration: 83
+  - title: '691: Fedora''s Hidden Upgrades'
+    published: '2026-11-02'
+    url: https://linuxunplugged.com/691
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/b6a6899c-93e0-412a-9222-6ad13baca403.mp3
+    duration: 81
+  - title: '690: The S in PHP is for Security'
+    published: '2026-10-25'
+    url: https://linuxunplugged.com/690
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/17d09551-573f-472f-b74e-0372a14d9a89.mp3
+    duration: 72
+  - title: '689: First Kontact'
+    published: '2026-10-18'
+    url: https://linuxunplugged.com/689
+    audio: https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/2617b837-aefb-41e2-bba6-bdbfe53a4ca4.mp3
+    duration: 79
+  frequency: weekly
+  frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-21'
-  episode_count: 697
+  episode_count: 698
   average_duration: 81
-  status: archived
+  status: active
   community_rating: 4.5
   community_rating_count: 293
   platform: Fireside
@@ -2323,8 +2323,9 @@ podcasts:
   - Linux
   - DevOps
   tags:
-  - Linux
-  - DevOps
+  - Technology
+  - News
+  - Tech News
 - id: ask-noah-show
   name: The Ask Noah Show
   category:
@@ -4385,7 +4386,7 @@ podcasts:
   hosts:
   - NoLimitSecu
   website: https://www.nolimitsecu.fr/
-  rss: https://www.nolimitsecu.fr/feed/podcast/index.html
+  rss: https://www.nolimitsecu.fr/feed/podcast/
   youtube: null
   spotify: null
   apple_podcast: https://podcasts.apple.com/fr/podcast/nolimitsecu/id1108965516?uo=4
@@ -4597,7 +4598,7 @@ podcasts:
   amazon_music: https://music.amazon.ca/podcasts/de3a7113-ee63-4f8e-9cd7-4f2ad8afcbdd/PolyScure-Podcast
   castbox: https://castbox.fm/ch/4501800
   image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg
-  author: Nicolas-Loïc Fortin et tous les collaborateurs
+  author: Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)
   description: Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.
   last_episode: '2026-12-15'
   last_episode_title: Teknik - Série l'IA dans les CtF - BlackAlps

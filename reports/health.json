@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T00:04:49.595702+00:00",
+  "generated_at": "2026-12-21T06:00:52.112258+00:00",
   "mode": "network",
-  "duration_seconds": 8.92,
+  "duration_seconds": 9.57,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -122,7 +122,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/37e66935-ae7e-4991-bf54-007153f728aa.mp3?_=1794473819"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/abd48e7a-269b-49f1-9a1b-06e5a87665b8.mp3?_=1794473729"
         }
       }
     },
@@ -482,7 +482,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://feeds.fireside.fm/selfhosted/rss"
+          "url": "https://selfhosted.show/rss"
         },
         "image": {
           "status": "unchecked",
@@ -528,11 +528,11 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://linuxunplugged.com/articles/rss"
+          "url": "https://linuxunplugged.com/rss"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ee/92/e7/ee92e7ec-41bf-e302-0fb0-4550fd5c7ae2/mza_1280668358667393986.jpg/600x600bb.jpg"
+          "url": "https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1034,7 +1034,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://www.nolimitsecu.fr/feed/podcast/index.html"
+          "url": "https://www.nolimitsecu.fr/feed/podcast/"
         },
         "image": {
           "status": "unchecked",

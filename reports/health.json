@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T14:26:12.975654+00:00",
+  "generated_at": "2026-12-21T22:12:51.960020+00:00",
   "mode": "network",
-  "duration_seconds": 10.88,
+  "duration_seconds": 26.04,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131825884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F42f39af9-587a-af1c-a3f6-8ce8941d66c6.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/131826183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F98aff8c0-ad0f-0100-a042-d7bca0e8d702.mp3"
         }
       }
     },
@@ -712,15 +712,15 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://dialogues-imaginaires.net/feed/"
+          "url": "https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg"
+          "url": "https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3"
+          "url": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/446479.mp3"
+          "url": "https://track.podcastics.com/7830/446688.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1847,7 +1847,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3"
+          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3"
         }
       }
     },

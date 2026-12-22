@@ -2452,12 +2452,32 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-12-21'
-  last_episode_title: 'Pièces détachées : pourquoi l''industrie oublie de réparer'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Pices-dtaches--pourquoi-lindustrie-oublie-de-rparer-e3ulh27
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131826183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F98aff8c0-ad0f-0100-a042-d7bca0e8d702.mp3
-  last_episode_duration: 7
+  last_episode: '2026-12-22'
+  last_episode_title: 'Études informatiques : bulle qui dégonfle ou futur piège ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/tudes-informatiques--bulle-qui-dgonfle-ou-futur-pige-e3ulh90
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/131826400/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1a630bb7-09f5-9191-3b54-b3a77e1b95bd.mp3
+  last_episode_duration: 8
   episodes:
+  - title: 'Études informatiques : bulle qui dégonfle ou futur piège ?'
+    published: '2026-12-22'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/tudes-informatiques--bulle-qui-dgonfle-ou-futur-pige-e3ulh90
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131826400/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1a630bb7-09f5-9191-3b54-b3a77e1b95bd.mp3
+    duration: 8
+  - title: 'Tracteur autonome : réduire sa flotte grâce au logiciel ?'
+    published: '2026-12-22'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tracteur-autonome--rduire-sa-flotte-grce-au-logiciel-e3ulh6o
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131826328/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F054f0262-3e61-97ce-023d-c0e0c6306456.mp3
+    duration: 7
+  - title: 'Rattle d’Anthropic : que garantit un backend vérifié ?'
+    published: '2026-12-22'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Rattle-dAnthropic--que-garantit-un-backend-vrifi-e3ulh4m
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/131826262/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F3e3e90aa-2b08-5423-c0d8-5b9ad8db31a1.mp3
+    duration: 7
+  - title: 'Ératosthène : la Terre mesurée avec une ombre'
+    published: '2026-12-22'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ratosthne--la-Terre-mesure-avec-une-ombre-e3qbitt
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/127306109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F55521ff5-b95b-dcd9-b55d-4a289448a9d8.mp3
+    duration: 16
   - title: 'Pièces détachées : pourquoi l''industrie oublie de réparer'
     published: '2026-12-21'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Pices-dtaches--pourquoi-lindustrie-oublie-de-rparer-e3ulh27
@@ -2488,32 +2508,12 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Corpus-dentranement--12-4--de-texte-IA-sans-dtecteur-e3ulgmc
     audio: https://anchor.fm/s/11065f6ec/podcast/play/131825804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1c9e980c-7606-c9ae-18b0-dbb40bdeecf1.mp3
     duration: 8
-  - title: 'STMicroelectronics–AWS : du capital contre des lasers ?'
-    published: '2026-12-21'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/STMicroelectronicsAWS--du-capital-contre-des-lasers-e3ulgk2
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825730/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F670e60f1-0ff4-57d0-db4c-ce24ec1924df.mp3
-    duration: 8
-  - title: 'Apple–Micron : 8,5 Md$ pour sécuriser ou figer sa mémoire ?'
-    published: '2026-12-21'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AppleMicron--8-5-Md-pour-scuriser-ou-figer-sa-mmoire-e3ulghn
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131825655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa5bb8d5a-197e-71e8-4234-1483bb0e8dd8.mp3
-    duration: 8
-  - title: 'Kodiak et IKEA : vendre au mile ou posséder ses camions ?'
-    published: '2026-12-21'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Kodiak-et-IKEA--vendre-au-mile-ou-possder-ses-camions-e3ukcrv
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131789119/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F612eed1a-c585-63d9-5939-d01ff0d2faf0.mp3
-    duration: 7
-  - title: 'Consentement médical : l''IA inspire confiance sans gain prouvé'
-    published: '2026-12-21'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Consentement-mdical--lIA-inspire-confiance-sans-gain-prouv-e3ujk4c
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131763788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F836b5e9d-e0e0-6d9f-4213-cf616899d1d2.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-22'
-  episode_count: 1564
-  average_duration: 7
+  episode_count: 1568
+  average_duration: 8
   status: active
   community_rating: null
   community_rating_count: null
@@ -4597,7 +4597,7 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/polysecure-podcast/3577493
   amazon_music: https://music.amazon.ca/podcasts/de3a7113-ee63-4f8e-9cd7-4f2ad8afcbdd/PolyScure-Podcast
   castbox: https://castbox.fm/ch/4501800
-  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/c2/62/92c2625c-caac-a046-70cb-2c55ffd902ce/mza_4532122612900430579.jpg/600x600bb.jpg
+  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg
   author: Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)
   description: Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.
   last_episode: '2026-12-15'
@@ -6564,12 +6564,17 @@ podcasts:
   image: https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png
   author: Software Engineering Daily
   description: Technical interviews about software topics.
-  last_episode: '2026-12-17'
-  last_episode_title: Inside Meta’s Open-Source Build System
-  last_episode_url: https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/
-  last_episode_audio: https://media.transistor.fm/28d7c44b/7a20e98e.mp3
-  last_episode_duration: 53
+  last_episode: '2026-12-22'
+  last_episode_title: Leading Engineering Teams Through AI Adoption
+  last_episode_url: https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/
+  last_episode_audio: https://media.transistor.fm/01857584/c2045269.mp3
+  last_episode_duration: 52
   episodes:
+  - title: Leading Engineering Teams Through AI Adoption
+    published: '2026-12-22'
+    url: https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/
+    audio: https://media.transistor.fm/01857584/c2045269.mp3
+    duration: 52
   - title: Inside Meta’s Open-Source Build System
     published: '2026-12-17'
     url: https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/
@@ -6615,13 +6620,8 @@ podcasts:
     url: https://softwareengineeringdaily.com/podcasts/the-rise-of-the-software-factories/
     audio: https://media.transistor.fm/81856baa/00172ed9.mp3
     duration: 36
-  - title: The Technical Interview Is Broken
-    published: '2026-11-17'
-    url: https://softwareengineeringdaily.com/podcasts/the-technical-interview-is-broken/
-    audio: https://media.transistor.fm/50acc20a/0fdf3086.mp3
-    duration: 54
-  frequency: daily
-  frequency_days: 2
+  frequency: weekly
+  frequency_days: 5
   first_seen: '2026-11-09'
   updated_at: '2026-12-22'
   episode_count: 104

@@ -4810,12 +4810,17 @@ podcasts:
   image: https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png
   author: Marc Frédéric GOMEZ
   description: Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.
-  last_episode: '2026-12-21'
-  last_episode_title: Ep.824 - Mitel MiCollab, Acronis Backup - Flash info du lundi 21 décembre 2026
-  last_episode_url: https://www.radiocsirt.org/podcast/ep-824-mitel-micollab-acronis-backup-flash-info-du-lundi-21-decembre-2026/
-  last_episode_audio: https://track.podcastics.com/7830/446688.mp3
-  last_episode_duration: 20
+  last_episode: '2026-12-22'
+  last_episode_title: Ep.825 - Samba, Ubuntu - Flash info du mardi 22 décembre 2026
+  last_episode_url: https://www.radiocsirt.org/podcast/ep-825-samba-ubuntu-flash-info-du-mardi-22-decembre-2026/
+  last_episode_audio: https://track.podcastics.com/7830/446818.mp3
+  last_episode_duration: 18
   episodes:
+  - title: Ep.825 - Samba, Ubuntu - Flash info du mardi 22 décembre 2026
+    published: '2026-12-22'
+    url: https://www.radiocsirt.org/podcast/ep-825-samba-ubuntu-flash-info-du-mardi-22-decembre-2026/
+    audio: https://track.podcastics.com/7830/446818.mp3
+    duration: 18
   - title: Ep.824 - Mitel MiCollab, Acronis Backup - Flash info du lundi 21 décembre 2026
     published: '2026-12-21'
     url: https://www.radiocsirt.org/podcast/ep-824-mitel-micollab-acronis-backup-flash-info-du-lundi-21-decembre-2026/
@@ -4861,16 +4866,11 @@ podcasts:
     url: https://www.radiocsirt.org/podcast/ep-816-acronis-backup-juniper-session-smart-xwiki-flash-info-du-4-decembre-2026/
     audio: https://track.podcastics.com/7830/442837.mp3
     duration: 12
-  - title: Ep.815 - Bronze Sandcastle, NSA - Flash info du jeudi 3 décembre 2026
-    published: '2026-12-03'
-    url: https://www.radiocsirt.org/podcast/ep-815-bronze-sandcastle-nsa-flash-info-du-jeudi-3-decembre-2026/
-    audio: https://track.podcastics.com/7830/442133.mp3
-    duration: 12
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2026-12-22'
-  episode_count: 830
+  episode_count: 831
   average_duration: 14
   status: active
   community_rating: 4.9
@@ -6972,12 +6972,17 @@ podcasts:
   image: https://cdn.pythonbytes.fm/static/img/podcast-theme-img_3000.jpg
   author: Michael Kennedy
   description: Developer headlines delivered directly to your earbuds
-  last_episode: '2026-12-15'
-  last_episode_title: '#509 Patch some things'
-  last_episode_url: https://pythonbytes.fm/episodes/show/509/patch-some-things
-  last_episode_audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/509/patch-some-things.mp3
-  last_episode_duration: 30
+  last_episode: '2026-12-22'
+  last_episode_title: '#510 Glazing dux'
+  last_episode_url: https://pythonbytes.fm/episodes/show/510/glazing-dux
+  last_episode_audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/510/glazing-dux.mp3
+  last_episode_duration: 35
   episodes:
+  - title: '#510 Glazing dux'
+    published: '2026-12-22'
+    url: https://pythonbytes.fm/episodes/show/510/glazing-dux
+    audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/510/glazing-dux.mp3
+    duration: 35
   - title: '#509 Patch some things'
     published: '2026-12-15'
     url: https://pythonbytes.fm/episodes/show/509/patch-some-things
@@ -7023,16 +7028,11 @@ podcasts:
     url: https://pythonbytes.fm/episodes/show/501/a-nod-to-sir-mix-alot
     audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/501/a-nod-to-sir-mix-alot.mp3
     duration: 38
-  - title: '#500 Episode 500!'
-    published: '2026-10-14'
-    url: https://pythonbytes.fm/episodes/show/500/episode-500
-    audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/500/episode-500.mp3
-    duration: 68
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-22'
-  episode_count: 509
+  episode_count: 510
   average_duration: 33
   status: active
   community_rating: 4.7
@@ -7069,12 +7069,17 @@ podcasts:
   image: https://cdn-podcast.talkpython.fm/static/img/talk-python-3000.jpg
   author: Michael Kennedy
   description: The podcast for Python developers, data scientists, and AI builders
-  last_episode: '2026-12-17'
-  last_episode_title: '#573: Polars 2.0 and the Nanook Release'
-  last_episode_url: https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release
-  last_episode_audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/573/polars-2.0-and-the-nanook-release.mp3?v=2
-  last_episode_duration: 60
+  last_episode: '2026-12-22'
+  last_episode_title: '#574: AI Agents + Python vs. Black Hole Jets'
+  last_episode_url: https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets
+  last_episode_audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/574/ai-agents-python-vs.-black-hole-jets.mp3?v=2
+  last_episode_duration: 63
   episodes:
+  - title: '#574: AI Agents + Python vs. Black Hole Jets'
+    published: '2026-12-22'
+    url: https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets
+    audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/574/ai-agents-python-vs.-black-hole-jets.mp3?v=2
+    duration: 63
   - title: '#573: Polars 2.0 and the Nanook Release'
     published: '2026-12-17'
     url: https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release
@@ -7120,16 +7125,11 @@ podcasts:
     url: https://talkpython.fm/episodes/show/565/tachyon-python-3.15s-built-in-sampling-profiler
     audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/565/tachyon-python-3.15s-built-in-sampling-profiler.mp3
     duration: 88
-  - title: '#564: EVE Online Departs for Python 3'
-    published: '2026-09-22'
-    url: https://talkpython.fm/episodes/show/564/eve-online-departs-for-python-3
-    audio: https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/564/eve-online-departs-for-python-3.mp3
-    duration: 68
   frequency: weekly
-  frequency_days: 10
+  frequency_days: 8
   first_seen: '2026-11-09'
   updated_at: '2026-12-22'
-  episode_count: 572
+  episode_count: 573
   average_duration: 65
   status: active
   community_rating: 4.8

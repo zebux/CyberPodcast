@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T17:50:17.648229+00:00",
+  "generated_at": "2026-12-22T22:41:48.765158+00:00",
   "mode": "network",
-  "duration_seconds": 8.16,
+  "duration_seconds": 8.23,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/446688.mp3"
+          "url": "https://track.podcastics.com/7830/446818.mp3"
         }
       }
     },
@@ -1640,7 +1640,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/509/patch-some-things.mp3"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/510/glazing-dux.mp3"
         }
       }
     },
@@ -1663,7 +1663,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/573/polars-2.0-and-the-nanook-release.mp3?v=2"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/574/ai-agents-python-vs.-black-hole-jets.mp3?v=2"
         }
       }
     },

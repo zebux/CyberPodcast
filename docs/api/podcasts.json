@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:38:18.610792+00:00",
+  "generated_at": "2026-12-22T17:50:17.767855+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3116,11 +3116,25 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-22",
-      "last_episode_title": "Études informatiques : bulle qui dégonfle ou futur piège ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/tudes-informatiques--bulle-qui-dgonfle-ou-futur-pige-e3ulh90",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826400/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1a630bb7-09f5-9191-3b54-b3a77e1b95bd.mp3",
+      "last_episode_title": "Europe vs États-Unis : que cache le 32,5 % d'adoption IA ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Europe-vs-tats-Unis--que-cache-le-32-5--dadoption-IA-e3ulhcu",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa87739c1-0c25-d611-0ca8-3056fe83e7da.mp3",
       "last_episode_duration": 8,
       "episodes": [
+        {
+          "title": "Europe vs États-Unis : que cache le 32,5 % d'adoption IA ?",
+          "published": "2026-12-22",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Europe-vs-tats-Unis--que-cache-le-32-5--dadoption-IA-e3ulhcu",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa87739c1-0c25-d611-0ca8-3056fe83e7da.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Soft-DTW : pourquoi une copie déformée bat l'original",
+          "published": "2026-12-22",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Soft-DTW--pourquoi-une-copie-dforme-bat-loriginal-e3ulhb5",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826469/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Faa346da8-faa3-e05a-11f0-244609c77197.mp3",
+          "duration": 8
+        },
         {
           "title": "Études informatiques : bulle qui dégonfle ou futur piège ?",
           "published": "2026-12-22",
@@ -3176,27 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/MicronWolfspeed--600-M-pour-une-option-ou-un-sauvetage-e3ulgqq",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131825946/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F2f2b92ff-22ef-5b1f-8882-3e2869b90596.mp3",
           "duration": 8
-        },
-        {
-          "title": "Medicare WISeR : faut-il payer 25 % des dépenses évitées ?",
-          "published": "2026-12-21",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Medicare-WISeR--faut-il-payer-25--des-dpenses-vites-e3ulgos",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131825884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F42f39af9-587a-af1c-a3f6-8ce8941d66c6.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Corpus d'entraînement : 12,4 % de texte IA sans détecteur ?",
-          "published": "2026-12-21",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Corpus-dentranement--12-4--de-texte-IA-sans-dtecteur-e3ulgmc",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131825804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1c9e980c-7606-c9ae-18b0-dbb40bdeecf1.mp3",
-          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-22",
-      "episode_count": 1568,
+      "episode_count": 1570,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,
@@ -5845,7 +5845,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/polysecure-podcast/3577493",
       "amazon_music": "https://music.amazon.ca/podcasts/de3a7113-ee63-4f8e-9cd7-4f2ad8afcbdd/PolyScure-Podcast",
       "castbox": "https://castbox.fm/ch/4501800",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/3f/f1/283ff12a-8b1d-f1b1-c2e8-e5edb093574c/mza_8980461369952681688.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/c2/62/92c2625c-caac-a046-70cb-2c55ffd902ce/mza_4532122612900430579.jpg/600x600bb.jpg",
       "author": "Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)",
       "description": "Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.",
       "last_episode": "2026-12-15",
@@ -6443,12 +6443,26 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-21",
-      "last_episode_title": "Agentic AI Threats and Mitigations | Paper Breakdown #18 | OWASP AI Security | CyberPodcast",
-      "last_episode_url": "https://www.youtube.com/watch?v=vRaByS1T2s0",
+      "last_episode": "2026-12-22",
+      "last_episode_title": "OWASP Agentic AI Security Framework Breakdown",
+      "last_episode_url": "https://www.youtube.com/shorts/6EHwZX6AQA8",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "OWASP Agentic AI Security Framework Breakdown",
+          "published": "2026-12-22",
+          "url": "https://www.youtube.com/shorts/6EHwZX6AQA8",
+          "audio": null,
+          "duration": null
+        },
+        {
+          "title": "How Tor Rewired the Internet | Tor Network Attacks #30 | CyberPodcast",
+          "published": "2026-12-22",
+          "url": "https://www.youtube.com/watch?v=kuXaRtSB5dA",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "Agentic AI Threats and Mitigations | Paper Breakdown #18 | OWASP AI Security | CyberPodcast",
           "published": "2026-12-21",
@@ -6502,20 +6516,6 @@
           "title": "13 Years of Tor Attacks Explained | Paper Breakdown #25 | CyberPodcast",
           "published": "2026-12-17",
           "url": "https://www.youtube.com/watch?v=PTU1iz8zTHM",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "AI Security in Production: Red, Blue, and Purple Teams in Action",
-          "published": "2026-12-16",
-          "url": "https://www.youtube.com/shorts/R95UsUa_B8E",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "Why Internet Freedom Is Never Neutral | Tor Network Attacks #29 | CyberPodcast",
-          "published": "2026-12-15",
-          "url": "https://www.youtube.com/watch?v=kbUUseN1aB4",
           "audio": null,
           "duration": null
         }
@@ -8734,14 +8734,14 @@
       "last_episode_title": "Do IDEs Still Matter with Isaac Levin",
       "last_episode_url": "https://www.spreaker.com/episode/do-ides-still-matter-with-isaac-levin--77101342",
       "last_episode_audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77101342/dotnetrocks_2033_do_ides_still_matter.mp3",
-      "last_episode_duration": 68,
+      "last_episode_duration": 69,
       "episodes": [
         {
           "title": "Do IDEs Still Matter with Isaac Levin",
           "published": "2026-12-17",
           "url": "https://www.spreaker.com/episode/do-ides-still-matter-with-isaac-levin--77101342",
           "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77101342/dotnetrocks_2033_do_ides_still_matter.mp3",
-          "duration": 68
+          "duration": 69
         },
         {
           "title": "Azure Durable Tasks with Tamir Dresher",

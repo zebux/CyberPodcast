@@ -84,7 +84,7 @@ podcasts:
   frequency: irregular
   frequency_days: 338
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 11
   average_duration: 59
   status: slow
@@ -186,7 +186,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 97
   average_duration: 16
   status: slow
@@ -276,7 +276,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 8
   average_duration: 12
   status: archived
@@ -378,7 +378,7 @@ podcasts:
   frequency: monthly
   frequency_days: 22
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 142
   average_duration: 21
   status: slow
@@ -485,7 +485,7 @@ podcasts:
   frequency: weekly
   frequency_days: 5
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 230
   average_duration: 22
   status: active
@@ -557,7 +557,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 61
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 5
   average_duration: 43
   status: active
@@ -656,7 +656,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 16
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 275
   average_duration: 34
   status: active
@@ -756,7 +756,7 @@ podcasts:
   frequency: weekly
   frequency_days: 4
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 1125
   average_duration: 42
   status: active
@@ -861,7 +861,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 214
   average_duration: 38
   status: active
@@ -964,7 +964,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 550
   average_duration: 60
   status: active
@@ -1068,7 +1068,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 250
   average_duration: 59
   status: active
@@ -1169,7 +1169,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 682
   average_duration: 31
   status: active
@@ -1268,7 +1268,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 622
   average_duration: 32
   status: slow
@@ -1372,7 +1372,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 102
   average_duration: 22
   status: slow
@@ -1472,7 +1472,7 @@ podcasts:
   frequency: monthly
   frequency_days: 21
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 335
   average_duration: 35
   status: archived
@@ -1572,7 +1572,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 367
   average_duration: 42
   status: active
@@ -1679,7 +1679,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 250
   average_duration: 46
   status: active
@@ -1784,7 +1784,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 152
   average_duration: 38
   status: active
@@ -1891,7 +1891,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 77
   average_duration: 23
   status: archived
@@ -1996,7 +1996,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 300
   average_duration: 15
   status: archived
@@ -2101,7 +2101,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 151
   average_duration: 58
   status: slow
@@ -2142,8 +2142,8 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/late-night-linux-family-all-episodes/2161382
   amazon_music: null
   castbox: null
-  image: http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg
-  author: Late Night Linux
+  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/6c/20/55/6c20554a-9c56-08a1-9d10-efa7acb14d08/mza_6880318517519222684.jpg/600x600bb.jpg
+  author: The Late Night Linux Family
   description: Podcast britannique d'actualité Linux, open source et administration système.
   last_episode: '2026-12-21'
   last_episode_title: Late Night Linux – Episode 417
@@ -2204,8 +2204,8 @@ podcasts:
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
-  episode_count: 1077
+  updated_at: '2026-12-23'
+  episode_count: 417
   average_duration: null
   status: active
   community_rating: 4.6
@@ -2221,8 +2221,8 @@ podcasts:
   - Open Source
   - Administration système
   tags:
-  - News
-  - Tech News
+  - Linux
+  - Open Source
 - id: linux-unplugged
   name: Linux Unplugged
   category:
@@ -2306,7 +2306,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 698
   average_duration: 81
   status: active
@@ -2349,12 +2349,17 @@ podcasts:
   image: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/3/305e3275-6919-4ed2-9ca1-b21e0cf904b2/cover.jpg?v=1
   author: Noah J. Chelliah
   description: The community centered show where you are the content!
-  last_episode: '2026-12-16'
-  last_episode_title: 'Episode 519: Ask Noah Show 519'
-  last_episode_url: https://podcast.asknoahshow.com/519
-  last_episode_audio: https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/b704e651-7106-4691-913c-74289f44ca2c.mp3
-  last_episode_duration: 54
+  last_episode: '2026-12-23'
+  last_episode_title: Ask Noah Show 520
+  last_episode_url: https://podcast.asknoahshow.com/520
+  last_episode_audio: https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/9c0ae662-daf1-4151-a3ad-3ea803db9592.mp3
+  last_episode_duration: 56
   episodes:
+  - title: Ask Noah Show 520
+    published: '2026-12-23'
+    url: https://podcast.asknoahshow.com/520
+    audio: https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/9c0ae662-daf1-4151-a3ad-3ea803db9592.mp3
+    duration: 56
   - title: 'Episode 519: Ask Noah Show 519'
     published: '2026-12-16'
     url: https://podcast.asknoahshow.com/519
@@ -2400,16 +2405,11 @@ podcasts:
     url: https://podcast.asknoahshow.com/511
     audio: https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/6eb6a4f3-45fd-4eab-aea0-a6592647c737.mp3
     duration: 54
-  - title: Ask Noah Show 510
-    published: '2026-10-13'
-    url: https://podcast.asknoahshow.com/510
-    audio: https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/903173d8-dd8d-476c-ad03-2fbc3978642f.mp3
-    duration: 54
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
-  episode_count: 518
+  updated_at: '2026-12-23'
+  episode_count: 519
   average_duration: 54
   status: active
   community_rating: 4.6
@@ -2511,7 +2511,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 1570
   average_duration: 8
   status: active
@@ -2595,7 +2595,7 @@ podcasts:
   frequency: monthly
   frequency_days: 21
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 7
   average_duration: 36
   status: slow
@@ -2698,7 +2698,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 92
   average_duration: 11
   status: active
@@ -2801,7 +2801,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 10
   average_duration: 90
   status: slow
@@ -2898,7 +2898,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 63
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 77
   average_duration: 37
   status: active
@@ -2998,7 +2998,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 48
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 53
   average_duration: 35
   status: active
@@ -3076,10 +3076,10 @@ podcasts:
   frequency: irregular
   frequency_days: 222
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 5
   average_duration: 28
-  status: active
+  status: slow
   community_rating: null
   community_rating_count: null
   platform: Acast
@@ -3171,7 +3171,7 @@ podcasts:
   frequency: monthly
   frequency_days: 23
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 301
   average_duration: null
   status: active
@@ -3271,7 +3271,7 @@ podcasts:
   frequency: monthly
   frequency_days: 36
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 58
   average_duration: 53
   status: active
@@ -3369,7 +3369,7 @@ podcasts:
   frequency: weekly
   frequency_days: 9
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 51
   average_duration: 82
   status: slow
@@ -3466,7 +3466,7 @@ podcasts:
   frequency: monthly
   frequency_days: 23
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 23
   average_duration: 22
   status: active
@@ -3564,7 +3564,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 64
   average_duration: 25
   status: active
@@ -3664,7 +3664,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 87
   average_duration: 30
   status: active
@@ -3767,7 +3767,7 @@ podcasts:
   frequency: irregular
   frequency_days: 124
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 13
   average_duration: 37
   status: active
@@ -3873,7 +3873,7 @@ podcasts:
   frequency: monthly
   frequency_days: 22
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 123
   average_duration: 17
   status: archived
@@ -3972,7 +3972,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 20
   average_duration: 63
   status: slow
@@ -4064,7 +4064,7 @@ podcasts:
   frequency: monthly
   frequency_days: 30
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 9
   average_duration: 4
   status: slow
@@ -4163,7 +4163,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 140
   average_duration: 41
   status: active
@@ -4257,7 +4257,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 4
   average_duration: 27
   status: active
@@ -4358,7 +4358,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 51
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 16
   average_duration: 55
   status: active
@@ -4458,7 +4458,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 302
   average_duration: 23
   status: active
@@ -4556,7 +4556,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 26
   average_duration: 37
   status: slow
@@ -4659,7 +4659,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 885
   average_duration: 51
   status: active
@@ -4761,7 +4761,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 20
   average_duration: 32
   status: active
@@ -4869,7 +4869,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 831
   average_duration: 14
   status: active
@@ -4969,7 +4969,7 @@ podcasts:
   frequency: weekly
   frequency_days: 6
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 195
   average_duration: 36
   status: active
@@ -5032,7 +5032,7 @@ podcasts:
   frequency: null
   frequency_days: null
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 2
   average_duration: null
   status: archived
@@ -5130,7 +5130,7 @@ podcasts:
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-10'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 15
   average_duration: null
   status: active
@@ -5228,7 +5228,7 @@ podcasts:
   frequency: monthly
   frequency_days: 41
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 21
   average_duration: 12
   status: slow
@@ -5324,7 +5324,7 @@ podcasts:
   frequency: quarterly
   frequency_days: 100
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 15
   average_duration: 64
   status: archived
@@ -5436,7 +5436,7 @@ podcasts:
   frequency: null
   frequency_days: null
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 100
   average_duration: null
   status: archived
@@ -5531,7 +5531,7 @@ podcasts:
   frequency: monthly
   frequency_days: 44
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 60
   average_duration: 35
   status: slow
@@ -5603,7 +5603,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 5
   average_duration: 33
   status: archived
@@ -5697,7 +5697,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 7
   average_duration: 32
   status: archived
@@ -5788,7 +5788,7 @@ podcasts:
   frequency: bimonthly
   frequency_days: 71
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 8
   average_duration: 45
   status: archived
@@ -5888,7 +5888,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 771
   average_duration: 61
   status: active
@@ -5994,7 +5994,7 @@ podcasts:
   frequency: monthly
   frequency_days: 32
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 365
   average_duration: 71
   status: active
@@ -6091,7 +6091,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 18
   average_duration: 65
   status: slow
@@ -6197,7 +6197,7 @@ podcasts:
   frequency: weekly
   frequency_days: 3
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 569
   average_duration: 87
   status: active
@@ -6310,7 +6310,7 @@ podcasts:
   frequency: monthly
   frequency_days: 35
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 110
   average_duration: 86
   status: active
@@ -6419,7 +6419,7 @@ podcasts:
   frequency: weekly
   frequency_days: 5
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 1065
   average_duration: 69
   status: active
@@ -6522,7 +6522,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 242
   average_duration: 5
   status: archived
@@ -6623,7 +6623,7 @@ podcasts:
   frequency: weekly
   frequency_days: 5
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 104
   average_duration: 53
   status: active
@@ -6725,7 +6725,7 @@ podcasts:
   frequency: weekly
   frequency_days: 6
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 1025
   average_duration: 111
   status: active
@@ -6832,7 +6832,7 @@ podcasts:
   frequency: monthly
   frequency_days: 28
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 413
   average_duration: 63
   status: active
@@ -6933,7 +6933,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 2027
   average_duration: 57
   status: active
@@ -7031,7 +7031,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 510
   average_duration: 33
   status: active
@@ -7128,7 +7128,7 @@ podcasts:
   frequency: weekly
   frequency_days: 8
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 573
   average_duration: 65
   status: active
@@ -7225,7 +7225,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 324
   average_duration: 62
   status: active
@@ -7332,7 +7332,7 @@ podcasts:
   frequency: weekly
   frequency_days: 9
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 347
   average_duration: 66
   status: archived
@@ -7437,7 +7437,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 738
   average_duration: 69
   status: slow
@@ -7536,7 +7536,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 123
   average_duration: 58
   status: archived
@@ -7637,7 +7637,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 309
   average_duration: 53
   status: active
@@ -7735,7 +7735,7 @@ podcasts:
   frequency: weekly
   frequency_days: 10
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 82
   average_duration: 60
   status: active
@@ -7836,7 +7836,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 387
   average_duration: 48
   status: active
@@ -7938,7 +7938,7 @@ podcasts:
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 319
   average_duration: 71
   status: active
@@ -8036,7 +8036,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 807
   average_duration: 59
   status: active
@@ -8140,7 +8140,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 13
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 521
   average_duration: 54
   status: active
@@ -8241,7 +8241,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 296
   average_duration: 47
   status: archived
@@ -8351,7 +8351,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 543
   average_duration: 33
   status: active
@@ -8460,7 +8460,7 @@ podcasts:
   frequency: biweekly
   frequency_days: 14
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 236
   average_duration: 55
   status: active
@@ -8577,7 +8577,7 @@ podcasts:
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
-  updated_at: '2026-12-22'
+  updated_at: '2026-12-23'
   episode_count: 136
   average_duration: 70
   status: archived

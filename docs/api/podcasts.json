@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:42:47.921660+00:00",
+  "generated_at": "2026-12-23T16:58:57.967425+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -1017,12 +1017,19 @@
       "image": "https://www.arresteddevops.com/img/ado-podcast-logo.png",
       "author": "Matt Stratton",
       "description": "There's always DevOps in the Banana Stand",
-      "last_episode": "2026-12-09",
-      "last_episode_title": "All Things Observability and OpenTelemetry with Adriana Villela",
-      "last_episode_url": "https://www.arresteddevops.com/all-things-observability/",
-      "last_episode_audio": "https://media.blubrry.com/arresteddevops/content.blubrry.com/arresteddevops/arrested-devops-podcast-episode213.mp3",
-      "last_episode_duration": 30,
+      "last_episode": "2026-12-23",
+      "last_episode_title": "The October Incident with Ali Diamond",
+      "last_episode_url": "https://www.arresteddevops.com/the-october-incident/",
+      "last_episode_audio": "https://media.blubrry.com/arresteddevops/content.blubrry.com/arresteddevops/arrested-devops-podcast-episode214.mp3",
+      "last_episode_duration": 37,
       "episodes": [
+        {
+          "title": "The October Incident with Ali Diamond",
+          "published": "2026-12-23",
+          "url": "https://www.arresteddevops.com/the-october-incident/",
+          "audio": "https://media.blubrry.com/arresteddevops/content.blubrry.com/arresteddevops/arrested-devops-podcast-episode214.mp3",
+          "duration": 37
+        },
         {
           "title": "All Things Observability and OpenTelemetry with Adriana Villela",
           "published": "2026-12-09",
@@ -1085,21 +1092,14 @@
           "url": "https://www.arresteddevops.com/industrial-devops/",
           "audio": "https://media.blubrry.com/arresteddevops/content.blubrry.com/arresteddevops/arrested-devops-podcast-episode206.mp3",
           "duration": 42
-        },
-        {
-          "title": "How AI is changing the SDLC with Hannah Foxwell and Robert Werner",
-          "published": "2025-10-01",
-          "url": "https://www.arresteddevops.com/ai-sdlc/",
-          "audio": "https://media.blubrry.com/arresteddevops/content.blubrry.com/arresteddevops/arrested-devops-podcast-episode205.mp3",
-          "duration": 40
         }
       ],
       "frequency": "biweekly",
       "frequency_days": 14,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-23",
-      "episode_count": 214,
-      "average_duration": 38,
+      "episode_count": 215,
+      "average_duration": 37,
       "status": "active",
       "community_rating": 4.6,
       "community_rating_count": 68,
@@ -3116,11 +3116,46 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-23",
-      "last_episode_title": "QuantHealth et LATIFY : stopper un essai sur simulation ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/QuantHealth-et-LATIFY--stopper-un-essai-sur-simulation-e3umdhu",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F2461cecf-db9c-af6e-8ebb-ee7315a58030.mp3",
+      "last_episode_title": "Procès IA : un juge américain peut-il bloquer les labos ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Procs-IA--un-juge-amricain-peut-il-bloquer-les-labos-e3umduf",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855759/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F15ed2d0c-c4bb-07db-1aee-14af9164dab0.mp3",
       "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "Procès IA : un juge américain peut-il bloquer les labos ?",
+          "published": "2026-12-23",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Procs-IA--un-juge-amricain-peut-il-bloquer-les-labos-e3umduf",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855759/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F15ed2d0c-c4bb-07db-1aee-14af9164dab0.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Biznet Gio : qui restaure le cloud quand le cloud tombe ?",
+          "published": "2026-12-23",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Biznet-Gio--qui-restaure-le-cloud-quand-le-cloud-tombe-e3umds5",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fe007e6dc-c310-1b39-86bc-e1dc506e969c.mp3",
+          "duration": 7
+        },
+        {
+          "title": "LLM et cerveau : quand le rythme explique l'alignement EEG",
+          "published": "2026-12-23",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM-et-cerveau--quand-le-rythme-explique-lalignement-EEG-e3umdq2",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fb5752113-e5cc-ef8d-d4c0-cffa26f8000d.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Scribe IA : pourquoi le téléphone gagne et le chat stagne",
+          "published": "2026-12-23",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Scribe-IA--pourquoi-le-tlphone-gagne-et-le-chat-stagne-e3umdnr",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855547/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fe7aa0e46-f272-9829-2e6b-0fc903d6376b.mp3",
+          "duration": 7
+        },
+        {
+          "title": "IA médicale : quelle population valide vraiment un essai ?",
+          "published": "2026-12-23",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-mdicale--quelle-population-valide-vraiment-un-essai-e3umdkm",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855446/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F28e310b4-2f55-3a44-2d8d-8435c1c64ce7.mp3",
+          "duration": 8
+        },
         {
           "title": "QuantHealth et LATIFY : stopper un essai sur simulation ?",
           "published": "2026-12-23",
@@ -3155,49 +3190,14 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Soft-DTW--pourquoi-une-copie-dforme-bat-loriginal-e3ulhb5",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826469/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Faa346da8-faa3-e05a-11f0-244609c77197.mp3",
           "duration": 8
-        },
-        {
-          "title": "Études informatiques : bulle qui dégonfle ou futur piège ?",
-          "published": "2026-12-22",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/tudes-informatiques--bulle-qui-dgonfle-ou-futur-pige-e3ulh90",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826400/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F1a630bb7-09f5-9191-3b54-b3a77e1b95bd.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Tracteur autonome : réduire sa flotte grâce au logiciel ?",
-          "published": "2026-12-22",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Tracteur-autonome--rduire-sa-flotte-grce-au-logiciel-e3ulh6o",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826328/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F054f0262-3e61-97ce-023d-c0e0c6306456.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Rattle d’Anthropic : que garantit un backend vérifié ?",
-          "published": "2026-12-22",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Rattle-dAnthropic--que-garantit-un-backend-vrifi-e3ulh4m",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826262/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F3e3e90aa-2b08-5423-c0d8-5b9ad8db31a1.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Ératosthène : la Terre mesurée avec une ombre",
-          "published": "2026-12-22",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/ratosthne--la-Terre-mesure-avec-une-ombre-e3qbitt",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127306109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F55521ff5-b95b-dcd9-b55d-4a289448a9d8.mp3",
-          "duration": 16
-        },
-        {
-          "title": "Pièces détachées : pourquoi l'industrie oublie de réparer",
-          "published": "2026-12-21",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Pices-dtaches--pourquoi-lindustrie-oublie-de-rparer-e3ulh27",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F98aff8c0-ad0f-0100-a042-d7bca0e8d702.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-23",
-      "episode_count": 1573,
-      "average_duration": 8,
+      "episode_count": 1578,
+      "average_duration": 7,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -4843,7 +4843,7 @@
       "rss": "https://www.larobenumerique.com/podcast?format=rss",
       "youtube": null,
       "spotify": "https://open.spotify.com/show/5tqzDrgPUwfIW5FvBEq17s?si=08a6f1c7fc8d46e5",
-      "apple_podcast": "https://podcasts.apple.com/fr/podcast/la-robe-num%C3%A9rique/id1549703033?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/fr/podcast/la-robe-num%C3%A9rique/id1549703033",
       "linkedin": null,
       "deezer": "https://www.deezer.com/fr/show/2264002",
       "pocket_casts": null,
@@ -4934,7 +4934,7 @@
       "frequency_days": 22,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-23",
-      "episode_count": 123,
+      "episode_count": 20,
       "average_duration": 17,
       "status": "archived",
       "community_rating": 5.0,
@@ -6443,12 +6443,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-22",
+      "last_episode": "2026-12-23",
       "last_episode_title": "OWASP Agentic AI Security Framework Breakdown",
-      "last_episode_url": "https://www.youtube.com/shorts/6EHwZX6AQA8",
+      "last_episode_url": "https://www.youtube.com/shorts/x8Vv_lRKX-8",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "OWASP Agentic AI Security Framework Breakdown",
+          "published": "2026-12-23",
+          "url": "https://www.youtube.com/shorts/x8Vv_lRKX-8",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "OWASP Agentic AI Security Framework Breakdown",
           "published": "2026-12-22",
@@ -6509,13 +6516,6 @@
           "title": "OWASP AI Security: Why Traditional Cybersecurity Fails Against Generative AI",
           "published": "2026-12-17",
           "url": "https://www.youtube.com/shorts/-xWiUHOWOa8",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "13 Years of Tor Attacks Explained | Paper Breakdown #25 | CyberPodcast",
-          "published": "2026-12-17",
-          "url": "https://www.youtube.com/watch?v=PTU1iz8zTHM",
           "audio": null,
           "duration": null
         }
@@ -7486,7 +7486,7 @@
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-23",
-      "episode_count": 771,
+      "episode_count": 772,
       "average_duration": 61,
       "status": "active",
       "community_rating": 4.8,
@@ -8076,12 +8076,19 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/5197fe5a-42f7-11f0-affd-87d9985a1760/image/c86a54acd72683732c4773e25bf0ae14.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "author": "Wes Bos",
       "description": "Tasty treats for web developers and AI engineers.",
-      "last_episode": "2026-12-21",
-      "last_episode_title": "1065: GPT 6.3 Astra should not be trusted",
-      "last_episode_url": "https://syntax.fm/1065",
-      "last_episode_audio": "https://traffic.megaphone.fm/FSI6996024530.mp3",
-      "last_episode_duration": 84,
+      "last_episode": "2026-12-23",
+      "last_episode_title": "1066: What Happened to Deno? Ryan Dahl Explains",
+      "last_episode_url": "https://syntax.fm/1066",
+      "last_episode_audio": "https://traffic.megaphone.fm/FSI8234186605.mp3",
+      "last_episode_duration": 48,
       "episodes": [
+        {
+          "title": "1066: What Happened to Deno? Ryan Dahl Explains",
+          "published": "2026-12-23",
+          "url": "https://syntax.fm/1066",
+          "audio": "https://traffic.megaphone.fm/FSI8234186605.mp3",
+          "duration": 48
+        },
         {
           "title": "1065: GPT 6.3 Astra should not be trusted",
           "published": "2026-12-21",
@@ -8144,21 +8151,14 @@
           "url": "https://syntax.fm/1057",
           "audio": "https://traffic.megaphone.fm/FSI9155658158.mp3",
           "duration": 72
-        },
-        {
-          "title": "1056: Convince us that Effect.ts is good",
-          "published": "2026-11-18",
-          "url": "https://syntax.fm/1056",
-          "audio": "https://traffic.megaphone.fm/FSI7047632099.mp3",
-          "duration": 51
         }
       ],
-      "frequency": "weekly",
-      "frequency_days": 5,
+      "frequency": "daily",
+      "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-23",
-      "episode_count": 1065,
-      "average_duration": 69,
+      "episode_count": 1066,
+      "average_duration": 62,
       "status": "active",
       "community_rating": 4.5,
       "community_rating_count": 72,
@@ -10003,7 +10003,7 @@
       ],
       "website": "https://www.latent.space/",
       "rss": "https://api.substack.com/feed/podcast/1084089.rss",
-      "youtube": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
+      "youtube": "https://www.youtube.com/watch?v=Jb9useQG_TE",
       "spotify": "https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350",
       "linkedin": null,

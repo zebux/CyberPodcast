@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:02:53.252525+00:00",
+  "generated_at": "2026-12-23T09:42:47.921660+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -884,12 +884,19 @@
       "image": "https://storage.buzzsprout.com/o7ob0wr1sj5uz1ituy46uejhxrzw?.jpg",
       "author": "Massive Studios",
       "description": "The Enterprise AI Show explores the AI journey for Enterprise companies around the world. [formerly The Cloudcast] As the AI revolution moves from experimentation to execution, The Enterprise AI Show…",
-      "last_episode": "2026-12-20",
-      "last_episode_title": "2026 AI News Year in Review",
+      "last_episode": "2026-12-23",
+      "last_episode_title": "2027 AI Predictions",
       "last_episode_url": null,
-      "last_episode_audio": "https://www.buzzsprout.com/3195/episodes/20300951-2026-ai-news-year-in-review.mp3",
-      "last_episode_duration": 70,
+      "last_episode_audio": "https://www.buzzsprout.com/3195/episodes/20315789-2027-ai-predictions.mp3",
+      "last_episode_duration": 40,
       "episodes": [
+        {
+          "title": "2027 AI Predictions",
+          "published": "2026-12-23",
+          "url": null,
+          "audio": "https://www.buzzsprout.com/3195/episodes/20315789-2027-ai-predictions.mp3",
+          "duration": 40
+        },
         {
           "title": "2026 AI News Year in Review",
           "published": "2026-12-20",
@@ -952,21 +959,14 @@
           "url": null,
           "audio": "https://www.buzzsprout.com/3195/episodes/20162653-after-the-anthropic-ipo-doing-the-math-on-ai-s-growth-bet.mp3",
           "duration": 32
-        },
-        {
-          "title": "Build the Machine That Builds the Machine with Adam Jacob",
-          "published": "2026-11-18",
-          "url": null,
-          "audio": "https://www.buzzsprout.com/3195/episodes/20124283-build-the-machine-that-builds-the-machine-with-adam-jacob.mp3",
-          "duration": 50
         }
       ],
       "frequency": "weekly",
-      "frequency_days": 4,
+      "frequency_days": 3,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-23",
-      "episode_count": 1125,
-      "average_duration": 42,
+      "episode_count": 1126,
+      "average_duration": 41,
       "status": "active",
       "community_rating": 4.6,
       "community_rating_count": 151,
@@ -2721,8 +2721,8 @@
       "podcast_addict": "https://podcastaddict.com/podcast/late-night-linux-family-all-episodes/2161382",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/6c/20/55/6c20554a-9c56-08a1-9d10-efa7acb14d08/mza_6880318517519222684.jpg/600x600bb.jpg",
-      "author": "The Late Night Linux Family",
+      "image": "http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg",
+      "author": "Late Night Linux",
       "description": "Podcast britannique d'actualité Linux, open source et administration système.",
       "last_episode": "2026-12-21",
       "last_episode_title": "Late Night Linux – Episode 417",
@@ -2805,7 +2805,7 @@
       "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-23",
-      "episode_count": 417,
+      "episode_count": 1077,
       "average_duration": null,
       "status": "active",
       "community_rating": 4.6,
@@ -2823,8 +2823,8 @@
         "Administration système"
       ],
       "tags": [
-        "Linux",
-        "Open Source"
+        "News",
+        "Tech News"
       ]
     },
     {
@@ -3115,12 +3115,33 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-22",
-      "last_episode_title": "Europe vs États-Unis : que cache le 32,5 % d'adoption IA ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Europe-vs-tats-Unis--que-cache-le-32-5--dadoption-IA-e3ulhcu",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa87739c1-0c25-d611-0ca8-3056fe83e7da.mp3",
-      "last_episode_duration": 8,
+      "last_episode": "2026-12-23",
+      "last_episode_title": "QuantHealth et LATIFY : stopper un essai sur simulation ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/QuantHealth-et-LATIFY--stopper-un-essai-sur-simulation-e3umdhu",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F2461cecf-db9c-af6e-8ebb-ee7315a58030.mp3",
+      "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "QuantHealth et LATIFY : stopper un essai sur simulation ?",
+          "published": "2026-12-23",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/QuantHealth-et-LATIFY--stopper-un-essai-sur-simulation-e3umdhu",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F2461cecf-db9c-af6e-8ebb-ee7315a58030.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Agents négociateurs : servir son client, ruiner l’accord ?",
+          "published": "2026-12-23",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-ngociateurs--servir-son-client--ruiner-laccord-e3umdf8",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F6e6b3765-ab30-a187-0860-2ad5be53de4e.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Forssmann, le cœur au bout d'un tube",
+          "published": "2026-12-23",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Forssmann--le-cur-au-bout-dun-tube-e3qbjf5",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127306661/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fd85d8277-0312-168e-1aae-b0f986803be9.mp3",
+          "duration": 16
+        },
         {
           "title": "Europe vs États-Unis : que cache le 32,5 % d'adoption IA ?",
           "published": "2026-12-22",
@@ -3169,34 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Pices-dtaches--pourquoi-lindustrie-oublie-de-rparer-e3ulh27",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F98aff8c0-ad0f-0100-a042-d7bca0e8d702.mp3",
           "duration": 7
-        },
-        {
-          "title": "Google Cloud et Thales : qui peut bloquer une mise à jour ?",
-          "published": "2026-12-21",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Google-Cloud-et-Thales--qui-peut-bloquer-une-mise--jour-e3ulgv3",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826083/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Faa256cb5-ab25-4455-c9ae-4211ebcdf994.mp3",
-          "duration": 7
-        },
-        {
-          "title": "NPR : faut-il négocier l'IA qui évalue les salariés ?",
-          "published": "2026-12-21",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/NPR--faut-il-ngocier-lIA-qui-value-les-salaris-e3ulgsu",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826014/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fb0b94c07-f9ab-6ca0-693a-7074cfd5f9d0.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Micron–Wolfspeed : 600 M$ pour une option ou un sauvetage ?",
-          "published": "2026-12-21",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/MicronWolfspeed--600-M-pour-une-option-ou-un-sauvetage-e3ulgqq",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131825946/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F2f2b92ff-22ef-5b1f-8882-3e2869b90596.mp3",
-          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-23",
-      "episode_count": 1570,
+      "episode_count": 1573,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,
@@ -7405,12 +7405,19 @@
       "image": "https://static.audiomeans.fr/img/podcast/b0f6c0ee-41d3-4406-9d0c-7ef45174c4b8.jpg",
       "author": "Bruno Soulez | Orso Media",
       "description": "If This Then Dev, c'est le podcast D.E.V : Différent, Extraordinaire et Visionnaire. Un podcast qui veut résoudre le problème avant de passer au dev. Chaque semaine Bruno Soulez reçoit un expert pour…",
-      "last_episode": "2026-12-09",
-      "last_episode_title": "#388.src - Bilan Devoxx: Du Code aux Agents : Ce que Devoxx nous dit du futur avec Arnaud Héritier",
+      "last_episode": "2026-12-23",
+      "last_episode_title": "#REDIFF 344.src - Pas de cloud sans casserole, bricoler pour 35 000 utilisateurs - Julien Briault",
       "last_episode_url": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/388-19d409e54a3c",
-      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/1b1d24ba-a0ee-46b7-8ba2-19d409e54a3c.mp3?_=1796734829",
-      "last_episode_duration": 60,
+      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/8e9032b3-d9c5-48b7-b3de-ff31be446542.mp3?_=1797954249",
+      "last_episode_duration": 58,
       "episodes": [
+        {
+          "title": "#REDIFF 344.src - Pas de cloud sans casserole, bricoler pour 35 000 utilisateurs - Julien Briault",
+          "published": "2026-12-23",
+          "url": null,
+          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/8e9032b3-d9c5-48b7-b3de-ff31be446542.mp3?_=1797954249",
+          "duration": 58
+        },
         {
           "title": "#388.src - Bilan Devoxx: Du Code aux Agents : Ce que Devoxx nous dit du futur avec Arnaud Héritier",
           "published": "2026-12-09",
@@ -7473,13 +7480,6 @@
           "url": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/380-5e58e53171c0",
           "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/6755f068-6c42-487b-bc07-5e58e53171c0.mp3?_=1791892908",
           "duration": 56
-        },
-        {
-          "title": "#379.src - Productivité sans IA: Le mythe de la productivité avec Bastien Albertus",
-          "published": "2026-10-07",
-          "url": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/379-2117b12ab830",
-          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/a66ae0ae-9d90-450d-b3d6-2117b12ab830.mp3?_=1791288070",
-          "duration": 78
         }
       ],
       "frequency": "weekly",
@@ -7786,7 +7786,7 @@
       ],
       "website": "https://techcafe.fr",
       "rss": "https://feeds.audiomeans.fr/feed/d6ddb849-3100-43b2-91a5-93f54fe4c4b5.xml",
-      "youtube": "https://www.youtube.com/watch?v=5oKbqMe7PeY",
+      "youtube": "https://youtu.be/OG77vUwa6Ts",
       "spotify": "https://open.spotify.com/show/1MidB71rbYIRDIrcej073j",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/tech-caf%C3%A9-tech-ia/id916491698?uo=4",
       "linkedin": null,
@@ -7798,12 +7798,19 @@
       "image": "https://static.audiomeans.fr/img/podcast/6babef68-0aa0-4a2a-879a-97ff3bd55131.jpg",
       "author": "Guillaume Vendé",
       "description": "Tech Café : votre veille sur les nouvelles technologies chaque semaine",
-      "last_episode": "2026-12-19",
-      "last_episode_title": "Microfilms et IA de la semaine",
-      "last_episode_url": "https://techcafe.fr/microfilms-et-ia-de-la-semaine/",
-      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/b9ae4596-8826-4dc9-8f19-6e283151659f.mp3?_=1797523858",
-      "last_episode_duration": 80,
+      "last_episode": "2026-12-23",
+      "last_episode_title": "Ton clavier te trahit",
+      "last_episode_url": "https://techcafe.fr/ton-clavier-te-trahit/",
+      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/d85befaf-5215-4ea4-85d7-f3b322735087.mp3?_=1797949676",
+      "last_episode_duration": 64,
       "episodes": [
+        {
+          "title": "Ton clavier te trahit",
+          "published": "2026-12-23",
+          "url": "https://techcafe.fr/ton-clavier-te-trahit/",
+          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/d85befaf-5215-4ea4-85d7-f3b322735087.mp3?_=1797949676",
+          "duration": 64
+        },
         {
           "title": "Microfilms et IA de la semaine",
           "published": "2026-12-19",
@@ -7866,21 +7873,14 @@
           "url": "https://techcafe.fr/lia-etale-sa-science/",
           "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/95213e79-3ffa-45e6-8b29-2afeea0572f9.mp3?_=1795177971",
           "duration": 85
-        },
-        {
-          "title": "Nvidia sans Jensen Huang",
-          "published": "2026-11-18",
-          "url": "https://techcafe.fr/nvidia-sans-jensen-huang/",
-          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/442c1310-80af-4583-9c16-83cf1c15f192.mp3?_=1794956895",
-          "duration": 85
         }
       ],
       "frequency": "weekly",
-      "frequency_days": 3,
+      "frequency_days": 4,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-23",
-      "episode_count": 569,
-      "average_duration": 87,
+      "episode_count": 570,
+      "average_duration": 86,
       "status": "active",
       "community_rating": 4.6,
       "community_rating_count": 14,

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T02:06:48.012772+00:00",
+  "generated_at": "2026-12-24T09:06:50.182423+00:00",
   "mode": "network",
-  "duration_seconds": 9.99,
+  "duration_seconds": 9.5,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/446818.mp3"
+          "url": "https://track.podcastics.com/7830/446957.mp3"
         }
       }
     },
@@ -1617,7 +1617,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77101342/dotnetrocks_2033_do_ides_still_matter.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77229584/dotnetrocks_2034_energy_geek_out_2026.mp3"
         }
       }
     },

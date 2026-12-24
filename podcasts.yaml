@@ -4810,12 +4810,17 @@ podcasts:
   image: https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png
   author: Marc Frédéric GOMEZ
   description: Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.
-  last_episode: '2026-12-22'
-  last_episode_title: Ep.825 - Samba, Ubuntu - Flash info du mardi 22 décembre 2026
-  last_episode_url: https://www.radiocsirt.org/podcast/ep-825-samba-ubuntu-flash-info-du-mardi-22-decembre-2026/
-  last_episode_audio: https://track.podcastics.com/7830/446818.mp3
-  last_episode_duration: 18
+  last_episode: '2026-12-23'
+  last_episode_title: Ep.826 - Apple iOS, ServiceNow, Evidian - Flash info du mercredi 23 décembre 2026
+  last_episode_url: https://www.radiocsirt.org/podcast/ep-826-apple-ios-servicenow-evidian-flash-info-du-mercredi-23-decembre-2026/
+  last_episode_audio: https://track.podcastics.com/7830/446957.mp3
+  last_episode_duration: 11
   episodes:
+  - title: Ep.826 - Apple iOS, ServiceNow, Evidian - Flash info du mercredi 23 décembre 2026
+    published: '2026-12-23'
+    url: https://www.radiocsirt.org/podcast/ep-826-apple-ios-servicenow-evidian-flash-info-du-mercredi-23-decembre-2026/
+    audio: https://track.podcastics.com/7830/446957.mp3
+    duration: 11
   - title: Ep.825 - Samba, Ubuntu - Flash info du mardi 22 décembre 2026
     published: '2026-12-22'
     url: https://www.radiocsirt.org/podcast/ep-825-samba-ubuntu-flash-info-du-mardi-22-decembre-2026/
@@ -4861,16 +4866,11 @@ podcasts:
     url: https://www.radiocsirt.org/podcast/ep-817-exchange-azure-api-management-flash-info-du-mardi-8-decembre-2026/
     audio: https://track.podcastics.com/7830/443212.mp3
     duration: 13
-  - title: Ep.816 - Acronis Backup, Juniper Session Smart, XWiki - Flash info du vendredi 4 décembre 2026
-    published: '2026-12-04'
-    url: https://www.radiocsirt.org/podcast/ep-816-acronis-backup-juniper-session-smart-xwiki-flash-info-du-4-decembre-2026/
-    audio: https://track.podcastics.com/7830/442837.mp3
-    duration: 12
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2026-12-24'
-  episode_count: 831
+  episode_count: 832
   average_duration: 14
   status: active
   community_rating: 4.9
@@ -6874,12 +6874,17 @@ podcasts:
   image: https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d609b60f7cc16bfd0e6416ce8d5596ec.jpg
   author: Carl Franklin
   description: .NET Rocks! is an Internet Audio Talk Show for Microsoft .NET Developers.
-  last_episode: '2026-12-17'
-  last_episode_title: Do IDEs Still Matter with Isaac Levin
-  last_episode_url: https://www.spreaker.com/episode/do-ides-still-matter-with-isaac-levin--77101342
-  last_episode_audio: https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77101342/dotnetrocks_2033_do_ides_still_matter.mp3
-  last_episode_duration: 69
+  last_episode: '2026-12-24'
+  last_episode_title: Energy Geek Out 2026
+  last_episode_url: https://www.spreaker.com/episode/energy-geek-out-2026--77229584
+  last_episode_audio: https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77229584/dotnetrocks_2034_energy_geek_out_2026.mp3
+  last_episode_duration: 110
   episodes:
+  - title: Energy Geek Out 2026
+    published: '2026-12-24'
+    url: https://www.spreaker.com/episode/energy-geek-out-2026--77229584
+    audio: https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77229584/dotnetrocks_2034_energy_geek_out_2026.mp3
+    duration: 110
   - title: Do IDEs Still Matter with Isaac Levin
     published: '2026-12-17'
     url: https://www.spreaker.com/episode/do-ides-still-matter-with-isaac-levin--77101342
@@ -6925,16 +6930,11 @@ podcasts:
     url: https://www.spreaker.com/episode/xaml-io-with-giovanni-albani--75704062
     audio: https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75704062/dotnetrocks_2025_xaml_io.mp3
     duration: 57
-  - title: AI in Live Broadcast with Tim Huckaby
-    published: '2026-10-15'
-    url: https://www.spreaker.com/episode/ai-in-live-broadcast-with-tim-huckaby--75613699
-    audio: https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75613699/dotnetrocks_2024_ai_in_live_broadcast.mp3
-    duration: 67
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-24'
-  episode_count: 2027
+  episode_count: 2028
   average_duration: 57
   status: active
   community_rating: 4.6

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:06:50.291298+00:00",
+  "generated_at": "2026-12-24T16:43:41.792733+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3115,12 +3115,40 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-23",
-      "last_episode_title": "Procès IA : un juge américain peut-il bloquer les labos ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Procs-IA--un-juge-amricain-peut-il-bloquer-les-labos-e3umduf",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855759/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F15ed2d0c-c4bb-07db-1aee-14af9164dab0.mp3",
+      "last_episode": "2026-12-24",
+      "last_episode_title": "Apple–NeXT : acheter le socle, pas la migration",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AppleNeXT--acheter-le-socle--pas-la-migration-e3unr5b",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131902059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F27e04540-abab-b577-a790-b69e59f491d7.mp3",
       "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "Apple–NeXT : acheter le socle, pas la migration",
+          "published": "2026-12-24",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AppleNeXT--acheter-le-socle--pas-la-migration-e3unr5b",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131902059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F27e04540-abab-b577-a790-b69e59f491d7.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Fed de New York : que valent 3 points de peur sur l'emploi ?",
+          "published": "2026-12-24",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Fed-de-New-York--que-valent-3-points-de-peur-sur-lemploi-e3unr2e",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131901966/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F9135ce48-af2c-862d-dfb1-1fd799505822.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Mistral 5 : la clause à 1 milliard des poids ouverts",
+          "published": "2026-12-24",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mistral-5--la-clause--1-milliard-des-poids-ouverts-e3ume0l",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fe659a34d-ec97-a1fc-a499-db64521c6a5c.mp3",
+          "duration": 7
+        },
+        {
+          "title": "La rédac de Claudine : Quand l'IA réveille l'an 2000",
+          "published": "2026-12-24",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/La-rdac-de-Claudine--Quand-lIA-rveille-lan-2000-e3q5jfj",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127110067/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Ff8259bec-37da-9f39-df80-fa5df265f95d.mp3",
+          "duration": 37
+        },
         {
           "title": "Procès IA : un juge américain peut-il bloquer les labos ?",
           "published": "2026-12-23",
@@ -3162,41 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/QuantHealth-et-LATIFY--stopper-un-essai-sur-simulation-e3umdhu",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F2461cecf-db9c-af6e-8ebb-ee7315a58030.mp3",
           "duration": 7
-        },
-        {
-          "title": "Agents négociateurs : servir son client, ruiner l’accord ?",
-          "published": "2026-12-23",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-ngociateurs--servir-son-client--ruiner-laccord-e3umdf8",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F6e6b3765-ab30-a187-0860-2ad5be53de4e.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Forssmann, le cœur au bout d'un tube",
-          "published": "2026-12-23",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Forssmann--le-cur-au-bout-dun-tube-e3qbjf5",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127306661/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fd85d8277-0312-168e-1aae-b0f986803be9.mp3",
-          "duration": 16
-        },
-        {
-          "title": "Europe vs États-Unis : que cache le 32,5 % d'adoption IA ?",
-          "published": "2026-12-22",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Europe-vs-tats-Unis--que-cache-le-32-5--dadoption-IA-e3ulhcu",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa87739c1-0c25-d611-0ca8-3056fe83e7da.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Soft-DTW : pourquoi une copie déformée bat l'original",
-          "published": "2026-12-22",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Soft-DTW--pourquoi-une-copie-dforme-bat-loriginal-e3ulhb5",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131826469/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Faa346da8-faa3-e05a-11f0-244609c77197.mp3",
-          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-24",
-      "episode_count": 1578,
+      "episode_count": 1582,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -6443,12 +6443,26 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-23",
-      "last_episode_title": "OWASP Agentic AI Security Framework Breakdown",
-      "last_episode_url": "https://www.youtube.com/shorts/x8Vv_lRKX-8",
+      "last_episode": "2026-12-24",
+      "last_episode_title": "Tor: The Second-Generation Onion Router Explained | Paper Breakdown #26 | CyberPodcast",
+      "last_episode_url": "https://www.youtube.com/watch?v=zVA701FAbqA",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "Tor: The Second-Generation Onion Router Explained | Paper Breakdown #26 | CyberPodcast",
+          "published": "2026-12-24",
+          "url": "https://www.youtube.com/watch?v=zVA701FAbqA",
+          "audio": null,
+          "duration": null
+        },
+        {
+          "title": "OWASP Agentic AI Security Framework Breakdown",
+          "published": "2026-12-24",
+          "url": "https://www.youtube.com/shorts/vcgZe0vHI4k",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "OWASP Agentic AI Security Framework Breakdown",
           "published": "2026-12-23",
@@ -6502,20 +6516,6 @@
           "title": "Sleeper Vulnerabilities in AI: OWASP Framework Insights",
           "published": "2026-12-18",
           "url": "https://www.youtube.com/shorts/FEhrMdBocE8",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "OWASP Agentic AI Threat Modeling | Podcast #17 | OWASP AI Security | CyberPodcast",
-          "published": "2026-12-18",
-          "url": "https://www.youtube.com/watch?v=zAxB8fHfZEE",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "OWASP AI Security: Why Traditional Cybersecurity Fails Against Generative AI",
-          "published": "2026-12-17",
-          "url": "https://www.youtube.com/shorts/-xWiUHOWOa8",
           "audio": null,
           "duration": null
         }
@@ -8336,12 +8336,19 @@
       "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png",
       "author": "Software Engineering Daily",
       "description": "Technical interviews about software topics.",
-      "last_episode": "2026-12-22",
-      "last_episode_title": "Leading Engineering Teams Through AI Adoption",
-      "last_episode_url": "https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/",
-      "last_episode_audio": "https://media.transistor.fm/01857584/c2045269.mp3",
-      "last_episode_duration": 52,
+      "last_episode": "2026-12-24",
+      "last_episode_title": "Physics Systems in Games",
+      "last_episode_url": "https://softwareengineeringdaily.com/podcasts/physics-systems-in-games/",
+      "last_episode_audio": "https://media.transistor.fm/6bdea236/75c086a1.mp3",
+      "last_episode_duration": 53,
       "episodes": [
+        {
+          "title": "Physics Systems in Games",
+          "published": "2026-12-24",
+          "url": "https://softwareengineeringdaily.com/podcasts/physics-systems-in-games/",
+          "audio": "https://media.transistor.fm/6bdea236/75c086a1.mp3",
+          "duration": 53
+        },
         {
           "title": "Leading Engineering Teams Through AI Adoption",
           "published": "2026-12-22",
@@ -8404,17 +8411,10 @@
           "url": "https://softwareengineeringdaily.com/podcasts/steve-yegge-on-building-software-factories/",
           "audio": "https://media.transistor.fm/b159157f/bd5804ae.mp3",
           "duration": 60
-        },
-        {
-          "title": "The Rise of the Software Factories",
-          "published": "2026-11-19",
-          "url": "https://softwareengineeringdaily.com/podcasts/the-rise-of-the-software-factories/",
-          "audio": "https://media.transistor.fm/81856baa/00172ed9.mp3",
-          "duration": 36
         }
       ],
-      "frequency": "weekly",
-      "frequency_days": 5,
+      "frequency": "daily",
+      "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-24",
       "episode_count": 104,

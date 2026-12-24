@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:43:41.792733+00:00",
+  "generated_at": "2026-12-24T21:48:07.980810+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -2724,12 +2724,19 @@
       "image": "http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg",
       "author": "Late Night Linux",
       "description": "Podcast britannique d'actualité Linux, open source et administration système.",
-      "last_episode": "2026-12-21",
-      "last_episode_title": "Late Night Linux – Episode 417",
-      "last_episode_url": "https://latenightlinux.com/late-night-linux-episode-417/",
+      "last_episode": "2026-12-24",
+      "last_episode_title": "2.5 Admins 331: Short Three",
+      "last_episode_url": "https://latenightlinux.com/2-5-admins-331-short-three/",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "2.5 Admins 331: Short Three",
+          "published": "2026-12-24",
+          "url": "https://latenightlinux.com/2-5-admins-331-short-three/",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "Late Night Linux – Episode 417",
           "published": "2026-12-21",
@@ -2792,20 +2799,13 @@
           "url": "https://latenightlinux.com/late-night-linux-episode-415/",
           "audio": null,
           "duration": null
-        },
-        {
-          "title": "Linux After Dark – Episode 136",
-          "published": "2026-12-04",
-          "url": "https://latenightlinux.com/linux-after-dark-episode-136/",
-          "audio": null,
-          "duration": null
         }
       ],
       "frequency": "daily",
       "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-24",
-      "episode_count": 1077,
+      "episode_count": 1078,
       "average_duration": null,
       "status": "active",
       "community_rating": 4.6,
@@ -5848,12 +5848,40 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/c2/62/92c2625c-caac-a046-70cb-2c55ffd902ce/mza_4532122612900430579.jpg/600x600bb.jpg",
       "author": "Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)",
       "description": "Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.",
-      "last_episode": "2026-12-15",
-      "last_episode_title": "Teknik - Série l'IA dans les CtF - BlackAlps",
-      "last_episode_url": "https://polysecure.ca/posts/episode-0x886.html",
-      "last_episode_audio": "https://polysecure.ca/episodes/PolySecure-0x376.m4a",
-      "last_episode_duration": 28,
+      "last_episode": "2026-12-23",
+      "last_episode_title": "Curieux - No panic! Saine préparation!",
+      "last_episode_url": "https://polysecure.ca/posts/episode-0x890.html",
+      "last_episode_audio": "https://polysecure.ca/episodes/PolySecure-0x37A.m4a",
+      "last_episode_duration": 13,
       "episodes": [
+        {
+          "title": "Curieux - No panic! Saine préparation!",
+          "published": "2026-12-23",
+          "url": "https://polysecure.ca/posts/episode-0x890.html",
+          "audio": "https://polysecure.ca/episodes/PolySecure-0x37A.m4a",
+          "duration": 13
+        },
+        {
+          "title": "Teknik - Quantique de Noël",
+          "published": "2026-12-22",
+          "url": "https://polysecure.ca/posts/episode-0x889.html",
+          "audio": "https://polysecure.ca/episodes/PolySecure-0x379.m4a",
+          "duration": 21
+        },
+        {
+          "title": "Actu - 20 décembre 2026",
+          "published": "2026-12-21",
+          "url": "https://polysecure.ca/posts/episode-0x888.html",
+          "audio": "https://polysecure.ca/episodes/PolySecure-0x378.m4a",
+          "duration": 45
+        },
+        {
+          "title": "Curieux - Tarification de surveillance",
+          "published": "2026-12-16",
+          "url": "https://polysecure.ca/posts/episode-0x887.html",
+          "audio": "https://polysecure.ca/episodes/PolySecure-0x377.m4a",
+          "duration": 75
+        },
         {
           "title": "Teknik - Série l'IA dans les CtF - BlackAlps",
           "published": "2026-12-15",
@@ -5895,41 +5923,13 @@
           "url": "https://polysecure.ca/posts/episode-0x881.html",
           "audio": "https://polysecure.ca/episodes/PolySecure-0x371.m4a",
           "duration": 45
-        },
-        {
-          "title": "Teknik - Toute la puissance d'un SOC cloud, mais sur site et souverain",
-          "published": "2026-12-02",
-          "url": "https://polysecure.ca/posts/episode-0x880.html",
-          "audio": "https://polysecure.ca/episodes/PolySecure-0x370.m4a",
-          "duration": 44
-        },
-        {
-          "title": "Teknik - Deepfake. Où te caches-tu?",
-          "published": "2026-12-01",
-          "url": "https://polysecure.ca/posts/episode-0x879.html",
-          "audio": "https://polysecure.ca/episodes/PolySecure-0x36F.m4a",
-          "duration": 60
-        },
-        {
-          "title": "Actu - 29 novembre 2026",
-          "published": "2026-11-30",
-          "url": "https://polysecure.ca/posts/episode-0x878.html",
-          "audio": "https://polysecure.ca/episodes/PolySecure-0x36E.m4a",
-          "duration": 41
-        },
-        {
-          "title": "Teknik - Quand l'IA s'invite",
-          "published": "2026-11-26",
-          "url": "https://polysecure.ca/posts/episode-0x877.html",
-          "audio": "https://polysecure.ca/episodes/PolySecure-0x36D.m4a",
-          "duration": 53
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-24",
-      "episode_count": 885,
+      "episode_count": 889,
       "average_duration": 51,
       "status": "active",
       "community_rating": 5.0,
@@ -6114,12 +6114,19 @@
       "image": "https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png",
       "author": "Marc Frédéric GOMEZ",
       "description": "Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.",
-      "last_episode": "2026-12-23",
-      "last_episode_title": "Ep.826 - Apple iOS, ServiceNow, Evidian - Flash info du mercredi 23 décembre 2026",
-      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-826-apple-ios-servicenow-evidian-flash-info-du-mercredi-23-decembre-2026/",
-      "last_episode_audio": "https://track.podcastics.com/7830/446957.mp3",
-      "last_episode_duration": 11,
+      "last_episode": "2026-12-24",
+      "last_episode_title": "Ep.827 - Movable Type, Quantum CatDV - Flash info du jeudi 24 décembre 2026",
+      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-827-movable-type-quantum-catdv-flash-info-du-jeudi-24-decembre-2026/",
+      "last_episode_audio": "https://track.podcastics.com/7830/446976.mp3",
+      "last_episode_duration": 13,
       "episodes": [
+        {
+          "title": "Ep.827 - Movable Type, Quantum CatDV - Flash info du jeudi 24 décembre 2026",
+          "published": "2026-12-24",
+          "url": "https://www.radiocsirt.org/podcast/ep-827-movable-type-quantum-catdv-flash-info-du-jeudi-24-decembre-2026/",
+          "audio": "https://track.podcastics.com/7830/446976.mp3",
+          "duration": 13
+        },
         {
           "title": "Ep.826 - Apple iOS, ServiceNow, Evidian - Flash info du mercredi 23 décembre 2026",
           "published": "2026-12-23",
@@ -6182,20 +6189,13 @@
           "url": "https://www.radiocsirt.org/podcast/ep-818-microsoft-iis-et-asp-net-catalogue-kev-flash-info-du-samedi-12-decembre-2026/",
           "audio": "https://track.podcastics.com/7830/445750.mp3",
           "duration": 14
-        },
-        {
-          "title": "Ep.817 - Exchange, Azure API Management - Flash info du mardi 8 décembre 2026",
-          "published": "2026-12-08",
-          "url": "https://www.radiocsirt.org/podcast/ep-817-exchange-azure-api-management-flash-info-du-mardi-8-decembre-2026/",
-          "audio": "https://track.podcastics.com/7830/443212.mp3",
-          "duration": 13
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-24",
-      "episode_count": 832,
+      "episode_count": 833,
       "average_duration": 14,
       "status": "active",
       "community_rating": 4.9,

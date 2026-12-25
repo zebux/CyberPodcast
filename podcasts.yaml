@@ -2145,12 +2145,17 @@ podcasts:
   image: http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg
   author: Late Night Linux
   description: Podcast britannique d'actualité Linux, open source et administration système.
-  last_episode: '2026-12-24'
-  last_episode_title: '2.5 Admins 331: Short Three'
-  last_episode_url: https://latenightlinux.com/2-5-admins-331-short-three/
+  last_episode: '2026-12-25'
+  last_episode_title: Hybrid Cloud Show – Episode 72
+  last_episode_url: https://latenightlinux.com/hybrid-cloud-show-episode-72/
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: Hybrid Cloud Show – Episode 72
+    published: '2026-12-25'
+    url: https://latenightlinux.com/hybrid-cloud-show-episode-72/
+    audio: null
+    duration: null
   - title: '2.5 Admins 331: Short Three'
     published: '2026-12-24'
     url: https://latenightlinux.com/2-5-admins-331-short-three/
@@ -2196,16 +2201,11 @@ podcasts:
     url: https://latenightlinux.com/ath43/
     audio: null
     duration: null
-  - title: Late Night Linux – Episode 415
-    published: '2026-12-07'
-    url: https://latenightlinux.com/late-night-linux-episode-415/
-    audio: null
-    duration: null
   frequency: daily
   frequency_days: 2
   first_seen: '2026-11-09'
   updated_at: '2026-12-25'
-  episode_count: 1078
+  episode_count: 1079
   average_duration: null
   status: active
   community_rating: 4.6
@@ -3669,7 +3669,7 @@ podcasts:
   average_duration: 30
   status: active
   community_rating: 4.8
-  community_rating_count: 32
+  community_rating_count: 33
   platform: Ausha
   hosting_platform: Ausha
   listening_platforms:
@@ -5071,12 +5071,22 @@ podcasts:
   image: https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj
   author: CyberPodcast
   description: CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.
-  last_episode: '2026-12-24'
-  last_episode_title: 'Tor: The Second-Generation Onion Router Explained | Paper Breakdown #26 | CyberPodcast'
-  last_episode_url: https://www.youtube.com/watch?v=zVA701FAbqA
+  last_episode: '2026-12-25'
+  last_episode_title: OWASP Agentic AI Security Framework Explained
+  last_episode_url: https://www.youtube.com/shorts/RSaOBaLjurU
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: OWASP Agentic AI Security Framework Explained
+    published: '2026-12-25'
+    url: https://www.youtube.com/shorts/RSaOBaLjurU
+    audio: null
+    duration: null
+  - title: 'Agentic AI Threats and Mitigations | Podcast #18 | OWASP AI Security | CyberPodcast'
+    published: '2026-12-25'
+    url: https://www.youtube.com/watch?v=qkSqcsZtgCA
+    audio: null
+    duration: null
   - title: 'Tor: The Second-Generation Onion Router Explained | Paper Breakdown #26 | CyberPodcast'
     published: '2026-12-24'
     url: https://www.youtube.com/watch?v=zVA701FAbqA
@@ -5115,16 +5125,6 @@ podcasts:
   - title: 'AI Red Teaming: Why Purple Fusion Matters'
     published: '2026-12-20'
     url: https://www.youtube.com/shorts/pp-nupuohoQ
-    audio: null
-    duration: null
-  - title: 'AI Security: Red Teaming in Generative AI'
-    published: '2026-12-19'
-    url: https://www.youtube.com/shorts/Q2X4co6V28Q
-    audio: null
-    duration: null
-  - title: 'Sleeper Vulnerabilities in AI: OWASP Framework Insights'
-    published: '2026-12-18'
-    url: https://www.youtube.com/shorts/FEhrMdBocE8
     audio: null
     duration: null
   frequency: daily

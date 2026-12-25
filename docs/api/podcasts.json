@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:02:35.651084+00:00",
+  "generated_at": "2026-12-25T08:42:50.968878+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -1148,12 +1148,19 @@
       "image": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/9/9b74150b-3553-49dc-8332-f89bbbba9f92/cover.jpg?v=1",
       "author": "Software Defined Talk LLC",
       "description": "A podcast about Enterprise Software and Cloud Computing that doesn't take itself too seriously.",
-      "last_episode": "2026-12-18",
-      "last_episode_title": "Episode 603: It's the Robot's Fault",
-      "last_episode_url": "https://www.softwaredefinedtalk.com/603",
-      "last_episode_audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/38f18001-b66b-494f-8d2f-3be6b37c96f4.mp3",
-      "last_episode_duration": 57,
+      "last_episode": "2026-12-25",
+      "last_episode_title": "Episode 604: Silly Season",
+      "last_episode_url": "https://www.softwaredefinedtalk.com/604",
+      "last_episode_audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/e516a232-474f-49a0-ad49-8908f747386f.mp3",
+      "last_episode_duration": 66,
       "episodes": [
+        {
+          "title": "Episode 604: Silly Season",
+          "published": "2026-12-25",
+          "url": "https://www.softwaredefinedtalk.com/604",
+          "audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/e516a232-474f-49a0-ad49-8908f747386f.mp3",
+          "duration": 66
+        },
         {
           "title": "Episode 603: It's the Robot's Fault",
           "published": "2026-12-18",
@@ -1216,21 +1223,14 @@
           "url": "https://www.softwaredefinedtalk.com/595",
           "audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/227d0b46-eba1-4c8a-ac6b-62ce0484fbfa.mp3",
           "duration": 74
-        },
-        {
-          "title": "Episode 594: The Bottom Fell Out Of The Software Industry",
-          "published": "2026-10-16",
-          "url": "https://www.softwaredefinedtalk.com/594",
-          "audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/bf37b187-8b2c-46f1-833f-0001038d2cb5.mp3",
-          "duration": 47
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-25",
-      "episode_count": 550,
-      "average_duration": 60,
+      "episode_count": 551,
+      "average_duration": 61,
       "status": "active",
       "community_rating": 4.7,
       "community_rating_count": 69,
@@ -3115,12 +3115,19 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-24",
-      "last_episode_title": "Apple–NeXT : acheter le socle, pas la migration",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AppleNeXT--acheter-le-socle--pas-la-migration-e3unr5b",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/131902059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F27e04540-abab-b577-a790-b69e59f491d7.mp3",
-      "last_episode_duration": 7,
+      "last_episode": "2026-12-25",
+      "last_episode_title": "Vavilov : les graines de Leningrad",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Vavilov--les-graines-de-Leningrad-e3qbji6",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/127306758/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fb449bb18-7ead-1e23-11af-964bb1f50cae.mp3",
+      "last_episode_duration": 17,
       "episodes": [
+        {
+          "title": "Vavilov : les graines de Leningrad",
+          "published": "2026-12-25",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Vavilov--les-graines-de-Leningrad-e3qbji6",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127306758/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fb449bb18-7ead-1e23-11af-964bb1f50cae.mp3",
+          "duration": 17
+        },
         {
           "title": "Apple–NeXT : acheter le socle, pas la migration",
           "published": "2026-12-24",
@@ -3183,20 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-mdicale--quelle-population-valide-vraiment-un-essai-e3umdkm",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855446/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F28e310b4-2f55-3a44-2d8d-8435c1c64ce7.mp3",
           "duration": 8
-        },
-        {
-          "title": "QuantHealth et LATIFY : stopper un essai sur simulation ?",
-          "published": "2026-12-23",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/QuantHealth-et-LATIFY--stopper-un-essai-sur-simulation-e3umdhu",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F2461cecf-db9c-af6e-8ebb-ee7315a58030.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-25",
-      "episode_count": 1582,
+      "episode_count": 1583,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -3352,12 +3352,19 @@
       "image": "https://image.ausha.co/hNH1ZYD9kDdqrWgFHAufGnZUjq7wpZN8gNVJdajQ_1400x1400.jpeg?t=1795087059",
       "author": "Fabrice De Paepe",
       "description": "🔐 Normes. Risques. Gouvernance. Sans prise de tête. Bienvenue dans Compliance Without Coma®, le podcast qui parle de sécurité de l’information, de conformité, de risques et de normes… sans jargon et…",
-      "last_episode": "2026-12-18",
-      "last_episode_title": "Le business voulait que les clients puissent insérer des clés USB dans les magasins | EP91",
-      "last_episode_url": "https://podcast.ausha.co/compliance-without-coma/le-business-voulait-que-les-clients-puissent-inserer-des-cles-usb-dans-les-magasins-ep91",
-      "last_episode_audio": "https://audio.ausha.co/Oqg9RiEn14Yw.mp3?t=1797531245",
-      "last_episode_duration": 20,
+      "last_episode": "2026-12-25",
+      "last_episode_title": "Fraude bancaire : en une nuit, ses comptes se vident | Murphy Stepniak EP92",
+      "last_episode_url": "https://podcast.ausha.co/compliance-without-coma/fraude-bancaire-en-une-nuit-ses-comptes-se-vident-murphy-stepniak-ep92",
+      "last_episode_audio": "https://audio.ausha.co/A8wxYFM434kE.mp3?t=1797870934",
+      "last_episode_duration": 31,
       "episodes": [
+        {
+          "title": "Fraude bancaire : en une nuit, ses comptes se vident | Murphy Stepniak EP92",
+          "published": "2026-12-25",
+          "url": "https://podcast.ausha.co/compliance-without-coma/fraude-bancaire-en-une-nuit-ses-comptes-se-vident-murphy-stepniak-ep92",
+          "audio": "https://audio.ausha.co/A8wxYFM434kE.mp3?t=1797870934",
+          "duration": 31
+        },
         {
           "title": "Le business voulait que les clients puissent insérer des clés USB dans les magasins | EP91",
           "published": "2026-12-18",
@@ -3420,20 +3427,13 @@
           "url": "https://podcast.ausha.co/compliance-without-coma/analyse-de-risques-tu-utilises-peut-etre-le-mauvais-mot-ep83",
           "audio": "https://audio.ausha.co/Oqg9RizzGE0Q.mp3?t=1792666819",
           "duration": 19
-        },
-        {
-          "title": "Bug Bounty : l’Intelligence Artificielle va-t-elle vraiment tuer les hackers éthiques demain ? | EP82",
-          "published": "2026-10-16",
-          "url": "https://podcast.ausha.co/compliance-without-coma/bug-bounty-l-intelligence-artificielle-va-t-elle-vraiment-tuer-les-hackers-ethiques-demain-ep82",
-          "audio": "https://audio.ausha.co/o9GAmNSWDjLL.mp3?t=1792085636",
-          "duration": 9
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-25",
-      "episode_count": 92,
+      "episode_count": 93,
       "average_duration": 11,
       "status": "active",
       "community_rating": null,
@@ -9231,7 +9231,7 @@
       "rss": "https://changelog.com/gotime/feed",
       "youtube": "https://www.youtube.com/playlist?list=PLCzseuA9sYrc2AB-eYXMBLVD8l9AM1ov0",
       "spotify": null,
-      "apple_podcast": "https://podcasts.apple.com/us/podcast/the-go-time-podcast/id1557969596?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/us/podcast/go-time/id1032830083?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": null,
@@ -9325,8 +9325,8 @@
       "episode_count": 347,
       "average_duration": 66,
       "status": "archived",
-      "community_rating": 4.8,
-      "community_rating_count": 20,
+      "community_rating": 4.9,
+      "community_rating_count": 34,
       "platform": "autre",
       "hosting_platform": "Libsyn",
       "listening_platforms": [

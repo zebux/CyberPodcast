@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T16:08:34.112104+00:00",
+  "generated_at": "2026-12-25T21:27:01.401759+00:00",
   "mode": "network",
-  "duration_seconds": 7.43,
+  "duration_seconds": 7.07,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/446976.mp3"
+          "url": "https://track.podcastics.com/7830/447005.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1843,11 +1843,11 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3"
+          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3"
         }
       }
     },

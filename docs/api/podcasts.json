@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:08:34.217946+00:00",
+  "generated_at": "2026-12-25T21:27:01.497409+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -2154,15 +2154,11 @@
         "Pocket Casts"
       ],
       "topics": [
-        "Cloud",
-        "AWS",
-        "Azure",
-        "DevOps",
-        "Réseau"
+        "Cloud"
       ],
       "tags": [
-        "Azure",
-        "AWS"
+        "Cloud",
+        "Infrastructure"
       ]
     },
     {
@@ -6114,12 +6110,26 @@
       "image": "https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png",
       "author": "Marc Frédéric GOMEZ",
       "description": "Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.",
-      "last_episode": "2026-12-24",
-      "last_episode_title": "Ep.827 - Movable Type, Quantum CatDV - Flash info du jeudi 24 décembre 2026",
-      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-827-movable-type-quantum-catdv-flash-info-du-jeudi-24-decembre-2026/",
-      "last_episode_audio": "https://track.podcastics.com/7830/446976.mp3",
-      "last_episode_duration": 13,
+      "last_episode": "2026-12-25",
+      "last_episode_title": "Ep.829 - Réponses aux auditeurs - Épisode spécial du vendredi 25 décembre 2026",
+      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-829-reponses-aux-auditeurs-episode-special-du-vendredi-25-decembre-2026/",
+      "last_episode_audio": "https://track.podcastics.com/7830/447005.mp3",
+      "last_episode_duration": 40,
       "episodes": [
+        {
+          "title": "Ep.829 - Réponses aux auditeurs - Épisode spécial du vendredi 25 décembre 2026",
+          "published": "2026-12-25",
+          "url": "https://www.radiocsirt.org/podcast/ep-829-reponses-aux-auditeurs-episode-special-du-vendredi-25-decembre-2026/",
+          "audio": "https://track.podcastics.com/7830/447005.mp3",
+          "duration": 40
+        },
+        {
+          "title": "Ep.828 - Node.js, Rsyslog - Flash info du vendredi 25 décembre 2026",
+          "published": "2026-12-25",
+          "url": "https://www.radiocsirt.org/podcast/ep-828-node-js-rsyslog-flash-info-du-vendredi-25-decembre-2026/",
+          "audio": "https://track.podcastics.com/7830/446999.mp3",
+          "duration": 13
+        },
         {
           "title": "Ep.827 - Movable Type, Quantum CatDV - Flash info du jeudi 24 décembre 2026",
           "published": "2026-12-24",
@@ -6175,27 +6185,13 @@
           "url": "https://www.radiocsirt.org/podcast/ep-820-samba-ad-dell-csm-g7-et-anssi-flash-info-du-mardi-15-decembre-2026/",
           "audio": "https://track.podcastics.com/7830/446121.mp3",
           "duration": 14
-        },
-        {
-          "title": "Ep.819 - Épisode spécial du 13 décembre 2026 - VOC en PME de 50 salariés, Assurance cyber",
-          "published": "2026-12-13",
-          "url": "https://www.radiocsirt.org/podcast/ep-819-voc-en-pme-de-50-salaries-assurance-cyber-episode-special-du-dimanche-13-decembre-2026/",
-          "audio": "https://track.podcastics.com/7830/445784.mp3",
-          "duration": 65
-        },
-        {
-          "title": "Ep.818 - Microsoft IIS et ASP.NET, Catalogue KEV - Flash info du samedi 12 décembre 2026",
-          "published": "2026-12-12",
-          "url": "https://www.radiocsirt.org/podcast/ep-818-microsoft-iis-et-asp-net-catalogue-kev-flash-info-du-samedi-12-decembre-2026/",
-          "audio": "https://track.podcastics.com/7830/445750.mp3",
-          "duration": 14
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-25",
-      "episode_count": 833,
+      "episode_count": 835,
       "average_duration": 14,
       "status": "active",
       "community_rating": 4.9,
@@ -6953,7 +6949,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/les-chiens-de-garde/3588010",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://crypto.quebec/podcastgen/images/itunes_image.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg",
       "author": "Crypto.Québec",
       "description": "Cedant Arma Tagae",
       "last_episode": "2025-07-15",
@@ -7039,7 +7035,7 @@
       "updated_at": "2026-12-25",
       "episode_count": 60,
       "average_duration": 35,
-      "status": "slow",
+      "status": "archived",
       "community_rating": 4.8,
       "community_rating_count": 5,
       "platform": "autre",
@@ -7053,7 +7049,7 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Arts"
+        "Cybersécurité"
       ]
     },
     {
@@ -9231,7 +9227,7 @@
       "rss": "https://changelog.com/gotime/feed",
       "youtube": "https://www.youtube.com/playlist?list=PLCzseuA9sYrc2AB-eYXMBLVD8l9AM1ov0",
       "spotify": null,
-      "apple_podcast": "https://podcasts.apple.com/us/podcast/go-time/id1032830083?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/us/podcast/the-go-time-podcast/id1557969596?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": null,
@@ -9325,8 +9321,8 @@
       "episode_count": 347,
       "average_duration": 66,
       "status": "archived",
-      "community_rating": 4.9,
-      "community_rating_count": 34,
+      "community_rating": 4.8,
+      "community_rating_count": 20,
       "platform": "autre",
       "hosting_platform": "Libsyn",
       "listening_platforms": [
@@ -10012,15 +10008,22 @@
       "podcast_addict": "https://podcastaddict.com/podcast/latent-space-the-ai-engineer-podcast/7325446",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818",
       "author": "Latent.Space",
       "description": "The main Latent Space podcast: AI engineering, Forward Deployed Engineering, AI for science, and ⚡ Lightning episodes. Other feeds: Engineering and FDE: https://podcast.latent.space/eng.xml; Science…",
-      "last_episode": "2026-12-21",
-      "last_episode_title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "last_episode_url": "https://latent.space/p/yc-ai",
-      "last_episode_audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
-      "last_episode_duration": 69,
+      "last_episode": "2026-12-24",
+      "last_episode_title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "last_episode_url": "https://latent.space/p/greptile",
+      "last_episode_audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3",
+      "last_episode_duration": 85,
       "episodes": [
+        {
+          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "published": "2026-12-24",
+          "url": "https://latent.space/p/greptile",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3",
+          "duration": 85
+        },
         {
           "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
           "published": "2026-12-21",
@@ -10083,20 +10086,13 @@
           "url": "https://latent.space/p/multiply",
           "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a252aa-c85c-708e-b8aa-620c9f56ea67/01a252aa-ca53-782a-818d-61119cffdad6.mp3",
           "duration": 91
-        },
-        {
-          "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-          "published": "2026-12-06",
-          "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
-          "duration": 90
         }
       ],
       "frequency": "daily",
       "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-25",
-      "episode_count": 319,
+      "episode_count": 320,
       "average_duration": 71,
       "status": "active",
       "community_rating": 4.5,
@@ -10109,6 +10105,7 @@
         "YouTube"
       ],
       "topics": [
+        "IA",
         "LLM"
       ],
       "tags": [

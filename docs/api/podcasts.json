@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:36:48.257027+00:00",
+  "generated_at": "2026-12-26T14:37:02.136013+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -6443,12 +6443,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-25",
-      "last_episode_title": "OWASP Agentic AI Security Framework Explained",
-      "last_episode_url": "https://www.youtube.com/shorts/RSaOBaLjurU",
+      "last_episode": "2026-12-26",
+      "last_episode_title": "AI Compliance & Immutable Logs for Secure AI Operations",
+      "last_episode_url": "https://www.youtube.com/shorts/oqx1CncoiKA",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "AI Compliance & Immutable Logs for Secure AI Operations",
+          "published": "2026-12-26",
+          "url": "https://www.youtube.com/shorts/oqx1CncoiKA",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "OWASP Agentic AI Security Framework Explained",
           "published": "2026-12-25",
@@ -6509,13 +6516,6 @@
           "title": "AI Safety Vulnerabilities: Why Static Patches Fail",
           "published": "2026-12-21",
           "url": "https://www.youtube.com/shorts/MtvVhqNzuiQ",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "AI Red Teaming: Why Purple Fusion Matters",
-          "published": "2026-12-20",
-          "url": "https://www.youtube.com/shorts/pp-nupuohoQ",
           "audio": null,
           "duration": null
         }
@@ -7486,7 +7486,7 @@
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-26",
-      "episode_count": 772,
+      "episode_count": 771,
       "average_duration": 61,
       "status": "active",
       "community_rating": 4.8,

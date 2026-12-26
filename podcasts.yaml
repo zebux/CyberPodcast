@@ -2453,11 +2453,26 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2026-12-26'
-  last_episode_title: 'Eurostat et IA au travail : le piège des 47 % stables'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Eurostat-et-IA-au-travail--le-pige-des-47--stables-e3v30nk
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132268212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Ff21144ff-16ed-5ccb-246e-abb63cbb107e.mp3
-  last_episode_duration: 7
+  last_episode_title: 'FAA SMART : un refus humain suffit-il à prouver la sûreté ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/FAA-SMART--un-refus-humain-suffit-il--prouver-la-sret-e3v31a0
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132268800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F7d6441bf-7ebf-2b80-9832-7bb9ec4d6642.mp3
+  last_episode_duration: 8
   episodes:
+  - title: 'FAA SMART : un refus humain suffit-il à prouver la sûreté ?'
+    published: '2026-12-26'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/FAA-SMART--un-refus-humain-suffit-il--prouver-la-sret-e3v31a0
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132268800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F7d6441bf-7ebf-2b80-9832-7bb9ec4d6642.mp3
+    duration: 8
+  - title: 'Chine : financer les emplois ou la mobilité des droits ?'
+    published: '2026-12-26'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Chine--financer-les-emplois-ou-la-mobilit-des-droits-e3v316j
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132268691/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Fbe356639-151b-acfa-7fdf-7d1b6e8bb4cc.mp3
+    duration: 7
+  - title: 'Kaiser : une infirmière a-t-elle le droit de refuser l’IA ?'
+    published: '2026-12-26'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Kaiser--une-infirmire-a-t-elle-le-droit-de-refuser-lIA-e3v314d
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132268621/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F4d55ca62-ab2c-6b67-b81d-4b495428d2c2.mp3
+    duration: 7
   - title: 'Eurostat et IA au travail : le piège des 47 % stables'
     published: '2026-12-26'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Eurostat-et-IA-au-travail--le-pige-des-47--stables-e3v30nk
@@ -2493,27 +2508,12 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Vavilov--les-graines-de-Leningrad-e3qbji6
     audio: https://anchor.fm/s/11065f6ec/podcast/play/127306758/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fb449bb18-7ead-1e23-11af-964bb1f50cae.mp3
     duration: 17
-  - title: 'Apple–NeXT : acheter le socle, pas la migration'
-    published: '2026-12-24'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AppleNeXT--acheter-le-socle--pas-la-migration-e3unr5b
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131902059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F27e04540-abab-b577-a790-b69e59f491d7.mp3
-    duration: 7
-  - title: 'Fed de New York : que valent 3 points de peur sur l''emploi ?'
-    published: '2026-12-24'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Fed-de-New-York--que-valent-3-points-de-peur-sur-lemploi-e3unr2e
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131901966/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F9135ce48-af2c-862d-dfb1-1fd799505822.mp3
-    duration: 7
-  - title: 'Mistral 5 : la clause à 1 milliard des poids ouverts'
-    published: '2026-12-24'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mistral-5--la-clause--1-milliard-des-poids-ouverts-e3ume0l
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131855829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fe659a34d-ec97-a1fc-a499-db64521c6a5c.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-26'
-  episode_count: 1589
-  average_duration: 8
+  episode_count: 1592
+  average_duration: 7
   status: active
   community_rating: null
   community_rating_count: null

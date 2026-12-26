@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:37:02.136013+00:00",
+  "generated_at": "2026-12-26T19:15:17.540014+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3116,11 +3116,46 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-26",
-      "last_episode_title": "Whittle, von Ohain : le réacteur inventé deux fois",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Whittle--von-Ohain--le-racteur-invent-deux-fois-e3qbk84",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/127307460/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F4ae2e054-36f4-0355-18f0-960ffe861f75.mp3",
-      "last_episode_duration": 16,
+      "last_episode_title": "Eurostat et IA au travail : le piège des 47 % stables",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Eurostat-et-IA-au-travail--le-pige-des-47--stables-e3v30nk",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Ff21144ff-16ed-5ccb-246e-abb63cbb107e.mp3",
+      "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "Eurostat et IA au travail : le piège des 47 % stables",
+          "published": "2026-12-26",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Eurostat-et-IA-au-travail--le-pige-des-47--stables-e3v30nk",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Ff21144ff-16ed-5ccb-246e-abb63cbb107e.mp3",
+          "duration": 7
+        },
+        {
+          "title": "China Mobile et Huawei Ascend : 7 fournisseurs, 1 socle ?",
+          "published": "2026-12-26",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/China-Mobile-et-Huawei-Ascend--7-fournisseurs--1-socle-e3v30mh",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F0606ea41-643d-bcf1-408a-516b10ca2998.mp3",
+          "duration": 8
+        },
+        {
+          "title": "New York : réguler l’entrepôt plutôt que les livreurs ?",
+          "published": "2026-12-26",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/New-York--rguler-lentrept-plutt-que-les-livreurs-e3v30ki",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268114/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F35c5e970-a7c7-e0e8-3a94-418678c0a219.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Raisonnement latent : payer des boucles ou des mots ?",
+          "published": "2026-12-26",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Raisonnement-latent--payer-des-boucles-ou-des-mots-e3v30eh",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132267921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F0f344519-7e77-e220-b486-f758cd90266a.mp3",
+          "duration": 8
+        },
+        {
+          "title": "GPU exportés : acheter la puce, prouver où elle tourne ?",
+          "published": "2026-12-26",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPU-exports--acheter-la-puce--prouver-o-elle-tourne-e3v30bm",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132267830/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F852d9e47-91e9-b895-acf5-a00292ec46a2.mp3",
+          "duration": 8
+        },
         {
           "title": "Whittle, von Ohain : le réacteur inventé deux fois",
           "published": "2026-12-26",
@@ -3155,49 +3190,14 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mistral-5--la-clause--1-milliard-des-poids-ouverts-e3ume0l",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fe659a34d-ec97-a1fc-a499-db64521c6a5c.mp3",
           "duration": 7
-        },
-        {
-          "title": "La rédac de Claudine : Quand l'IA réveille l'an 2000",
-          "published": "2026-12-24",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/La-rdac-de-Claudine--Quand-lIA-rveille-lan-2000-e3q5jfj",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127110067/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Ff8259bec-37da-9f39-df80-fa5df265f95d.mp3",
-          "duration": 37
-        },
-        {
-          "title": "Procès IA : un juge américain peut-il bloquer les labos ?",
-          "published": "2026-12-23",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Procs-IA--un-juge-amricain-peut-il-bloquer-les-labos-e3umduf",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855759/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F15ed2d0c-c4bb-07db-1aee-14af9164dab0.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Biznet Gio : qui restaure le cloud quand le cloud tombe ?",
-          "published": "2026-12-23",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Biznet-Gio--qui-restaure-le-cloud-quand-le-cloud-tombe-e3umds5",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fe007e6dc-c310-1b39-86bc-e1dc506e969c.mp3",
-          "duration": 7
-        },
-        {
-          "title": "LLM et cerveau : quand le rythme explique l'alignement EEG",
-          "published": "2026-12-23",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM-et-cerveau--quand-le-rythme-explique-lalignement-EEG-e3umdq2",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fb5752113-e5cc-ef8d-d4c0-cffa26f8000d.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Scribe IA : pourquoi le téléphone gagne et le chat stagne",
-          "published": "2026-12-23",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Scribe-IA--pourquoi-le-tlphone-gagne-et-le-chat-stagne-e3umdnr",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855547/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fe7aa0e46-f272-9829-2e6b-0fc903d6376b.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-26",
-      "episode_count": 1584,
-      "average_duration": 7,
+      "episode_count": 1589,
+      "average_duration": 8,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -9231,7 +9231,7 @@
       "rss": "https://changelog.com/gotime/feed",
       "youtube": "https://www.youtube.com/playlist?list=PLCzseuA9sYrc2AB-eYXMBLVD8l9AM1ov0",
       "spotify": null,
-      "apple_podcast": "https://podcasts.apple.com/us/podcast/the-go-time-podcast/id1557969596?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/us/podcast/go-time/id1032830083?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": null,
@@ -9325,8 +9325,8 @@
       "episode_count": 347,
       "average_duration": 66,
       "status": "archived",
-      "community_rating": 4.8,
-      "community_rating_count": 20,
+      "community_rating": 4.9,
+      "community_rating_count": 34,
       "platform": "autre",
       "hosting_platform": "Libsyn",
       "listening_platforms": [

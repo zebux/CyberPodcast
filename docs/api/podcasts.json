@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:28:54.715832+00:00",
+  "generated_at": "2026-12-26T07:36:48.257027+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3115,12 +3115,19 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-25",
-      "last_episode_title": "Vavilov : les graines de Leningrad",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Vavilov--les-graines-de-Leningrad-e3qbji6",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/127306758/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fb449bb18-7ead-1e23-11af-964bb1f50cae.mp3",
-      "last_episode_duration": 17,
+      "last_episode": "2026-12-26",
+      "last_episode_title": "Whittle, von Ohain : le réacteur inventé deux fois",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Whittle--von-Ohain--le-racteur-invent-deux-fois-e3qbk84",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/127307460/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F4ae2e054-36f4-0355-18f0-960ffe861f75.mp3",
+      "last_episode_duration": 16,
       "episodes": [
+        {
+          "title": "Whittle, von Ohain : le réacteur inventé deux fois",
+          "published": "2026-12-26",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Whittle--von-Ohain--le-racteur-invent-deux-fois-e3qbk84",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127307460/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F4ae2e054-36f4-0355-18f0-960ffe861f75.mp3",
+          "duration": 16
+        },
         {
           "title": "Vavilov : les graines de Leningrad",
           "published": "2026-12-25",
@@ -3183,20 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Scribe-IA--pourquoi-le-tlphone-gagne-et-le-chat-stagne-e3umdnr",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855547/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fe7aa0e46-f272-9829-2e6b-0fc903d6376b.mp3",
           "duration": 7
-        },
-        {
-          "title": "IA médicale : quelle population valide vraiment un essai ?",
-          "published": "2026-12-23",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-mdicale--quelle-population-valide-vraiment-un-essai-e3umdkm",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131855446/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F28e310b4-2f55-3a44-2d8d-8435c1c64ce7.mp3",
-          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-26",
-      "episode_count": 1583,
+      "episode_count": 1584,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -7486,7 +7486,7 @@
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-26",
-      "episode_count": 771,
+      "episode_count": 772,
       "average_duration": 61,
       "status": "active",
       "community_rating": 4.8,

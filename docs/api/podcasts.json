@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:29:13.204590+00:00",
+  "generated_at": "2026-12-27T20:53:27.475950+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3116,11 +3116,18 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-27",
-      "last_episode_title": "OpenAI EIM-1 : qui peut débrancher les garde-fous ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-EIM-1--qui-peut-dbrancher-les-garde-fous-e3v549s",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132337404/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F1c233b39-b96b-bddd-672e-53f744923dbb.mp3",
-      "last_episode_duration": 8,
+      "last_episode_title": "Publicité IA : marquage total ou filtre sur ce qui trompe ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Publicit-IA--marquage-total-ou-filtre-sur-ce-qui-trompe-e3v54bn",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132337463/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ffe9cefc0-7b93-02cd-b660-2c0f60efcc81.mp3",
+      "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "Publicité IA : marquage total ou filtre sur ce qui trompe ?",
+          "published": "2026-12-27",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Publicit-IA--marquage-total-ou-filtre-sur-ce-qui-trompe-e3v54bn",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132337463/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ffe9cefc0-7b93-02cd-b660-2c0f60efcc81.mp3",
+          "duration": 7
+        },
         {
           "title": "OpenAI EIM-1 : qui peut débrancher les garde-fous ?",
           "published": "2026-12-27",
@@ -3183,20 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Chine--financer-les-emplois-ou-la-mobilit-des-droits-e3v316j",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268691/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Fbe356639-151b-acfa-7fdf-7d1b6e8bb4cc.mp3",
           "duration": 7
-        },
-        {
-          "title": "Kaiser : une infirmière a-t-elle le droit de refuser l’IA ?",
-          "published": "2026-12-26",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Kaiser--une-infirmire-a-t-elle-le-droit-de-refuser-lIA-e3v314d",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268621/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F4d55ca62-ab2c-6b67-b81d-4b495428d2c2.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-27",
-      "episode_count": 1600,
+      "episode_count": 1601,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T09:08:45.261674+00:00",
+  "generated_at": "2026-12-27T16:29:13.082293+00:00",
   "mode": "network",
-  "duration_seconds": 6.95,
+  "duration_seconds": 7.15,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -536,7 +536,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/65d7f105-10b2-4e54-9118-4101fab42be5.mp3"
+          "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/35768214-22ae-4a29-9ad3-e78b5802b3e2.mp3"
         }
       }
     },
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132297769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Ffa51d842-c450-1573-8732-1ece3d7f56a0.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132337404/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F1c233b39-b96b-bddd-672e-53f744923dbb.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
+          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
         },
         "audio": {
           "status": "unchecked",

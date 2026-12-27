@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:08:45.356015+00:00",
+  "generated_at": "2026-12-27T16:29:13.204590+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -2154,11 +2154,15 @@
         "Pocket Casts"
       ],
       "topics": [
-        "Cloud"
+        "Cloud",
+        "AWS",
+        "Azure",
+        "DevOps",
+        "Réseau"
       ],
       "tags": [
-        "Cloud",
-        "Infrastructure"
+        "Azure",
+        "AWS"
       ]
     },
     {
@@ -2720,12 +2724,19 @@
       "image": "http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg",
       "author": "Late Night Linux",
       "description": "Podcast britannique d'actualité Linux, open source et administration système.",
-      "last_episode": "2026-12-25",
-      "last_episode_title": "Hybrid Cloud Show – Episode 72",
-      "last_episode_url": "https://latenightlinux.com/hybrid-cloud-show-episode-72/",
+      "last_episode": "2026-12-27",
+      "last_episode_title": "Linux Dev Time – Episode 166",
+      "last_episode_url": "https://latenightlinux.com/linux-dev-time-episode-166/",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "Linux Dev Time – Episode 166",
+          "published": "2026-12-27",
+          "url": "https://latenightlinux.com/linux-dev-time-episode-166/",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "Hybrid Cloud Show – Episode 72",
           "published": "2026-12-25",
@@ -2788,20 +2799,13 @@
           "url": "https://latenightlinux.com/2-5-admins-329/",
           "audio": null,
           "duration": null
-        },
-        {
-          "title": "Ask The Hosts – Episode 43",
-          "published": "2026-12-09",
-          "url": "https://latenightlinux.com/ath43/",
-          "audio": null,
-          "duration": null
         }
       ],
       "frequency": "daily",
       "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-27",
-      "episode_count": 1079,
+      "episode_count": 1080,
       "average_duration": null,
       "status": "active",
       "community_rating": 4.6,
@@ -2850,12 +2854,19 @@
       "image": "https://assets.fireside.fm/file/fireside-images/podcasts/images/f/f31a453c-fa15-491f-8618-3f71f1d565e5/cover.jpg",
       "author": "Jupiter Broadcasting",
       "description": "Weekly Linux talk show with no script, no limits, surprise guests and tons of opinion.",
-      "last_episode": "2026-12-20",
-      "last_episode_title": "698: It Was The Best of Times",
-      "last_episode_url": "https://linuxunplugged.com/698",
-      "last_episode_audio": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/65d7f105-10b2-4e54-9118-4101fab42be5.mp3",
-      "last_episode_duration": 77,
+      "last_episode": "2026-12-27",
+      "last_episode_title": "699: Five Long Years",
+      "last_episode_url": "https://linuxunplugged.com/699",
+      "last_episode_audio": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/35768214-22ae-4a29-9ad3-e78b5802b3e2.mp3",
+      "last_episode_duration": 76,
       "episodes": [
+        {
+          "title": "699: Five Long Years",
+          "published": "2026-12-27",
+          "url": "https://linuxunplugged.com/699",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/35768214-22ae-4a29-9ad3-e78b5802b3e2.mp3",
+          "duration": 76
+        },
         {
           "title": "698: It Was The Best of Times",
           "published": "2026-12-20",
@@ -2918,20 +2929,13 @@
           "url": "https://linuxunplugged.com/690",
           "audio": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/17d09551-573f-472f-b74e-0372a14d9a89.mp3",
           "duration": 72
-        },
-        {
-          "title": "689: First Kontact",
-          "published": "2026-10-18",
-          "url": "https://linuxunplugged.com/689",
-          "audio": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/211/rss.art19.com/episodes/2617b837-aefb-41e2-bba6-bdbfe53a4ca4.mp3",
-          "duration": 79
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-27",
-      "episode_count": 698,
+      "episode_count": 699,
       "average_duration": 81,
       "status": "active",
       "community_rating": 4.5,
@@ -3112,11 +3116,46 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-27",
-      "last_episode_title": "IA à l'école : règle commune ou choix de chaque prof ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA--lcole--rgle-commune-ou-choix-de-chaque-prof-e3v3tj9",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132297769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Ffa51d842-c450-1573-8732-1ece3d7f56a0.mp3",
+      "last_episode_title": "OpenAI EIM-1 : qui peut débrancher les garde-fous ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-EIM-1--qui-peut-dbrancher-les-garde-fous-e3v549s",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132337404/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F1c233b39-b96b-bddd-672e-53f744923dbb.mp3",
       "last_episode_duration": 8,
       "episodes": [
+        {
+          "title": "OpenAI EIM-1 : qui peut débrancher les garde-fous ?",
+          "published": "2026-12-27",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-EIM-1--qui-peut-dbrancher-les-garde-fous-e3v549s",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132337404/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F1c233b39-b96b-bddd-672e-53f744923dbb.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Agents au travail : le mur des exceptions cachées",
+          "published": "2026-12-27",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-au-travail--le-mur-des-exceptions-caches-e3v53oi",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132336850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F157773a5-71a5-35db-1827-be08081f343a.mp3",
+          "duration": 7
+        },
+        {
+          "title": "AWS souverain : vraie barrière IAM ou double gestion ?",
+          "published": "2026-12-27",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AWS-souverain--vraie-barrire-IAM-ou-double-gestion-e3v53lo",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132336760/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F5986c9f0-3774-2fc7-847c-929d20644d3f.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Offshoring de cols blancs : l'arme des marchés publics US ?",
+          "published": "2026-12-27",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Offshoring-de-cols-blancs--larme-des-marchs-publics-US-e3v3tvm",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132298166/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F3f15e18a-f8fa-0da8-31c6-05d58137c01b.mp3",
+          "duration": 7
+        },
+        {
+          "title": "IA en R&D : quand le haut rendement empêche de découvrir",
+          "published": "2026-12-27",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-en-RD--quand-le-haut-rendement-empche-de-dcouvrir-e3v3tnb",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132297899/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Fd1a3d53d-6242-f382-a9e7-46bd444ae007.mp3",
+          "duration": 8
+        },
         {
           "title": "IA à l'école : règle commune ou choix de chaque prof ?",
           "published": "2026-12-27",
@@ -3151,48 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Kaiser--une-infirmire-a-t-elle-le-droit-de-refuser-lIA-e3v314d",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268621/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F4d55ca62-ab2c-6b67-b81d-4b495428d2c2.mp3",
           "duration": 7
-        },
-        {
-          "title": "Eurostat et IA au travail : le piège des 47 % stables",
-          "published": "2026-12-26",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Eurostat-et-IA-au-travail--le-pige-des-47--stables-e3v30nk",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Ff21144ff-16ed-5ccb-246e-abb63cbb107e.mp3",
-          "duration": 7
-        },
-        {
-          "title": "China Mobile et Huawei Ascend : 7 fournisseurs, 1 socle ?",
-          "published": "2026-12-26",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/China-Mobile-et-Huawei-Ascend--7-fournisseurs--1-socle-e3v30mh",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F0606ea41-643d-bcf1-408a-516b10ca2998.mp3",
-          "duration": 8
-        },
-        {
-          "title": "New York : réguler l’entrepôt plutôt que les livreurs ?",
-          "published": "2026-12-26",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/New-York--rguler-lentrept-plutt-que-les-livreurs-e3v30ki",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132268114/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F35c5e970-a7c7-e0e8-3a94-418678c0a219.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Raisonnement latent : payer des boucles ou des mots ?",
-          "published": "2026-12-26",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Raisonnement-latent--payer-des-boucles-ou-des-mots-e3v30eh",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132267921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F0f344519-7e77-e220-b486-f758cd90266a.mp3",
-          "duration": 8
-        },
-        {
-          "title": "GPU exportés : acheter la puce, prouver où elle tourne ?",
-          "published": "2026-12-26",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPU-exports--acheter-la-puce--prouver-o-elle-tourne-e3v30bm",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132267830/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F852d9e47-91e9-b895-acf5-a00292ec46a2.mp3",
-          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-27",
-      "episode_count": 1595,
+      "episode_count": 1600,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,
@@ -6439,12 +6443,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-26",
-      "last_episode_title": "AI Compliance & Immutable Logs for Secure AI Operations",
-      "last_episode_url": "https://www.youtube.com/shorts/oqx1CncoiKA",
+      "last_episode": "2026-12-27",
+      "last_episode_title": "Agentic AI Gone Wrong: OWASP Framework Deep Dive",
+      "last_episode_url": "https://www.youtube.com/shorts/fzr_ubbg0D0",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "Agentic AI Gone Wrong: OWASP Framework Deep Dive",
+          "published": "2026-12-27",
+          "url": "https://www.youtube.com/shorts/fzr_ubbg0D0",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "AI Compliance & Immutable Logs for Secure AI Operations",
           "published": "2026-12-26",
@@ -6505,13 +6516,6 @@
           "title": "Agentic AI Threats and Mitigations | Paper Breakdown #18 | OWASP AI Security | CyberPodcast",
           "published": "2026-12-21",
           "url": "https://www.youtube.com/watch?v=vRaByS1T2s0",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "AI Safety Vulnerabilities: Why Static Patches Fail",
-          "published": "2026-12-21",
-          "url": "https://www.youtube.com/shorts/MtvVhqNzuiQ",
           "audio": null,
           "duration": null
         }
@@ -6949,7 +6953,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/les-chiens-de-garde/3588010",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg",
+      "image": "https://crypto.quebec/podcastgen/images/itunes_image.jpg",
       "author": "Crypto.Québec",
       "description": "Cedant Arma Tagae",
       "last_episode": "2025-07-15",
@@ -7035,7 +7039,7 @@
       "updated_at": "2026-12-27",
       "episode_count": 60,
       "average_duration": 35,
-      "status": "archived",
+      "status": "slow",
       "community_rating": 4.8,
       "community_rating_count": 5,
       "platform": "autre",
@@ -7049,7 +7053,7 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Cybersécurité"
+        "Arts"
       ]
     },
     {
@@ -10105,7 +10109,6 @@
         "YouTube"
       ],
       "topics": [
-        "IA",
         "LLM"
       ],
       "tags": [

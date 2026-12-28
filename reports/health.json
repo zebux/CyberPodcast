@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T00:27:50.442589+00:00",
+  "generated_at": "2026-12-28T07:10:38.634772+00:00",
   "mode": "network",
-  "duration_seconds": 16.24,
+  "duration_seconds": 8.35,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -122,7 +122,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/abd48e7a-269b-49f1-9a1b-06e5a87665b8.mp3?_=1794473729"
+          "url": "https://audio.audiomeans.fr/file/EnfpQtbvlS/67bec699-085f-4628-b5f4-70b8d58a02f2.mp3?_=1796828775"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/447005.mp3"
+          "url": "https://track.podcastics.com/7830/447459.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
+          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
         },
         "audio": {
           "status": "unchecked",

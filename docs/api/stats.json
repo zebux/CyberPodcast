@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:53:27.475950+00:00",
+  "generated_at": "2026-12-28T00:27:50.550709+00:00",
   "total": 86,
   "total_episodes": 26467,
   "with_rss": 86,
@@ -8,8 +8,8 @@
   "rated": 65,
   "average_rating": 4.72,
   "by_status": {
-    "slow": 17,
-    "archived": 16,
+    "slow": 16,
+    "archived": 17,
     "active": 53
   },
   "by_language": {

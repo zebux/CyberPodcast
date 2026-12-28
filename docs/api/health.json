@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T07:10:38.634772+00:00",
+  "generated_at": "2026-12-28T18:01:14.487069+00:00",
   "mode": "network",
-  "duration_seconds": 8.35,
+  "duration_seconds": 7.72,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132337463/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ffe9cefc0-7b93-02cd-b660-2c0f60efcc81.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132416516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F00a9d59d-fdb0-d6e2-65e9-71d2c7a678f2.mp3"
         }
       }
     },
@@ -835,7 +835,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://audio.ausha.co/B1PZL1S0gOJD.mp3?t=1797268825"
+          "url": "https://audio.ausha.co/0mp8NsXWZ8E7.mp3?t=1798469067"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/447459.mp3"
+          "url": "https://track.podcastics.com/7830/447478.mp3"
         }
       }
     },
@@ -1939,7 +1939,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-542.mp3?source=rss"
+          "url": "https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-543.mp3?source=rss"
         }
       }
     },

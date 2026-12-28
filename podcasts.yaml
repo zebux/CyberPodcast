@@ -2452,68 +2452,68 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-12-27'
-  last_episode_title: 'Publicité IA : marquage total ou filtre sur ce qui trompe ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Publicit-IA--marquage-total-ou-filtre-sur-ce-qui-trompe-e3v54bn
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132337463/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ffe9cefc0-7b93-02cd-b660-2c0f60efcc81.mp3
-  last_episode_duration: 7
+  last_episode: '2026-12-28'
+  last_episode_title: 'Mistral Vibe : la sandbox cloud protège-t-elle votre code ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mistral-Vibe--la-sandbox-cloud-protge-t-elle-votre-code-e3v7hi4
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132416516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F00a9d59d-fdb0-d6e2-65e9-71d2c7a678f2.mp3
+  last_episode_duration: 8
   episodes:
+  - title: 'Mistral Vibe : la sandbox cloud protège-t-elle votre code ?'
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mistral-Vibe--la-sandbox-cloud-protge-t-elle-votre-code-e3v7hi4
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132416516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F00a9d59d-fdb0-d6e2-65e9-71d2c7a678f2.mp3
+    duration: 8
+  - title: 'Citations IA : quand une vraie source crée une fausse preuve'
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Citations-IA--quand-une-vraie-source-cre-une-fausse-preuve-e3v7he0
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132416384/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F977df71a-4473-9fcd-e9f0-4e22e2513e99.mp3
+    duration: 7
+  - title: 'AI Act : le vrai prix d''un bac à sable sans certification'
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AI-Act--le-vrai-prix-dun-bac--sable-sans-certification-e3v7hai
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132416274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2Fe86590c8-2375-6d22-6805-1840318005bd.mp3
+    duration: 7
+  - title: 'Hayek face à l’IA : le calcul peut-il remplacer les prix ?'
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Hayek-face--lIA--le-calcul-peut-il-remplacer-les-prix-e3v5b47
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132344391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F8371529f-3d4a-d45a-fcaf-76f349151d8b.mp3
+    duration: 7
+  - title: 'Deezer : héberger la musique IA sans la recommander ?'
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Deezer--hberger-la-musique-IA-sans-la-recommander-e3v5854
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132341348/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F8bf17454-6e8f-28ae-ddc6-d6c9e042d904.mp3
+    duration: 7
+  - title: 'IA autonome : droit sectoriel ou règle commune aux États-Unis ?'
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-autonome--droit-sectoriel-ou-rgle-commune-aux-tats-Unis-e3v581q
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132341242/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F42673e8e-109a-203c-cfb6-c48966137d79.mp3
+    duration: 7
+  - title: 'Ivanti et Entra : quelle purge face aux secrets dérivés ?'
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Ivanti-et-Entra--quelle-purge-face-aux-secrets-drivs-e3v57ug
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132341136/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ffdcdeb2f-b219-b88c-ee3a-13d7659d70f1.mp3
+    duration: 8
+  - title: 'LLM juge : faut-il certifier le modèle ou le protocole ?'
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM-juge--faut-il-certifier-le-modle-ou-le-protocole-e3v57rt
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132341053/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fdc38809a-137a-8494-88d8-cca234b1be2f.mp3
+    duration: 7
+  - title: Saint-Exupéry, l'angle mort des IA
+    published: '2026-12-28'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Saint-Exupry--langle-mort-des-IA-e3qblpa
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/127309034/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fb8cd5448-c178-6865-134b-62bff451bbd2.mp3
+    duration: 16
   - title: 'Publicité IA : marquage total ou filtre sur ce qui trompe ?'
     published: '2026-12-27'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Publicit-IA--marquage-total-ou-filtre-sur-ce-qui-trompe-e3v54bn
     audio: https://anchor.fm/s/11065f6ec/podcast/play/132337463/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ffe9cefc0-7b93-02cd-b660-2c0f60efcc81.mp3
     duration: 7
-  - title: 'OpenAI EIM-1 : qui peut débrancher les garde-fous ?'
-    published: '2026-12-27'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-EIM-1--qui-peut-dbrancher-les-garde-fous-e3v549s
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132337404/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F1c233b39-b96b-bddd-672e-53f744923dbb.mp3
-    duration: 8
-  - title: 'Agents au travail : le mur des exceptions cachées'
-    published: '2026-12-27'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-au-travail--le-mur-des-exceptions-caches-e3v53oi
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132336850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F157773a5-71a5-35db-1827-be08081f343a.mp3
-    duration: 7
-  - title: 'AWS souverain : vraie barrière IAM ou double gestion ?'
-    published: '2026-12-27'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AWS-souverain--vraie-barrire-IAM-ou-double-gestion-e3v53lo
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132336760/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F5986c9f0-3774-2fc7-847c-929d20644d3f.mp3
-    duration: 8
-  - title: 'Offshoring de cols blancs : l''arme des marchés publics US ?'
-    published: '2026-12-27'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Offshoring-de-cols-blancs--larme-des-marchs-publics-US-e3v3tvm
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132298166/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F3f15e18a-f8fa-0da8-31c6-05d58137c01b.mp3
-    duration: 7
-  - title: 'IA en R&D : quand le haut rendement empêche de découvrir'
-    published: '2026-12-27'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-en-RD--quand-le-haut-rendement-empche-de-dcouvrir-e3v3tnb
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132297899/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Fd1a3d53d-6242-f382-a9e7-46bd444ae007.mp3
-    duration: 8
-  - title: 'IA à l''école : règle commune ou choix de chaque prof ?'
-    published: '2026-12-27'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA--lcole--rgle-commune-ou-choix-de-chaque-prof-e3v3tj9
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132297769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Ffa51d842-c450-1573-8732-1ece3d7f56a0.mp3
-    duration: 8
-  - title: 'Richard Trevithick : le père oublié de la locomotive'
-    published: '2026-12-27'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Richard-Trevithick--le-pre-oubli-de-la-locomotive-e3qbkqn
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/127308055/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F58fd5dcd-051c-ab01-74af-398e8c6aa21b.mp3
-    duration: 15
-  - title: 'FAA SMART : un refus humain suffit-il à prouver la sûreté ?'
-    published: '2026-12-26'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/FAA-SMART--un-refus-humain-suffit-il--prouver-la-sret-e3v31a0
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132268800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F7d6441bf-7ebf-2b80-9832-7bb9ec4d6642.mp3
-    duration: 8
-  - title: 'Chine : financer les emplois ou la mobilité des droits ?'
-    published: '2026-12-26'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Chine--financer-les-emplois-ou-la-mobilit-des-droits-e3v316j
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132268691/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Fbe356639-151b-acfa-7fdf-7d1b6e8bb4cc.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-28'
-  episode_count: 1601
-  average_duration: 8
+  episode_count: 1610
+  average_duration: 7
   status: active
   community_rating: null
   community_rating_count: null
@@ -3505,12 +3505,17 @@ podcasts:
   image: https://image.ausha.co/UmjONms2O6yvvssNOdEXazwTxejnYcft1pZ3DXuw_1400x1400.jpeg?t=1768305932
   author: Fabrice Bourdelon
   description: La Box du RSSI est un podcast 🎙️ dédié à la cybersécurité pour les TPE, PME et ETI. Je suis ravi de vous accueillir dans cet espace où nous allons partager, échanger et surtout VULGARISER les…
-  last_episode: '2026-12-16'
-  last_episode_title: '#063 - SAISON 3 - EP.12 - VALERY NAKHAL'
-  last_episode_url: https://podcast.ausha.co/laboxdurssi/063
-  last_episode_audio: https://audio.ausha.co/B1PZL1S0gOJD.mp3?t=1797268825
-  last_episode_duration: 18
+  last_episode: '2026-12-28'
+  last_episode_title: '#064 - SAISON 3 - EP.13 - BERENGERE MADEC'
+  last_episode_url: https://podcast.ausha.co/laboxdurssi/064
+  last_episode_audio: https://audio.ausha.co/0mp8NsXWZ8E7.mp3?t=1798469067
+  last_episode_duration: 19
   episodes:
+  - title: '#064 - SAISON 3 - EP.13 - BERENGERE MADEC'
+    published: '2026-12-28'
+    url: https://podcast.ausha.co/laboxdurssi/064
+    audio: https://audio.ausha.co/0mp8NsXWZ8E7.mp3?t=1798469067
+    duration: 19
   - title: '#063 - SAISON 3 - EP.12 - VALERY NAKHAL'
     published: '2026-12-16'
     url: https://podcast.ausha.co/laboxdurssi/063
@@ -3556,16 +3561,11 @@ podcasts:
     url: https://podcast.ausha.co/laboxdurssi/055
     audio: https://audio.ausha.co/YKg6Lcj2R4mZ.mp3?t=1790604222
     duration: 24
-  - title: '#054 - SAISON 3 - EP.03 - ERIC LAUBACHER'
-    published: '2026-09-24'
-    url: https://podcast.ausha.co/laboxdurssi/054
-    audio: https://audio.ausha.co/YKg6LcxddLam.mp3?t=1790229717
-    duration: 23
   frequency: weekly
-  frequency_days: 8
+  frequency_days: 9
   first_seen: '2026-11-09'
   updated_at: '2026-12-28'
-  episode_count: 64
+  episode_count: 65
   average_duration: 25
   status: active
   community_rating: null
@@ -4811,11 +4811,16 @@ podcasts:
   author: Marc Frédéric GOMEZ
   description: Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.
   last_episode: '2026-12-28'
-  last_episode_title: Ep.830 - Anacron, ARTEX, Mistral AI - Flash info du lundi 28 décembre 2026
-  last_episode_url: https://www.podcastics.com/podcast/episode/ep830-anacron-artex-mistral-ai-flash-info-du-lundi-28-decembre-2026-447459/
-  last_episode_audio: https://track.podcastics.com/7830/447459.mp3
-  last_episode_duration: 20
+  last_episode_title: Ep. 831 - RadioCSIRT la Chanson de Noël
+  last_episode_url: https://www.radiocsirt.org/podcast/episode-830-la-chanson-de-noel/
+  last_episode_audio: https://track.podcastics.com/7830/447478.mp3
+  last_episode_duration: 3
   episodes:
+  - title: Ep. 831 - RadioCSIRT la Chanson de Noël
+    published: '2026-12-28'
+    url: https://www.radiocsirt.org/podcast/episode-830-la-chanson-de-noel/
+    audio: https://track.podcastics.com/7830/447478.mp3
+    duration: 3
   - title: Ep.830 - Anacron, ARTEX, Mistral AI - Flash info du lundi 28 décembre 2026
     published: '2026-12-28'
     url: https://www.podcastics.com/podcast/episode/ep830-anacron-artex-mistral-ai-flash-info-du-lundi-28-decembre-2026-447459/
@@ -4861,16 +4866,11 @@ podcasts:
     url: https://www.radiocsirt.org/podcast/ep-822-windows-http-sys-cisco-f5-et-zyxel-flash-info-du-jeudi-17-decembre-2026/
     audio: https://track.podcastics.com/7830/446285.mp3
     duration: 12
-  - title: Ep.821 - SAP NetWeaver, SimpleHelp - Flash info du mercredi 16 décembre 2026
-    published: '2026-12-16'
-    url: https://www.radiocsirt.org/podcast/ep-821-sap-netweaver-simplehelp-flash-info-du-mercredi-16-decembre-2026/
-    audio: https://track.podcastics.com/7830/446259.mp3
-    duration: 16
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2026-12-28'
-  episode_count: 836
+  episode_count: 837
   average_duration: 14
   status: active
   community_rating: 4.9
@@ -5071,12 +5071,17 @@ podcasts:
   image: https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj
   author: CyberPodcast
   description: CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.
-  last_episode: '2026-12-27'
-  last_episode_title: 'Agentic AI Gone Wrong: OWASP Framework Deep Dive'
-  last_episode_url: https://www.youtube.com/shorts/fzr_ubbg0D0
+  last_episode: '2026-12-28'
+  last_episode_title: 'OWASP Agentic AI Threats Breakdown | Paper Breakdown #19 | OWASP AI Security | CyberPodcast'
+  last_episode_url: https://www.youtube.com/watch?v=rzK24hascuQ
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: 'OWASP Agentic AI Threats Breakdown | Paper Breakdown #19 | OWASP AI Security | CyberPodcast'
+    published: '2026-12-28'
+    url: https://www.youtube.com/watch?v=rzK24hascuQ
+    audio: null
+    duration: null
   - title: 'Agentic AI Gone Wrong: OWASP Framework Deep Dive'
     published: '2026-12-27'
     url: https://www.youtube.com/shorts/fzr_ubbg0D0
@@ -5120,11 +5125,6 @@ podcasts:
   - title: 'How Tor Rewired the Internet | Tor Network Attacks #30 | CyberPodcast'
     published: '2026-12-22'
     url: https://www.youtube.com/watch?v=kuXaRtSB5dA
-    audio: null
-    duration: null
-  - title: 'Agentic AI Threats and Mitigations | Paper Breakdown #18 | OWASP AI Security | CyberPodcast'
-    published: '2026-12-21'
-    url: https://www.youtube.com/watch?v=vRaByS1T2s0
     audio: null
     duration: null
   frequency: daily
@@ -7867,7 +7867,7 @@ podcasts:
   - Alessio Fanelli
   website: https://www.latent.space/
   rss: https://api.substack.com/feed/podcast/1084089.rss
-  youtube: https://www.youtube.com/watch?v=-qR0XiuQCDo
+  youtube: https://www.youtube.com/watch?v=ftEec0Ein6E
   spotify: https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t
   apple_podcast: https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350
   linkedin: null
@@ -8292,12 +8292,17 @@ podcasts:
   image: https://download.softskills.audio/sse-cover-art.png
   author: Jamison Dance and Dave Smith
   description: It takes more than great code to be a great engineer. Soft Skills Engineering is a weekly advice podcast for software developers about the non-technical stuff that goes into being a great software…
-  last_episode: '2026-12-21'
-  last_episode_title: 'Episode 542: I miss cat herding and what do I do at my dying company'
-  last_episode_url: https://softskills.audio/2026/12/21/episode-542-i-miss-cat-herding-and-what-do-i-do-at-my-dying-company/
-  last_episode_audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-542.mp3?source=rss
-  last_episode_duration: 32
+  last_episode: '2026-12-28'
+  last_episode_title: 'Episode 543: Why isn''t everyone doing a startup now and trust as a new manager'
+  last_episode_url: https://softskills.audio/2026/12/28/episode-543-why-isn't-everyone-doing-a-startup-now-and-trust-as-a-new-manager/
+  last_episode_audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-543.mp3?source=rss
+  last_episode_duration: 26
   episodes:
+  - title: 'Episode 543: Why isn''t everyone doing a startup now and trust as a new manager'
+    published: '2026-12-28'
+    url: https://softskills.audio/2026/12/28/episode-543-why-isn't-everyone-doing-a-startup-now-and-trust-as-a-new-manager/
+    audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-543.mp3?source=rss
+    duration: 26
   - title: 'Episode 542: I miss cat herding and what do I do at my dying company'
     published: '2026-12-21'
     url: https://softskills.audio/2026/12/21/episode-542-i-miss-cat-herding-and-what-do-i-do-at-my-dying-company/
@@ -8343,16 +8348,11 @@ podcasts:
     url: https://softskills.audio/2026/10/12/episode-534-i'm-so-bad-at-my-job-and-i've-inherited-a-huge-slop-pile/
     audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-534.mp3?source=rss
     duration: 35
-  - title: 'Episode 533: I''m drowning in AI slop from lazy coworkers'
-    published: '2026-10-05'
-    url: https://softskills.audio/2026/10/05/episode-533-i'm-drowning-in-ai-slop-from-lazy-coworkers/
-    audio: https://dts.podtrac.com/redirect.mp3/download.softskills.audio/sse-533.mp3?source=rss
-    duration: 33
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-28'
-  episode_count: 543
+  episode_count: 544
   average_duration: 33
   status: active
   community_rating: 4.8

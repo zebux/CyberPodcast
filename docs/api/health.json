@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T16:57:12.501102+00:00",
+  "generated_at": "2026-12-29T22:34:58.398714+00:00",
   "mode": "network",
-  "duration_seconds": 7.19,
+  "duration_seconds": 7.55,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -1080,11 +1080,11 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes.m4a.rss"
+          "url": "https://polysecure.ca/general_feed.xml"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/img/logo-itunes.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/c2/62/92c2625c-caac-a046-70cb-2c55ffd902ce/mza_4532122612900430579.jpg/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/447478.mp3"
+          "url": "https://track.podcastics.com/7830/447635.mp3"
         }
       }
     },
@@ -1954,7 +1954,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://feeds.simplecast.com/7y1CbAbN"
+          "url": "https://rss.buzzsprout.com/2658848.rss"
         },
         "image": {
           "status": "unchecked",

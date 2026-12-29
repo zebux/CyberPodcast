@@ -2452,12 +2452,32 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-12-28'
-  last_episode_title: 'Skills d’agents : qui répond des postes déjà exposés ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Skills-dagents--qui-rpond-des-postes-dj-exposs-e3v7hl5
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132416613/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F16b0749b-2062-0a3c-8ff4-07b365ee0284.mp3
-  last_episode_duration: 8
+  last_episode: '2026-12-29'
+  last_episode_title: 'SAP–Pigment : changer de socle sans figer ses clients ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SAPPigment--changer-de-socle-sans-figer-ses-clients-e3vamea
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132519818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fdcc79745-11b4-250a-6267-7d62c98f948c.mp3
+  last_episode_duration: 9
   episodes:
+  - title: 'SAP–Pigment : changer de socle sans figer ses clients ?'
+    published: '2026-12-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SAPPigment--changer-de-socle-sans-figer-ses-clients-e3vamea
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132519818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fdcc79745-11b4-250a-6267-7d62c98f948c.mp3
+    duration: 9
+  - title: 'OpenAI Voyager : R&D partagée ou contrat à l''aveugle ?'
+    published: '2026-12-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-Voyager--RD-partage-ou-contrat--laveugle-e3vambq
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132519738/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fd5a75682-4db4-6bb0-2733-365f2250bfbb.mp3
+    duration: 8
+  - title: 'Palantir au HUD : le vrai coût du double guichet antifraude'
+    published: '2026-12-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Palantir-au-HUD--le-vrai-cot-du-double-guichet-antifraude-e3vam86
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132519622/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fb7e0bdc4-5b5d-10ae-3906-a37f9fb1bb16.mp3
+    duration: 8
+  - title: 'Henry Cavendish : peser la Terre avec du plomb'
+    published: '2026-12-29'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Henry-Cavendish--peser-la-Terre-avec-du-plomb-e3qbm90
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/127309536/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F3d621416-e80b-b73b-45e0-6c596ba3e2c1.mp3
+    duration: 15
   - title: 'Skills d’agents : qui répond des postes déjà exposés ?'
     published: '2026-12-28'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Skills-dagents--qui-rpond-des-postes-dj-exposs-e3v7hl5
@@ -2488,31 +2508,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Deezer--hberger-la-musique-IA-sans-la-recommander-e3v5854
     audio: https://anchor.fm/s/11065f6ec/podcast/play/132341348/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F8bf17454-6e8f-28ae-ddc6-d6c9e042d904.mp3
     duration: 7
-  - title: 'IA autonome : droit sectoriel ou règle commune aux États-Unis ?'
-    published: '2026-12-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/IA-autonome--droit-sectoriel-ou-rgle-commune-aux-tats-Unis-e3v581q
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132341242/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F42673e8e-109a-203c-cfb6-c48966137d79.mp3
-    duration: 7
-  - title: 'Ivanti et Entra : quelle purge face aux secrets dérivés ?'
-    published: '2026-12-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Ivanti-et-Entra--quelle-purge-face-aux-secrets-drivs-e3v57ug
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132341136/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ffdcdeb2f-b219-b88c-ee3a-13d7659d70f1.mp3
-    duration: 8
-  - title: 'LLM juge : faut-il certifier le modèle ou le protocole ?'
-    published: '2026-12-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/LLM-juge--faut-il-certifier-le-modle-ou-le-protocole-e3v57rt
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132341053/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fdc38809a-137a-8494-88d8-cca234b1be2f.mp3
-    duration: 7
-  - title: Saint-Exupéry, l'angle mort des IA
-    published: '2026-12-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Saint-Exupry--langle-mort-des-IA-e3qblpa
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/127309034/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fb8cd5448-c178-6865-134b-62bff451bbd2.mp3
-    duration: 16
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-29'
-  episode_count: 1612
+  episode_count: 1615
   average_duration: 8
   status: active
   community_rating: null
@@ -4585,81 +4585,81 @@ podcasts:
   hosts:
   - Nicolas-Loïc Fortin
   website: https://polysecure.ca/
-  rss: https://polysecure.ca/general_feed.xml
+  rss: https://polysecure.ca/episodes.m4a.rss
   youtube: https://www.youtube.com/@polysecurepodcast
   spotify: https://open.spotify.com/show/2Aal9u7zflmLOEpzhJ5uvu
-  apple_podcast: https://podcasts.apple.com/ca/podcast/polysecure-podcast/id1561084634
+  apple_podcast: https://podcasts.apple.com/fr/podcast/polys%C3%A9cure-podcast/id1561084634?uo=4
   linkedin: null
   deezer: null
   pocket_casts: https://pca.st/piz8zozv
   podcast_addict: https://podcastaddict.com/podcast/polysecure-podcast/3577493
   amazon_music: https://music.amazon.ca/podcasts/de3a7113-ee63-4f8e-9cd7-4f2ad8afcbdd/PolyScure-Podcast
   castbox: https://castbox.fm/ch/4501800
-  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/c2/62/92c2625c-caac-a046-70cb-2c55ffd902ce/mza_4532122612900430579.jpg/600x600bb.jpg
-  author: Nicolas-Loïc Fortin et tous les collaborateurs (info@polysecure.ca)
+  image: https://polysecure.ca/img/logo-itunes.jpg
+  author: info@polysecure.ca (Nicolas-Loïc Fortin et tous les collaborateurs)
   description: Podcast québécois sur la cybersécurité, la vie privée et la sécurité des organisations.
   last_episode: '2026-12-23'
-  last_episode_title: Curieux - No panic! Saine préparation!
+  last_episode_title: Curieux - No panic! Saine préparation! - Parce que... c'est l'épisode 0x37A!
   last_episode_url: https://polysecure.ca/posts/episode-0x890.html
   last_episode_audio: https://polysecure.ca/episodes/PolySecure-0x37A.m4a
-  last_episode_duration: 13
+  last_episode_duration: 9
   episodes:
-  - title: Curieux - No panic! Saine préparation!
+  - title: Curieux - No panic! Saine préparation! - Parce que... c'est l'épisode 0x37A!
     published: '2026-12-23'
     url: https://polysecure.ca/posts/episode-0x890.html
     audio: https://polysecure.ca/episodes/PolySecure-0x37A.m4a
-    duration: 13
-  - title: Teknik - Quantique de Noël
+    duration: 9
+  - title: Teknik - Quantique de Noël - Parce que... c'est l'épisode 0x379!
     published: '2026-12-22'
     url: https://polysecure.ca/posts/episode-0x889.html
     audio: https://polysecure.ca/episodes/PolySecure-0x379.m4a
-    duration: 21
-  - title: Actu - 20 décembre 2026
+    duration: 18
+  - title: Actu - 20 décembre 2026 - Parce que... c'est l'épisode 0x378!
     published: '2026-12-21'
     url: https://polysecure.ca/posts/episode-0x888.html
     audio: https://polysecure.ca/episodes/PolySecure-0x378.m4a
-    duration: 45
-  - title: Curieux - Tarification de surveillance
+    duration: 43
+  - title: Curieux - Tarification de surveillance - Parce que... c'est l'épisode 0x377!
     published: '2026-12-16'
     url: https://polysecure.ca/posts/episode-0x887.html
     audio: https://polysecure.ca/episodes/PolySecure-0x377.m4a
-    duration: 75
-  - title: Teknik - Série l'IA dans les CtF - BlackAlps
+    duration: 76
+  - title: Teknik - Série l'IA dans les CtF - BlackAlps - Parce que... c'est l'épisode 0x376!
     published: '2026-12-15'
     url: https://polysecure.ca/posts/episode-0x886.html
     audio: https://polysecure.ca/episodes/PolySecure-0x376.m4a
-    duration: 28
-  - title: Actu - 13 décembre 2026
+    duration: 25
+  - title: Actu - 13 décembre 2026 - Parce que... c'est l'épisode 0x375!
     published: '2026-12-14'
     url: https://polysecure.ca/posts/episode-0x885.html
     audio: https://polysecure.ca/episodes/PolySecure-0x375.m4a
-    duration: 64
-  - title: Vincetopia - Terrible fours
+    duration: 63
+  - title: Vincetopia - Terrible fours - Parce que... c'est l'épisode 0x374!
     published: '2026-12-09'
     url: https://polysecure.ca/posts/episode-0x884.html
     audio: https://polysecure.ca/episodes/PolySecure-0x374.m4a
-    duration: 78
-  - title: Parce que... c'est la fin du monde selon Cyber Citoyen et Polysécure
+    duration: 80
+  - title: Parce que... c'est la fin du monde selon Cyber Citoyen et Polysécure - Parce que... c'est l'épisode 0x373!
     published: '2026-12-08'
     url: https://polysecure.ca/posts/episode-0x883.html
     audio: https://polysecure.ca/episodes/PolySecure-0x373.m4a
-    duration: 60
-  - title: Actu - 06 décembre 2026
+    duration: 61
+  - title: Actu - 06 décembre 2026 - Parce que... c'est l'épisode 0x372!
     published: '2026-12-07'
     url: https://polysecure.ca/posts/episode-0x882.html
     audio: https://polysecure.ca/episodes/PolySecure-0x372.m4a
-    duration: 58
-  - title: Teknik - Série l'IA dans les CtF - Hackfest 2026
+    duration: 55
+  - title: Teknik - Série l'IA dans les CtF - Hackfest 2026 - Parce que... c'est l'épisode 0x371!
     published: '2026-12-03'
     url: https://polysecure.ca/posts/episode-0x881.html
     audio: https://polysecure.ca/episodes/PolySecure-0x371.m4a
-    duration: 45
+    duration: 42
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2026-12-29'
   episode_count: 889
-  average_duration: 51
+  average_duration: 50
   status: active
   community_rating: 5.0
   community_rating_count: 7
@@ -4676,7 +4676,11 @@ podcasts:
   topics:
   - Cybersécurité
   tags:
-  - Cybersécurité
+  - cybersecurity
+  - infosec
+  - podcast
+  - security
+  - Technology
 - id: purple-voice
   name: Purple Voice
   category:
@@ -5070,11 +5074,16 @@ podcasts:
   author: CyberPodcast
   description: CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.
   last_episode: '2026-12-29'
-  last_episode_title: Can a Tor Exit Node Read Your Messages?
-  last_episode_url: https://www.youtube.com/shorts/3WhBwlYvjTk
+  last_episode_title: 'Unmasking Hidden Servers with a Stopwatch | Tor Network Attacks #31 | CyberPodcast'
+  last_episode_url: https://www.youtube.com/watch?v=9oAhMDxLmUs
   last_episode_audio: null
   last_episode_duration: null
   episodes:
+  - title: 'Unmasking Hidden Servers with a Stopwatch | Tor Network Attacks #31 | CyberPodcast'
+    published: '2026-12-29'
+    url: https://www.youtube.com/watch?v=9oAhMDxLmUs
+    audio: null
+    duration: null
   - title: Can a Tor Exit Node Read Your Messages?
     published: '2026-12-29'
     url: https://www.youtube.com/shorts/3WhBwlYvjTk
@@ -5118,11 +5127,6 @@ podcasts:
   - title: OWASP Agentic AI Security Framework Breakdown
     published: '2026-12-23'
     url: https://www.youtube.com/shorts/x8Vv_lRKX-8
-    audio: null
-    duration: null
-  - title: OWASP Agentic AI Security Framework Breakdown
-    published: '2026-12-22'
-    url: https://www.youtube.com/shorts/6EHwZX6AQA8
     audio: null
     duration: null
   frequency: daily
@@ -6562,12 +6566,17 @@ podcasts:
   image: https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png
   author: Software Engineering Daily
   description: Technical interviews about software topics.
-  last_episode: '2026-12-24'
-  last_episode_title: Physics Systems in Games
-  last_episode_url: https://softwareengineeringdaily.com/podcasts/physics-systems-in-games/
-  last_episode_audio: https://media.transistor.fm/6bdea236/75c086a1.mp3
-  last_episode_duration: 53
+  last_episode: '2026-12-29'
+  last_episode_title: Perplexity’s AI Agent Infrastructure
+  last_episode_url: https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/
+  last_episode_audio: https://media.transistor.fm/f9adb0b1/7d6520fd.mp3
+  last_episode_duration: 28
   episodes:
+  - title: Perplexity’s AI Agent Infrastructure
+    published: '2026-12-29'
+    url: https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/
+    audio: https://media.transistor.fm/f9adb0b1/7d6520fd.mp3
+    duration: 28
   - title: Physics Systems in Games
     published: '2026-12-24'
     url: https://softwareengineeringdaily.com/podcasts/physics-systems-in-games/
@@ -6613,13 +6622,8 @@ podcasts:
     url: https://softwareengineeringdaily.com/podcasts/temporal-and-durable-execution-for-ai-agents/
     audio: https://media.transistor.fm/9d768b37/782f9b88.mp3
     duration: 47
-  - title: Steve Yegge on Building Software Factories
-    published: '2026-11-24'
-    url: https://softwareengineeringdaily.com/podcasts/steve-yegge-on-building-software-factories/
-    audio: https://media.transistor.fm/b159157f/bd5804ae.mp3
-    duration: 60
-  frequency: daily
-  frequency_days: 2
+  frequency: weekly
+  frequency_days: 5
   first_seen: '2026-11-09'
   updated_at: '2026-12-29'
   episode_count: 104

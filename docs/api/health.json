@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T08:58:57.013615+00:00",
+  "generated_at": "2026-12-29T16:57:12.501102+00:00",
   "mode": "network",
-  "duration_seconds": 9.86,
+  "duration_seconds": 7.19,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132416613/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F16b0749b-2062-0a3c-8ff4-07b365ee0284.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132519818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fdcc79745-11b4-250a-6267-7d62c98f948c.mp3"
         }
       }
     },
@@ -1080,11 +1080,11 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/general_feed.xml"
+          "url": "https://polysecure.ca/episodes.m4a.rss"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/c2/62/92c2625c-caac-a046-70cb-2c55ffd902ce/mza_4532122612900430579.jpg/600x600bb.jpg"
+          "url": "https://polysecure.ca/img/logo-itunes.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1548,7 +1548,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/6bdea236/75c086a1.mp3"
+          "url": "https://media.transistor.fm/f9adb0b1/7d6520fd.mp3"
         }
       }
     },

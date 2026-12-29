@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T18:01:14.577232+00:00",
+  "generated_at": "2026-12-29T01:36:14.060296+00:00",
   "total": 86,
-  "total_episodes": 26481,
+  "total_episodes": 26483,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
@@ -22,7 +22,7 @@
     "Spotify for Creators": 10,
     "Audiomeans": 5,
     "Libsyn": 5,
-    "Buzzsprout": 2,
+    "Buzzsprout": 3,
     "Fireside": 5,
     "FeedBurner": 1,
     "Riverside": 1,
@@ -32,7 +32,7 @@
     "Podcastics": 1,
     "Zencastr": 1,
     "Spreaker": 3,
-    "Simplecast": 2,
+    "Simplecast": 1,
     "Podhome": 2,
     "Substack": 1,
     "Megaphone": 1
@@ -87,7 +87,7 @@
     "Blue Team": 1,
     "DFIR": 1,
     "OSINT": 1,
-    "Développement": 20,
+    "Développement": 19,
     "Java": 1,
     "Développement Web": 1,
     "C++": 1,
@@ -143,7 +143,7 @@
     "Blue Team": 1,
     "DFIR": 1,
     "OSINT": 1,
-    "Développement": 20,
+    "Développement": 19,
     "Java": 1,
     "Développement Web": 1,
     "C++": 1,
@@ -159,5 +159,5 @@
     "Qualité logicielle": 1,
     "DevSecOps": 1
   },
-  "latest_episode": "2026-12-28"
+  "latest_episode": "2026-12-29"
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T18:01:14.487069+00:00",
+  "generated_at": "2026-12-29T01:36:13.944117+00:00",
   "mode": "network",
-  "duration_seconds": 7.72,
+  "duration_seconds": 10.68,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132416516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F00a9d59d-fdb0-d6e2-65e9-71d2c7a678f2.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132337463/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ffe9cefc0-7b93-02cd-b660-2c0f60efcc81.mp3"
         }
       }
     },
@@ -1958,11 +1958,11 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://image.simplecastcdn.com/images/d4c323fd-afaa-4b98-9a29-0b4c80b447b9/b878e177-a030-42aa-8e43-31f7f24c91cd/3000x3000/maintainable-curl.jpg?aid=rss_feed"
+          "url": "https://storage.buzzsprout.com/y9mym9yykfx18tggnitf5e4cner9?.jpg"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://cdn.simplecast.com/media/audio/transcoded/fa45096d-ed10-4a46-90b7-c2a148ae728a/8009a438-929c-46f2-815a-840a5135defe/episodes/audio/group/4e69c04a-71e0-4ddf-9d5f-43d020652596/group-item/70d82eaa-e6db-4054-94cb-e16253dfc1d1/128_default_tc.mp3?aid=rss_feed&feed=7y1CbAbN"
+          "url": "https://www.buzzsprout.com/2658848/episodes/20333487-mark-stringer-software-costs-more-than-we-want-to-admit.mp3"
         }
       }
     },

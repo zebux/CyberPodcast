@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T22:34:58.398714+00:00",
+  "generated_at": "2026-12-30T03:13:11.948352+00:00",
   "mode": "network",
-  "duration_seconds": 7.55,
+  "duration_seconds": 7.21,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -45,7 +45,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://feeds.acast.com/public/shows/on-azure-grave-onag"
+          "url": "https://feeds.acast.com/public/shows/649866b28b68980011d7f955"
         },
         "image": {
           "status": "unchecked",
@@ -559,7 +559,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/9c0ae662-daf1-4151-a3ad-3ea803db9592.mp3"
+          "url": "https://aphid.fireside.fm/d/1437767933/305e3275-6919-4ed2-9ca1-b21e0cf904b2/fa046578-ba79-431f-a84a-609c9b37611c.mp3"
         }
       }
     },
@@ -1088,7 +1088,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://polysecure.ca/episodes/PolySecure-0x37A.m4a"
+          "url": "https://polysecure.ca/episodes/PolySecure-0x37B.m4a"
         }
       }
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:02:05.517700+00:00",
+  "generated_at": "2026-12-30T18:22:18.950485+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3116,11 +3116,53 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-30",
-      "last_episode_title": "Justice en Californie : certifier l'outil ou le mémoire ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Justice-en-Californie--certifier-loutil-ou-le-mmoire-e3vd5kl",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132600917/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F9a587f74-99c9-43cd-6950-83ab655a5129.mp3",
-      "last_episode_duration": 7,
+      "last_episode_title": "K-agent : standard ouvert ou péage d'accès aux paiements ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/K-agent--standard-ouvert-ou-page-daccs-aux-paiements-e3vd9uc",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132605324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F632c1924-8fe6-bea5-9e5a-a56572bfc825.mp3",
+      "last_episode_duration": 8,
       "episodes": [
+        {
+          "title": "K-agent : standard ouvert ou péage d'accès aux paiements ?",
+          "published": "2026-12-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/K-agent--standard-ouvert-ou-page-daccs-aux-paiements-e3vd9uc",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132605324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F632c1924-8fe6-bea5-9e5a-a56572bfc825.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Colorado et IA : diligence globale ou devoirs ciblés ?",
+          "published": "2026-12-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Colorado-et-IA--diligence-globale-ou-devoirs-cibls-e3vd6ul",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132602261/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F42ecc72a-054f-285d-fede-91e241c8c924.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Agents acheteurs : transparence ou fournisseurs masqués ?",
+          "published": "2026-12-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-acheteurs--transparence-ou-fournisseurs-masqus-e3vd62s",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132601372/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F9bf842d0-da03-53db-0cfa-3e68e4338bbe.mp3",
+          "duration": 7
+        },
+        {
+          "title": "AWS–Blackstone : le vrai prix des 4,3 Md$ de cash",
+          "published": "2026-12-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AWSBlackstone--le-vrai-prix-des-4-3-Md-de-cash-e3vd60g",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132601296/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F02bb0479-8df0-57a8-2f0f-631dc2ccc044.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Management par IA : qui paie les demandes gratuites ?",
+          "published": "2026-12-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Management-par-IA--qui-paie-les-demandes-gratuites-e3vd5ol",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132601045/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fbc044ee6-fdcc-08e6-df4b-0012049ffe25.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Axon : le rabais justifie-t-il 10 ans d’achat groupé ?",
+          "published": "2026-12-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Axon--le-rabais-justifie-t-il-10-ans-dachat-group-e3vd5mk",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132600980/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F3b805481-6fd5-f8b4-9204-78e338635459.mp3",
+          "duration": 8
+        },
         {
           "title": "Justice en Californie : certifier l'outil ou le mémoire ?",
           "published": "2026-12-30",
@@ -3148,55 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SAPPigment--changer-de-socle-sans-figer-ses-clients-e3vamea",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132519818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fdcc79745-11b4-250a-6267-7d62c98f948c.mp3",
           "duration": 9
-        },
-        {
-          "title": "OpenAI Voyager : R&D partagée ou contrat à l'aveugle ?",
-          "published": "2026-12-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/OpenAI-Voyager--RD-partage-ou-contrat--laveugle-e3vambq",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132519738/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fd5a75682-4db4-6bb0-2733-365f2250bfbb.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Palantir au HUD : le vrai coût du double guichet antifraude",
-          "published": "2026-12-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Palantir-au-HUD--le-vrai-cot-du-double-guichet-antifraude-e3vam86",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132519622/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fb7e0bdc4-5b5d-10ae-3906-a37f9fb1bb16.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Henry Cavendish : peser la Terre avec du plomb",
-          "published": "2026-12-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Henry-Cavendish--peser-la-Terre-avec-du-plomb-e3qbm90",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127309536/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F3d621416-e80b-b73b-45e0-6c596ba3e2c1.mp3",
-          "duration": 15
-        },
-        {
-          "title": "Skills d’agents : qui répond des postes déjà exposés ?",
-          "published": "2026-12-28",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Skills-dagents--qui-rpond-des-postes-dj-exposs-e3v7hl5",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132416613/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F16b0749b-2062-0a3c-8ff4-07b365ee0284.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Mistral Vibe : la sandbox cloud protège-t-elle votre code ?",
-          "published": "2026-12-28",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mistral-Vibe--la-sandbox-cloud-protge-t-elle-votre-code-e3v7hi4",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132416516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F00a9d59d-fdb0-d6e2-65e9-71d2c7a678f2.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Citations IA : quand une vraie source crée une fausse preuve",
-          "published": "2026-12-28",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Citations-IA--quand-une-vraie-source-cre-une-fausse-preuve-e3v7he0",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132416384/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F977df71a-4473-9fcd-e9f0-4e22e2513e99.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-30",
-      "episode_count": 1618,
+      "episode_count": 1624,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,
@@ -5561,7 +5561,7 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Cybersécurité"
+        "HarfangLab"
       ]
     },
     {
@@ -5670,7 +5670,7 @@
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-30",
-      "episode_count": 300,
+      "episode_count": 302,
       "average_duration": 23,
       "status": "active",
       "community_rating": 4.8,
@@ -6112,12 +6112,19 @@
       "image": "https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png",
       "author": "Marc Frédéric GOMEZ",
       "description": "Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.",
-      "last_episode": "2026-12-29",
-      "last_episode_title": "Ep.832 - SonicWall SMA1000, UI-TARS - Flash info du mardi 29 décembre 2026",
-      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-832-sonicwall-sma1000-ui-tars-flash-info-du-mardi-29-decembre-2026/",
-      "last_episode_audio": "https://track.podcastics.com/7830/447635.mp3",
-      "last_episode_duration": 14,
+      "last_episode": "2026-12-30",
+      "last_episode_title": "Ep.833 - Citrix Endpoint Management, Dataiku Cloud - Flash info du mercredi 30 décembre 2026",
+      "last_episode_url": "https://www.radiocsirt.org/podcast/ep-833-citrix-endpoint-management-dataiku-cloud-flash-info-du-mercredi-30-decembre-2026/",
+      "last_episode_audio": "https://track.podcastics.com/7830/447673.mp3",
+      "last_episode_duration": 15,
       "episodes": [
+        {
+          "title": "Ep.833 - Citrix Endpoint Management, Dataiku Cloud - Flash info du mercredi 30 décembre 2026",
+          "published": "2026-12-30",
+          "url": "https://www.radiocsirt.org/podcast/ep-833-citrix-endpoint-management-dataiku-cloud-flash-info-du-mercredi-30-decembre-2026/",
+          "audio": "https://track.podcastics.com/7830/447673.mp3",
+          "duration": 15
+        },
         {
           "title": "Ep.832 - SonicWall SMA1000, UI-TARS - Flash info du mardi 29 décembre 2026",
           "published": "2026-12-29",
@@ -6180,20 +6187,13 @@
           "url": "https://www.radiocsirt.org/podcast/ep-824-mitel-micollab-acronis-backup-flash-info-du-lundi-21-decembre-2026/",
           "audio": "https://track.podcastics.com/7830/446688.mp3",
           "duration": 20
-        },
-        {
-          "title": "Ep.823 - Barracuda ESG, Drupal Core - Flash info du vendredi 18 décembre 2026",
-          "published": "2026-12-18",
-          "url": "https://www.radiocsirt.org/podcast/ep-823-barracuda-esg-drupal-core-flash-info-du-vendredi-18-decembre-2026/",
-          "audio": "https://track.podcastics.com/7830/446479.mp3",
-          "duration": 14
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-30",
-      "episode_count": 838,
+      "episode_count": 839,
       "average_duration": 14,
       "status": "active",
       "community_rating": 4.9,

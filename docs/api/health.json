@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T18:22:18.846455+00:00",
+  "generated_at": "2026-12-30T23:53:15.478476+00:00",
   "mode": "network",
-  "duration_seconds": 7.81,
+  "duration_seconds": 11.0,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132605324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F632c1924-8fe6-bea5-9e5a-a56572bfc825.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132605391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fd635d948-446a-f9ed-5c8b-ba793212f5c4.mp3"
         }
       }
     },
@@ -766,7 +766,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/435c0d58/podcast/play/123955240/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-8%2F5e384d63-1a22-ad7f-7c24-2dcb0b15f599.mp3"
+          "url": "https://anchor.fm/s/435c0d58/podcast/play/132659735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F49f4f28f-c616-9624-d6dc-0d4d5482cf2a.mp3"
         }
       }
     },
@@ -1640,7 +1640,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/510/glazing-dux.mp3"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/511/michaels-predictions-for-2027.mp3"
         }
       }
     },
@@ -1663,7 +1663,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/574/ai-agents-python-vs.-black-hole-jets.mp3?v=2"
+          "url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/575/designing-large-django-applications.mp3?v=2"
         }
       }
     },

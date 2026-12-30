@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:22:18.950485+00:00",
+  "generated_at": "2026-12-30T23:53:15.572411+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3116,11 +3116,18 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2026-12-30",
-      "last_episode_title": "K-agent : standard ouvert ou péage d'accès aux paiements ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/K-agent--standard-ouvert-ou-page-daccs-aux-paiements-e3vd9uc",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132605324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F632c1924-8fe6-bea5-9e5a-a56572bfc825.mp3",
+      "last_episode_title": "SK hynix : 10 Md$ en Bourse sans sortir du même cycle ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SK-hynix--10-Md-en-Bourse-sans-sortir-du-mme-cycle-e3vda0f",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132605391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fd635d948-446a-f9ed-5c8b-ba793212f5c4.mp3",
       "last_episode_duration": 8,
       "episodes": [
+        {
+          "title": "SK hynix : 10 Md$ en Bourse sans sortir du même cycle ?",
+          "published": "2026-12-30",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SK-hynix--10-Md-en-Bourse-sans-sortir-du-mme-cycle-e3vda0f",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132605391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fd635d948-446a-f9ed-5c8b-ba793212f5c4.mp3",
+          "duration": 8
+        },
         {
           "title": "K-agent : standard ouvert ou péage d'accès aux paiements ?",
           "published": "2026-12-30",
@@ -3183,20 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Kevin-Mitnick--le-pirate-qui-parlait-aux-gens-e3qcct2",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127332706/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-12%2F961610e2-0930-eb7f-5d55-7f89ca54c3ea.mp3",
           "duration": 16
-        },
-        {
-          "title": "SAP–Pigment : changer de socle sans figer ses clients ?",
-          "published": "2026-12-29",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SAPPigment--changer-de-socle-sans-figer-ses-clients-e3vamea",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132519818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fdcc79745-11b4-250a-6267-7d62c98f948c.mp3",
-          "duration": 9
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-30",
-      "episode_count": 1624,
+      "episode_count": 1625,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,
@@ -4083,12 +4083,19 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/11201062/11201062-1610393629389-b04e93ff7d159.jpg",
       "author": "mpgn",
       "description": "Bienvenue sur le podcast francophone Hack'n Speak ! Notre but est de partager la voix de nos 'hacker' à travers leurs outils / recherches.",
-      "last_episode": "2026-08-24",
-      "last_episode_title": "0x38 Mizu | Recherche de 0days et XSS dans dompurify",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/hacknspeak/episodes/0x38-Mizu--Recherche-de-0days-et-XSS-dans-dompurify-e3n5aj8",
-      "last_episode_audio": "https://anchor.fm/s/435c0d58/podcast/play/123955240/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-8%2F5e384d63-1a22-ad7f-7c24-2dcb0b15f599.mp3",
-      "last_episode_duration": 78,
+      "last_episode": "2026-12-30",
+      "last_episode_title": "0x39 Entrypoint | Une conférence, un training IA, du CodeQL",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/hacknspeak/episodes/0x39-Entrypoint--Une-confrence--un-training-IA--du-CodeQL-e3vev2n",
+      "last_episode_audio": "https://anchor.fm/s/435c0d58/podcast/play/132659735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F49f4f28f-c616-9624-d6dc-0d4d5482cf2a.mp3",
+      "last_episode_duration": 74,
       "episodes": [
+        {
+          "title": "0x39 Entrypoint | Une conférence, un training IA, du CodeQL",
+          "published": "2026-12-30",
+          "url": "https://podcasters.spotify.com/pod/show/hacknspeak/episodes/0x39-Entrypoint--Une-confrence--un-training-IA--du-CodeQL-e3vev2n",
+          "audio": "https://anchor.fm/s/435c0d58/podcast/play/132659735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F49f4f28f-c616-9624-d6dc-0d4d5482cf2a.mp3",
+          "duration": 74
+        },
         {
           "title": "0x38 Mizu | Recherche de 0days et XSS dans dompurify",
           "published": "2026-08-24",
@@ -4151,21 +4158,14 @@
           "url": "https://podcasters.spotify.com/pod/show/hacknspeak/episodes/0x30-Un-jeu--une-qute--un-ctf-laventure-commence--barbhack-e39koi4",
           "audio": "https://anchor.fm/s/435c0d58/podcast/play/109780996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F97047b9c-53c7-20f5-0649-8bc59f64b443.mp3",
           "duration": 60
-        },
-        {
-          "title": "0x2F Doomer | Du bugbounty, de l'IA, un parcours atypique",
-          "published": "2025-07-30",
-          "url": "https://podcasters.spotify.com/pod/show/hacknspeak/episodes/0x2F-Doomer--Du-bugbounty--de-lIA--un-parcours-atypique-e367h9j",
-          "audio": "https://anchor.fm/s/435c0d58/podcast/play/106201843/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-30%2Fdadec7ab-f8c0-a468-168f-09a77f849be6.mp3",
-          "duration": 54
         }
       ],
       "frequency": "monthly",
       "frequency_days": 36,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-30",
-      "episode_count": 58,
-      "average_duration": 53,
+      "episode_count": 59,
+      "average_duration": 54,
       "status": "active",
       "community_rating": 4.8,
       "community_rating_count": 23,
@@ -8854,12 +8854,19 @@
       "image": "https://cdn.pythonbytes.fm/static/img/podcast-theme-img_3000.jpg",
       "author": "Michael Kennedy",
       "description": "Developer headlines delivered directly to your earbuds",
-      "last_episode": "2026-12-22",
-      "last_episode_title": "#510 Glazing dux",
-      "last_episode_url": "https://pythonbytes.fm/episodes/show/510/glazing-dux",
-      "last_episode_audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/510/glazing-dux.mp3",
-      "last_episode_duration": 35,
+      "last_episode": "2026-12-30",
+      "last_episode_title": "#511 Michael's Predictions for 2027",
+      "last_episode_url": "https://pythonbytes.fm/episodes/show/511/michaels-predictions-for-2027",
+      "last_episode_audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/511/michaels-predictions-for-2027.mp3",
+      "last_episode_duration": 17,
       "episodes": [
+        {
+          "title": "#511 Michael's Predictions for 2027",
+          "published": "2026-12-30",
+          "url": "https://pythonbytes.fm/episodes/show/511/michaels-predictions-for-2027",
+          "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/511/michaels-predictions-for-2027.mp3",
+          "duration": 17
+        },
         {
           "title": "#510 Glazing dux",
           "published": "2026-12-22",
@@ -8922,20 +8929,13 @@
           "url": "https://pythonbytes.fm/episodes/show/502/introducing-chameleon-rs",
           "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/502/introducing-chameleon-rs.mp3",
           "duration": 34
-        },
-        {
-          "title": "#501 A Nod to Sir-Mix-Alot",
-          "published": "2026-10-20",
-          "url": "https://pythonbytes.fm/episodes/show/501/a-nod-to-sir-mix-alot",
-          "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/pythonbytes.fm/episodes/download/501/a-nod-to-sir-mix-alot.mp3",
-          "duration": 38
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-30",
-      "episode_count": 510,
+      "episode_count": 511,
       "average_duration": 33,
       "status": "active",
       "community_rating": 4.7,
@@ -8979,12 +8979,19 @@
       "image": "https://cdn-podcast.talkpython.fm/static/img/talk-python-3000.jpg",
       "author": "Michael Kennedy",
       "description": "The podcast for Python developers, data scientists, and AI builders",
-      "last_episode": "2026-12-22",
-      "last_episode_title": "#574: AI Agents + Python vs. Black Hole Jets",
-      "last_episode_url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets",
-      "last_episode_audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/574/ai-agents-python-vs.-black-hole-jets.mp3?v=2",
+      "last_episode": "2026-12-30",
+      "last_episode_title": "#575: Designing Large Django Applications",
+      "last_episode_url": "https://talkpython.fm/episodes/show/575/designing-large-django-applications",
+      "last_episode_audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/575/designing-large-django-applications.mp3?v=2",
       "last_episode_duration": 63,
       "episodes": [
+        {
+          "title": "#575: Designing Large Django Applications",
+          "published": "2026-12-30",
+          "url": "https://talkpython.fm/episodes/show/575/designing-large-django-applications",
+          "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/575/designing-large-django-applications.mp3?v=2",
+          "duration": 63
+        },
         {
           "title": "#574: AI Agents + Python vs. Black Hole Jets",
           "published": "2026-12-22",
@@ -9047,21 +9054,14 @@
           "url": "https://talkpython.fm/episodes/show/566/state-of-the-art-in-python-2026",
           "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/566/state-of-the-art-in-python-2026.mp3?v=2",
           "duration": 65
-        },
-        {
-          "title": "#565: Tachyon, Python 3.15's Built-in Sampling Profiler",
-          "published": "2026-10-02",
-          "url": "https://talkpython.fm/episodes/show/565/tachyon-python-3.15s-built-in-sampling-profiler",
-          "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/565/tachyon-python-3.15s-built-in-sampling-profiler.mp3",
-          "duration": 88
         }
       ],
       "frequency": "weekly",
       "frequency_days": 8,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-30",
-      "episode_count": 573,
-      "average_duration": 65,
+      "episode_count": 574,
+      "average_duration": 64,
       "status": "active",
       "community_rating": 4.8,
       "community_rating_count": 588,
@@ -10001,7 +10001,7 @@
       ],
       "website": "https://www.latent.space/",
       "rss": "https://api.substack.com/feed/podcast/1084089.rss",
-      "youtube": "https://www.youtube.com/watch?v=ftEec0Ein6E",
+      "youtube": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
       "spotify": "https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350",
       "linkedin": null,

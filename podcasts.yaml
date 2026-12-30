@@ -114,7 +114,7 @@ podcasts:
   hosts:
   - Arnaud Morvillier
   website: https://shows.acast.com/on-azure-grave-onag
-  rss: https://feeds.acast.com/public/shows/649866b28b68980011d7f955
+  rss: https://feeds.acast.com/public/shows/on-azure-grave-onag
   youtube: https://www.youtube.com/@grow-unaA
   spotify: null
   apple_podcast: https://podcasts.apple.com/fr/podcast/on-azure-grave-onag/id1694255772?uo=4
@@ -2452,12 +2452,27 @@ podcasts:
   image: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
-  last_episode: '2026-12-29'
-  last_episode_title: 'SAP–Pigment : changer de socle sans figer ses clients ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SAPPigment--changer-de-socle-sans-figer-ses-clients-e3vamea
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132519818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fdcc79745-11b4-250a-6267-7d62c98f948c.mp3
-  last_episode_duration: 9
+  last_episode: '2026-12-30'
+  last_episode_title: 'Justice en Californie : certifier l''outil ou le mémoire ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Justice-en-Californie--certifier-loutil-ou-le-mmoire-e3vd5kl
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132600917/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F9a587f74-99c9-43cd-6950-83ab655a5129.mp3
+  last_episode_duration: 7
   episodes:
+  - title: 'Justice en Californie : certifier l''outil ou le mémoire ?'
+    published: '2026-12-30'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Justice-en-Californie--certifier-loutil-ou-le-mmoire-e3vd5kl
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132600917/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F9a587f74-99c9-43cd-6950-83ab655a5129.mp3
+    duration: 7
+  - title: 'Ansible Galaxy hors ligne : quel seuil pour rouvrir ?'
+    published: '2026-12-30'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Ansible-Galaxy-hors-ligne--quel-seuil-pour-rouvrir-e3vd5ih
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132600849/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F8e89baad-ff2c-63a3-8946-da7787dc4944.mp3
+    duration: 8
+  - title: 'Kevin Mitnick : le pirate qui parlait aux gens'
+    published: '2026-12-30'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Kevin-Mitnick--le-pirate-qui-parlait-aux-gens-e3qcct2
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/127332706/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-12%2F961610e2-0930-eb7f-5d55-7f89ca54c3ea.mp3
+    duration: 16
   - title: 'SAP–Pigment : changer de socle sans figer ses clients ?'
     published: '2026-12-29'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SAPPigment--changer-de-socle-sans-figer-ses-clients-e3vamea
@@ -2493,26 +2508,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Citations-IA--quand-une-vraie-source-cre-une-fausse-preuve-e3v7he0
     audio: https://anchor.fm/s/11065f6ec/podcast/play/132416384/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F977df71a-4473-9fcd-e9f0-4e22e2513e99.mp3
     duration: 7
-  - title: 'AI Act : le vrai prix d''un bac à sable sans certification'
-    published: '2026-12-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AI-Act--le-vrai-prix-dun-bac--sable-sans-certification-e3v7hai
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132416274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2Fe86590c8-2375-6d22-6805-1840318005bd.mp3
-    duration: 7
-  - title: 'Hayek face à l’IA : le calcul peut-il remplacer les prix ?'
-    published: '2026-12-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Hayek-face--lIA--le-calcul-peut-il-remplacer-les-prix-e3v5b47
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132344391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F8371529f-3d4a-d45a-fcaf-76f349151d8b.mp3
-    duration: 7
-  - title: 'Deezer : héberger la musique IA sans la recommander ?'
-    published: '2026-12-28'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Deezer--hberger-la-musique-IA-sans-la-recommander-e3v5854
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132341348/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F8bf17454-6e8f-28ae-ddc6-d6c9e042d904.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2026-12-30'
-  episode_count: 1615
+  episode_count: 1618
   average_duration: 8
   status: active
   community_rating: null
@@ -4374,7 +4374,7 @@ podcasts:
   topics:
   - Cybersécurité
   tags:
-  - HarfangLab
+  - Cybersécurité
 - id: nolimitsecu
   name: NoLimitSecu
   category:
@@ -4457,7 +4457,7 @@ podcasts:
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-30'
-  episode_count: 302
+  episode_count: 300
   average_duration: 23
   status: active
   community_rating: 4.8
@@ -5827,12 +5827,17 @@ podcasts:
   image: https://static.audiomeans.fr/img/podcast/b0f6c0ee-41d3-4406-9d0c-7ef45174c4b8.jpg
   author: Bruno Soulez | Orso Media
   description: 'If This Then Dev, c''est le podcast D.E.V : Différent, Extraordinaire et Visionnaire. Un podcast qui veut résoudre le problème avant de passer au dev. Chaque semaine Bruno Soulez reçoit un expert pour…'
-  last_episode: '2026-12-23'
-  last_episode_title: '#REDIFF 344.src - Pas de cloud sans casserole, bricoler pour 35 000 utilisateurs - Julien Briault'
+  last_episode: '2026-12-30'
+  last_episode_title: '#REDIFF 359.src - Ne rien lâcher - Houleymatou Baldé'
   last_episode_url: https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/388-19d409e54a3c
-  last_episode_audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/8e9032b3-d9c5-48b7-b3de-ff31be446542.mp3?_=1797954249
-  last_episode_duration: 58
+  last_episode_audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/cb027330-6209-4144-ab95-d9d39c923998.mp3?_=1798553749
+  last_episode_duration: 75
   episodes:
+  - title: '#REDIFF 359.src - Ne rien lâcher - Houleymatou Baldé'
+    published: '2026-12-30'
+    url: null
+    audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/cb027330-6209-4144-ab95-d9d39c923998.mp3?_=1798553749
+    duration: 75
   - title: '#REDIFF 344.src - Pas de cloud sans casserole, bricoler pour 35 000 utilisateurs - Julien Briault'
     published: '2026-12-23'
     url: null
@@ -5878,16 +5883,11 @@ podcasts:
     url: https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/381-83c5b350b8b0
     audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/7f6177aa-a4f3-4ae9-a71b-83c5b350b8b0.mp3?_=1792497680
     duration: 71
-  - title: '#380.src - Hookdeck: La fausse simplicité des webhooks avec Alexandre Bouchard'
-    published: '2026-10-14'
-    url: https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/380-5e58e53171c0
-    audio: https://audio.audiomeans.fr/file/EnfpQtbvlS/6755f068-6c42-487b-bc07-5e58e53171c0.mp3?_=1791892908
-    duration: 56
   frequency: weekly
   frequency_days: 7
   first_seen: '2026-11-09'
   updated_at: '2026-12-30'
-  episode_count: 770
+  episode_count: 771
   average_duration: 61
   status: active
   community_rating: 4.8
@@ -6020,7 +6020,7 @@ podcasts:
   rss: https://feed.ausha.co/aOeG3uNw2QrW
   youtube: https://www.youtube.com/@alec-agile-gardener
   spotify: https://open.spotify.com/show/0btVq1hBSKAgsLTuSFecLO
-  apple_podcast: https://podcasts.apple.com/fr/podcast/la-cave/id1788778471
+  apple_podcast: https://podcasts.apple.com/fr/podcast/la-cave/id1788778471?uo=4
   linkedin: null
   deezer: null
   pocket_casts: https://pca.st/y1g74mgc

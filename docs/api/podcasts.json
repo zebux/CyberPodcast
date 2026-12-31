@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:23:13.420238+00:00",
+  "generated_at": "2026-12-31T12:38:05.397040+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -753,8 +753,8 @@
       "podcast_addict": "https://podcastaddict.com/podcast/kubernetes-podcast-from-google/4163686",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://static.libsyn.com/p/assets/a/3/a/a/a3aa4f08236059f5e55e3c100dce7605/NewKPodRoboWhite-20240924-1zwoxpn1sl.png",
-      "author": "Kubernetes Podcast from Google",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/78/42/36/784236c0-b441-3db2-ae4e-57dcc734b308/mza_2882128528000141409.png/600x600bb.jpg",
+      "author": "Abdel Sghiouar, Kaslin Fields",
       "description": "A biweekly podcast focused on what's happening in the Kubernetes community We cover Kubernetes, cloud-native applications, and other developments in the…",
       "last_episode": "2026-12-16",
       "last_episode_title": "Kubernetes 1.38, with Sreeram Venkitesh",
@@ -849,7 +849,6 @@
         "YouTube"
       ],
       "topics": [
-        "Cloud",
         "Kubernetes"
       ],
       "tags": [
@@ -1793,7 +1792,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/google-cloud-platform-podcast/3731780",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://static.libsyn.com/p/assets/3/c/3/b/3c3b13ac1fc67854e5bbc093207a2619/logo_large.png",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/8f/d5/43/8fd54373-cb93-adf3-841a-6923eefe0376/mza_18393106223822762955.png/600x600bb.jpg",
       "author": "Google Cloud Platform",
       "description": "The Google Cloud Platform Podcast, coming to you every week. Discussing everything on Google Cloud Platform from App Engine to BigQuery.",
       "last_episode": "2023-11-16",
@@ -1877,9 +1876,9 @@
       "frequency_days": 21,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-31",
-      "episode_count": 335,
+      "episode_count": 334,
       "average_duration": 35,
-      "status": "archived",
+      "status": "active",
       "community_rating": 4.6,
       "community_rating_count": 102,
       "platform": "Libsyn",
@@ -2154,11 +2153,15 @@
         "Pocket Casts"
       ],
       "topics": [
-        "Cloud"
+        "Cloud",
+        "AWS",
+        "Azure",
+        "DevOps",
+        "Réseau"
       ],
       "tags": [
-        "Cloud",
-        "Infrastructure"
+        "Azure",
+        "AWS"
       ]
     },
     {
@@ -3111,12 +3114,47 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-30",
-      "last_episode_title": "SK hynix : 10 Md$ en Bourse sans sortir du même cycle ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SK-hynix--10-Md-en-Bourse-sans-sortir-du-mme-cycle-e3vda0f",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132605391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fd635d948-446a-f9ed-5c8b-ba793212f5c4.mp3",
-      "last_episode_duration": 8,
+      "last_episode": "2026-12-31",
+      "last_episode_title": "Hôpital connecté : 14 min gagnées, 179 alertes par lit ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Hpital-connect--14-min-gagnes--179-alertes-par-lit-e3vg41r",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132697595/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F23660e9e-95e9-63cf-c473-eaa442bfb35c.mp3",
+      "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "Hôpital connecté : 14 min gagnées, 179 alertes par lit ?",
+          "published": "2026-12-31",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Hpital-connect--14-min-gagnes--179-alertes-par-lit-e3vg41r",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132697595/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F23660e9e-95e9-63cf-c473-eaa442bfb35c.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Recrutement tech : traces d'agents, preuve ou privilège ?",
+          "published": "2026-12-31",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Recrutement-tech--traces-dagents--preuve-ou-privilge-e3vg3k7",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132697159/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2Fa393d3c1-c84d-2f2d-25d8-8d198f770599.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Google Green Light : fluidifier le trafic ou choisir sa ville ?",
+          "published": "2026-12-31",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Google-Green-Light--fluidifier-le-trafic-ou-choisir-sa-ville-e3vg3s6",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132697414/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2Fe10d4cc8-862f-3ca1-8d7b-6934cb716f1b.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Archives publiques : accès libre ou extraction illimitée ?",
+          "published": "2026-12-31",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Archives-publiques--accs-libre-ou-extraction-illimite-e3vdjdj",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132615027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F9ce6bb41-0d5c-2f0c-ed78-32fcc9158fe4.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Robert Morris : Du premier ver Internet à l'empire Y Combinator",
+          "published": "2026-12-31",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Robert-Morris--Du-premier-ver-Internet--lempire-Y-Combinator-e3qcftu",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127335806/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-12%2Fa296bc73-b8ab-bf37-b6e3-11ad5c0c9d2e.mp3",
+          "duration": 13
+        },
         {
           "title": "SK hynix : 10 Md$ en Bourse sans sortir du même cycle ?",
           "published": "2026-12-30",
@@ -3151,48 +3189,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AWSBlackstone--le-vrai-prix-des-4-3-Md-de-cash-e3vd60g",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132601296/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F02bb0479-8df0-57a8-2f0f-631dc2ccc044.mp3",
           "duration": 8
-        },
-        {
-          "title": "Management par IA : qui paie les demandes gratuites ?",
-          "published": "2026-12-30",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Management-par-IA--qui-paie-les-demandes-gratuites-e3vd5ol",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132601045/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fbc044ee6-fdcc-08e6-df4b-0012049ffe25.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Axon : le rabais justifie-t-il 10 ans d’achat groupé ?",
-          "published": "2026-12-30",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Axon--le-rabais-justifie-t-il-10-ans-dachat-group-e3vd5mk",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132600980/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F3b805481-6fd5-f8b4-9204-78e338635459.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Justice en Californie : certifier l'outil ou le mémoire ?",
-          "published": "2026-12-30",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Justice-en-Californie--certifier-loutil-ou-le-mmoire-e3vd5kl",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132600917/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F9a587f74-99c9-43cd-6950-83ab655a5129.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Ansible Galaxy hors ligne : quel seuil pour rouvrir ?",
-          "published": "2026-12-30",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Ansible-Galaxy-hors-ligne--quel-seuil-pour-rouvrir-e3vd5ih",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132600849/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F8e89baad-ff2c-63a3-8946-da7787dc4944.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Kevin Mitnick : le pirate qui parlait aux gens",
-          "published": "2026-12-30",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Kevin-Mitnick--le-pirate-qui-parlait-aux-gens-e3qcct2",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127332706/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-12%2F961610e2-0930-eb7f-5d55-7f89ca54c3ea.mp3",
-          "duration": 16
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2026-12-31",
-      "episode_count": 1625,
+      "episode_count": 1630,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,
@@ -3850,7 +3853,7 @@
         "L'Ours"
       ],
       "website": "https://dialogues-imaginaires.net/",
-      "rss": "https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5",
+      "rss": "https://dialogues-imaginaires.net/feed/",
       "youtube": null,
       "spotify": "https://open.spotify.com/show/0GsWrnmK4JalGP2TCcyy9Q",
       "apple_podcast": "https://podcasts.apple.com/fr/podcast/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/id1797567024?uo=4",
@@ -3860,49 +3863,49 @@
       "podcast_addict": "https://podcastaddict.com/podcast/dialogues-imaginaires-du-monde-merveilleux-de-la-cyber/5932799",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg",
       "author": "Patron De La Taverne",
-      "description": "Nous sommes ravis de pouvoir vous recevoir dans notre petit nid douillet, plein de plumes, de papillons, de miel et d’abeilles. Cet endroit préservé, cet Eden, ce havre de paix chatoyant et…",
-      "last_episode": "2026-06-26",
-      "last_episode_title": "DORAX",
-      "last_episode_url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax",
-      "last_episode_audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3",
-      "last_episode_duration": 31,
+      "description": "M'en fous !",
+      "last_episode": "2026-06-23",
+      "last_episode_title": "Épisode #5 – DORAX",
+      "last_episode_url": "https://dialogues-imaginaires.net/episode-5-dorax/",
+      "last_episode_audio": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3",
+      "last_episode_duration": 47,
       "episodes": [
         {
-          "title": "DORAX",
-          "published": "2026-06-26",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/dorax",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3",
-          "duration": 31
+          "title": "Épisode #5 – DORAX",
+          "published": "2026-06-23",
+          "url": "https://dialogues-imaginaires.net/episode-5-dorax/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3",
+          "duration": 47
         },
         {
-          "title": "La directrice NIVE 2",
-          "published": "2025-05-14",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/la-directrice-nive-2",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/68220139ca72734652210df6/media.mp3",
-          "duration": 22
+          "title": "Épisode #4 – La directrice NIV 2",
+          "published": "2025-05-12",
+          "url": "https://dialogues-imaginaires.net/episode-4-la-directrice-niv-2/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2025/05/EP04-final.mp3",
+          "duration": 33
         },
         {
-          "title": "Pentest (pas le truc porno, l’autre…)",
+          "title": "Épisode #03 – pentest (pas le truc porno, l’autre…)",
           "published": "2024-12-06",
           "url": "https://dialogues-imaginaires.net/episode-03-pentest-pas-le-truc-porno-lautre/",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/675317bac640aa434ca6495b/media.mp3",
-          "duration": 15
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2024/12/EP03-final.mp3",
+          "duration": 23
         },
         {
-          "title": "Le scan de porc et la notation cyber",
-          "published": "2024-02-24",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/episode-02-le-scan-de-porc-et-la-notation-cyber",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65cce4b749352e0016a3e318/media.mp3",
-          "duration": 11
+          "title": "Épisode #02 – le scan de porc et la notassion cyber",
+          "published": "2024-02-23",
+          "url": "https://dialogues-imaginaires.net/episode-02-le-scan-de-porc-et-la-notassion-cyber/",
+          "audio": "https://dialogues-imaginaires.net/wp-content/uploads/2024/02/S01E02-Scan-de-porc.mp3",
+          "duration": 14
         },
         {
-          "title": "Le Nhacker z’éthique",
-          "published": "2024-01-25",
-          "url": "https://shows.acast.com/le-monde-merveilleux-des-dialogues-imaginaires-de-la-cyber/episodes/le-nhacker-zethique",
-          "audio": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/65b25e50c7999a001606c2a2/media.mp3",
-          "duration": 7
+          "title": "Épisode #01 – Le n’hacker z’éthique",
+          "published": "2024-01-24",
+          "url": "https://dialogues-imaginaires.net/episode-1-le-nhacker-zethique/",
+          "audio": "http://dialogues-imaginaires.net/wp-content/uploads/2024/01/nhacker-zhetique.mp3",
+          "duration": null
         }
       ],
       "frequency": "irregular",
@@ -3910,7 +3913,7 @@
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-31",
       "episode_count": 5,
-      "average_duration": 15,
+      "average_duration": 28,
       "status": "slow",
       "community_rating": null,
       "community_rating_count": null,
@@ -3920,21 +3923,10 @@
         "Spotify"
       ],
       "topics": [
-        "Cybersécurité",
-        "Histoire"
+        "Cybersécurité"
       ],
       "tags": [
-        "rpg",
-        "cyber",
-        "sécurité",
-        "parodie",
-        "histoire mp3",
-        "fantasy",
-        "Comedy",
-        "Comedy Interviews",
-        "Technology",
-        "Fiction",
-        "Comedy Fiction"
+        "Cybersécurité"
       ]
     },
     {
@@ -5583,7 +5575,7 @@
         "NoLimitSecu"
       ],
       "website": "https://www.nolimitsecu.fr/",
-      "rss": "https://www.nolimitsecu.fr/feed/podcast/",
+      "rss": "https://www.nolimitsecu.fr/feed/podcast/index.html",
       "youtube": null,
       "spotify": null,
       "apple_podcast": "https://podcasts.apple.com/fr/podcast/nolimitsecu/id1108965516?uo=4",
@@ -6958,7 +6950,7 @@
       "podcast_addict": "https://podcastaddict.com/podcast/les-chiens-de-garde/3588010",
       "amazon_music": null,
       "castbox": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg",
+      "image": "https://crypto.quebec/podcastgen/images/itunes_image.jpg",
       "author": "Crypto.Québec",
       "description": "Cedant Arma Tagae",
       "last_episode": "2025-07-15",
@@ -7044,7 +7036,7 @@
       "updated_at": "2026-12-31",
       "episode_count": 60,
       "average_duration": 35,
-      "status": "archived",
+      "status": "slow",
       "community_rating": 4.8,
       "community_rating_count": 5,
       "platform": "autre",
@@ -7058,7 +7050,7 @@
         "Cybersécurité"
       ],
       "tags": [
-        "Cybersécurité"
+        "Arts"
       ]
     },
     {
@@ -8341,12 +8333,19 @@
       "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png",
       "author": "Software Engineering Daily",
       "description": "Technical interviews about software topics.",
-      "last_episode": "2026-12-29",
-      "last_episode_title": "Perplexity’s AI Agent Infrastructure",
-      "last_episode_url": "https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/",
-      "last_episode_audio": "https://media.transistor.fm/f9adb0b1/7d6520fd.mp3",
-      "last_episode_duration": 28,
+      "last_episode": "2026-12-31",
+      "last_episode_title": "Engineering a Payments Platform at Capital One",
+      "last_episode_url": "https://softwareengineeringdaily.com/podcasts/engineering-a-payments-platform-at-capital-one/",
+      "last_episode_audio": "https://media.transistor.fm/04b47c50/f2d0cbd0.mp3",
+      "last_episode_duration": 40,
       "episodes": [
+        {
+          "title": "Engineering a Payments Platform at Capital One",
+          "published": "2026-12-31",
+          "url": "https://softwareengineeringdaily.com/podcasts/engineering-a-payments-platform-at-capital-one/",
+          "audio": "https://media.transistor.fm/04b47c50/f2d0cbd0.mp3",
+          "duration": 40
+        },
         {
           "title": "Perplexity’s AI Agent Infrastructure",
           "published": "2026-12-29",
@@ -8409,17 +8408,10 @@
           "url": "https://softwareengineeringdaily.com/podcasts/ubers-approach-to-running-a-software-factory/",
           "audio": "https://media.transistor.fm/43f6c305/4a0bf228.mp3",
           "duration": 74
-        },
-        {
-          "title": "Temporal and Durable Execution for AI Agents",
-          "published": "2026-11-26",
-          "url": "https://softwareengineeringdaily.com/podcasts/temporal-and-durable-execution-for-ai-agents/",
-          "audio": "https://media.transistor.fm/9d768b37/782f9b88.mp3",
-          "duration": 47
         }
       ],
-      "frequency": "weekly",
-      "frequency_days": 5,
+      "frequency": "daily",
+      "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2026-12-31",
       "episode_count": 104,
@@ -9229,14 +9221,13 @@
       "hosts": [
         "Mat Ryer",
         "Johnny Boursiquot",
-        "Jon Calhoun",
-        "Go Time Indiegogo Podcast"
+        "Jon Calhoun"
       ],
       "website": "https://changelog.com/gotime",
       "rss": "https://changelog.com/gotime/feed",
       "youtube": "https://www.youtube.com/playlist?list=PLCzseuA9sYrc2AB-eYXMBLVD8l9AM1ov0",
       "spotify": null,
-      "apple_podcast": "https://podcasts.apple.com/us/podcast/go-time/id1032830083?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/us/podcast/the-go-time-podcast/id1557969596?uo=4",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": null,
@@ -9330,8 +9321,8 @@
       "episode_count": 347,
       "average_duration": 66,
       "status": "archived",
-      "community_rating": 4.9,
-      "community_rating_count": 34,
+      "community_rating": 4.8,
+      "community_rating_count": 20,
       "platform": "autre",
       "hosting_platform": "Libsyn",
       "listening_platforms": [
@@ -10114,7 +10105,6 @@
         "YouTube"
       ],
       "topics": [
-        "IA",
         "LLM"
       ],
       "tags": [

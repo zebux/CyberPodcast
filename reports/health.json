@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T04:23:13.326127+00:00",
+  "generated_at": "2026-12-31T12:38:05.273452+00:00",
   "mode": "network",
-  "duration_seconds": 26.01,
+  "duration_seconds": 25.37,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -164,7 +164,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://static.libsyn.com/p/assets/a/3/a/a/a3aa4f08236059f5e55e3c100dce7605/NewKPodRoboWhite-20240924-1zwoxpn1sl.png"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/78/42/36/784236c0-b441-3db2-ae4e-57dcc734b308/mza_2882128528000141409.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -348,7 +348,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://static.libsyn.com/p/assets/3/c/3/b/3c3b13ac1fc67854e5bbc093207a2619/logo_large.png"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/8f/d5/43/8fd54373-cb93-adf3-841a-6923eefe0376/mza_18393106223822762955.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132605391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fd635d948-446a-f9ed-5c8b-ba793212f5c4.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132697595/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F23660e9e-95e9-63cf-c473-eaa442bfb35c.mp3"
         }
       }
     },
@@ -712,15 +712,15 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://feeds.acast.com/public/shows/65b25dedbcacc2001611ecc5"
+          "url": "https://dialogues-imaginaires.net/feed/"
         },
         "image": {
           "status": "unchecked",
-          "url": "https://assets.pippa.io/shows/cover/1706188023761-14e9d88e4eda79026424a6b4408605f1.jpeg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/5b/55/c95b5597-50c9-0782-1e3e-cdf045e61b58/mza_18086194992061792353.jpeg/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://sphinx.acast.com/p/open/s/65b25dedbcacc2001611ecc5/e/6a3bc6675bb8a79968b80ef7/media.mp3"
+          "url": "https://dialogues-imaginaires.net/wp-content/uploads/2026/06/EP05final.mp3"
         }
       }
     },
@@ -1034,7 +1034,7 @@
         },
         "rss": {
           "status": "unchecked",
-          "url": "https://www.nolimitsecu.fr/feed/podcast/"
+          "url": "https://www.nolimitsecu.fr/feed/podcast/index.html"
         },
         "image": {
           "status": "unchecked",
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
+          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
         },
         "audio": {
           "status": "unchecked",
@@ -1548,7 +1548,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://media.transistor.fm/f9adb0b1/7d6520fd.mp3"
+          "url": "https://media.transistor.fm/04b47c50/f2d0cbd0.mp3"
         }
       }
     },

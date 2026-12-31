@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T12:38:05.397040+00:00",
+  "generated_at": "2026-12-31T20:22:42.931834+00:00",
   "total": 86,
-  "total_episodes": 26512,
+  "total_episodes": 26516,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
@@ -9,8 +9,8 @@
   "average_rating": 4.71,
   "by_status": {
     "slow": 17,
-    "archived": 15,
-    "active": 54
+    "archived": 16,
+    "active": 53
   },
   "by_language": {
     "fr": 43,
@@ -48,7 +48,7 @@
     "Deezer": 5
   },
   "by_taxonomy": {
-    "Cloud": 21,
+    "Cloud": 22,
     "Kubernetes": 6,
     "DevOps": 12,
     "Azure": 6,
@@ -104,7 +104,7 @@
     "DevSecOps": 1
   },
   "by_topic": {
-    "Cloud": 21,
+    "Cloud": 22,
     "Kubernetes": 6,
     "DevOps": 12,
     "Azure": 6,

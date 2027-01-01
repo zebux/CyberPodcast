@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T17:02:03.222807+00:00",
+  "generated_at": "2027-01-01T22:39:01.528924+00:00",
   "mode": "network",
-  "duration_seconds": 7.57,
+  "duration_seconds": 6.99,
   "summary": {
     "total": 86,
     "ok": 86,
@@ -582,7 +582,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132761716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fc9a872f6-cdc0-bc9f-0863-291cb0e82ae3.mp3"
+          "url": "https://anchor.fm/s/11065f6ec/podcast/play/132773655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F4313cf8d-2785-1623-f5d8-ba93c2f3416c.mp3"
         }
       }
     },
@@ -1134,7 +1134,7 @@
         },
         "audio": {
           "status": "unchecked",
-          "url": "https://track.podcastics.com/7830/447673.mp3"
+          "url": "https://track.podcastics.com/7830/447845.mp3"
         }
       }
     },
@@ -1291,7 +1291,7 @@
         },
         "image": {
           "status": "unchecked",
-          "url": "https://crypto.quebec/podcastgen/images/itunes_image.jpg"
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg"
         },
         "audio": {
           "status": "unchecked",

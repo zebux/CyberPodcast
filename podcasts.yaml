@@ -1694,13 +1694,9 @@ podcasts:
   - Pocket Casts
   topics:
   - Cloud
-  - AWS
-  - Azure
-  - DevOps
-  - Réseau
   tags:
-  - Azure
-  - AWS
+  - Cloud
+  - Infrastructure
 - id: heavy-strategies
   name: Heavy Strategy
   category:
@@ -2453,11 +2449,26 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2027-01-01'
-  last_episode_title: 'PaperCut : migrer sans filet ou couper l''accès web ?'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PaperCut--migrer-sans-filet-ou-couper-laccs-web-e3vi2lk
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132761716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fc9a872f6-cdc0-bc9f-0863-291cb0e82ae3.mp3
+  last_episode_title: 'AfriCC : 254 langues sur le papier, combien utilisables ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AfriCC--254-langues-sur-le-papier--combien-utilisables-e3viean
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132773655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F4313cf8d-2785-1623-f5d8-ba93c2f3416c.mp3
   last_episode_duration: 7
   episodes:
+  - title: 'AfriCC : 254 langues sur le papier, combien utilisables ?'
+    published: '2027-01-01'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AfriCC--254-langues-sur-le-papier--combien-utilisables-e3viean
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132773655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F4313cf8d-2785-1623-f5d8-ba93c2f3416c.mp3
+    duration: 7
+  - title: 'Fine-tuning : 90 % par brique, mais la règle s''effondre'
+    published: '2027-01-01'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Fine-tuning--90--par-brique--mais-la-rgle-seffondre-e3vie9b
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132773611/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F1bff0df2-7e36-18df-3324-114d224aa6e7.mp3
+    duration: 7
+  - title: 'RAISE Act à New York : alerter sans prouver sous 500 M$ ?'
+    published: '2027-01-01'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/RAISE-Act--New-York--alerter-sans-prouver-sous-500-M-e3vi2np
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132761785/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F982c6665-be50-93b6-d37d-ace25b58602b.mp3
+    duration: 7
   - title: 'PaperCut : migrer sans filet ou couper l''accès web ?'
     published: '2027-01-01'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PaperCut--migrer-sans-filet-ou-couper-laccs-web-e3vi2lk
@@ -2493,26 +2504,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PDP-1--figer-le-code-historique-ou-le-faire-rejouer-e3vi29j
     audio: https://anchor.fm/s/11065f6ec/podcast/play/132761331/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fd93f8892-71f1-4f20-1804-546a2dd84955.mp3
     duration: 8
-  - title: 'George Sand : le prix de la liberté'
-    published: '2027-01-01'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/George-Sand--le-prix-de-la-libert-e3tvvbi
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/131119922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F18eae7d5-3962-d596-253b-7bc32640de13.mp3
-    duration: 15
-  - title: 'Mémoire des agents : purger ou garder un épisode suspect ?'
-    published: '2026-12-31'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mmoire-des-agents--purger-ou-garder-un-pisode-suspect-e3vg7td
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132701549/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F0c1bc414-4b95-85ed-9c27-3955918adc08.mp3
-    duration: 7
-  - title: 'Banques vs agents IA : qui paie quand l''accès dérape ?'
-    published: '2026-12-31'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Banques-vs-agents-IA--qui-paie-quand-laccs-drape-e3vg7qc
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132701452/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F9877d5f1-ebeb-8f4a-beb1-e6237bfdac7d.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2027-01-01'
-  episode_count: 1640
+  episode_count: 1643
   average_duration: 7
   status: active
   community_rating: null
@@ -4806,12 +4802,17 @@ podcasts:
   image: https://www.radiocsirt.org/wp-content/uploads/2024/11/cover-1-1024x1024.png
   author: Marc Frédéric GOMEZ
   description: Podcast consacré aux CSIRT, à la réponse à incident et à la cybersécurité opérationnelle.
-  last_episode: '2026-12-30'
-  last_episode_title: Ep.833 - Citrix Endpoint Management, Dataiku Cloud - Flash info du mercredi 30 décembre 2026
-  last_episode_url: https://www.radiocsirt.org/podcast/ep-833-citrix-endpoint-management-dataiku-cloud-flash-info-du-mercredi-30-decembre-2026/
-  last_episode_audio: https://track.podcastics.com/7830/447673.mp3
-  last_episode_duration: 15
+  last_episode: '2027-01-01'
+  last_episode_title: Ep.834 - HaloPSA, iOS d0wnp0ur - Flash info du vendredi 1er janvier 2027
+  last_episode_url: https://www.radiocsirt.org/podcast/ep-834-halopsa-ios-d0wnp0ur-flash-info-du-vendredi-1er-janvier-2027/
+  last_episode_audio: https://track.podcastics.com/7830/447845.mp3
+  last_episode_duration: 23
   episodes:
+  - title: Ep.834 - HaloPSA, iOS d0wnp0ur - Flash info du vendredi 1er janvier 2027
+    published: '2027-01-01'
+    url: https://www.radiocsirt.org/podcast/ep-834-halopsa-ios-d0wnp0ur-flash-info-du-vendredi-1er-janvier-2027/
+    audio: https://track.podcastics.com/7830/447845.mp3
+    duration: 23
   - title: Ep.833 - Citrix Endpoint Management, Dataiku Cloud - Flash info du mercredi 30 décembre 2026
     published: '2026-12-30'
     url: https://www.radiocsirt.org/podcast/ep-833-citrix-endpoint-management-dataiku-cloud-flash-info-du-mercredi-30-decembre-2026/
@@ -4857,16 +4858,11 @@ podcasts:
     url: https://www.radiocsirt.org/podcast/ep-825-samba-ubuntu-flash-info-du-mardi-22-decembre-2026/
     audio: https://track.podcastics.com/7830/446818.mp3
     duration: 18
-  - title: Ep.824 - Mitel MiCollab, Acronis Backup - Flash info du lundi 21 décembre 2026
-    published: '2026-12-21'
-    url: https://www.radiocsirt.org/podcast/ep-824-mitel-micollab-acronis-backup-flash-info-du-lundi-21-decembre-2026/
-    audio: https://track.podcastics.com/7830/446688.mp3
-    duration: 20
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-09'
   updated_at: '2027-01-01'
-  episode_count: 839
+  episode_count: 840
   average_duration: 14
   status: active
   community_rating: 4.9
@@ -5465,7 +5461,7 @@ podcasts:
   podcast_addict: https://podcastaddict.com/podcast/les-chiens-de-garde/3588010
   amazon_music: null
   castbox: null
-  image: https://crypto.quebec/podcastgen/images/itunes_image.jpg
+  image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/1c/d3/f1/1cd3f1db-8aa0-392e-7117-ab744103931e/mza_122012763422904351.png/600x600bb.jpg
   author: Crypto.Québec
   description: Cedant Arma Tagae
   last_episode: '2025-07-15'
@@ -5530,7 +5526,7 @@ podcasts:
   updated_at: '2027-01-01'
   episode_count: 60
   average_duration: 35
-  status: slow
+  status: archived
   community_rating: 4.8
   community_rating_count: 5
   platform: autre
@@ -5542,7 +5538,7 @@ podcasts:
   topics:
   - Cybersécurité
   tags:
-  - Arts
+  - Cybersécurité
 - id: les-minutes-cyber
   name: Les Minutes Cyber
   category:

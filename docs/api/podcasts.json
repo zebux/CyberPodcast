@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:49:22.203689+00:00",
+  "generated_at": "2027-01-01T17:02:03.315689+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -2724,12 +2724,19 @@
       "image": "http://latenightlinux.com/wp-content/uploads/latenightlinux.jpg",
       "author": "Late Night Linux",
       "description": "Podcast britannique d'actualité Linux, open source et administration système.",
-      "last_episode": "2026-12-31",
-      "last_episode_title": "2.5 Admins 332: Misanthropic",
-      "last_episode_url": "https://latenightlinux.com/2-5-admins-332/",
+      "last_episode": "2027-01-01",
+      "last_episode_title": "Linux After Dark – Episode 138",
+      "last_episode_url": "https://latenightlinux.com/linux-after-dark-episode-138/",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "Linux After Dark – Episode 138",
+          "published": "2027-01-01",
+          "url": "https://latenightlinux.com/linux-after-dark-episode-138/",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "2.5 Admins 332: Misanthropic",
           "published": "2026-12-31",
@@ -2792,20 +2799,13 @@
           "url": "https://latenightlinux.com/late-night-linux-episode-416/",
           "audio": null,
           "duration": null
-        },
-        {
-          "title": "Linux Dev Time – Episode 165",
-          "published": "2026-12-13",
-          "url": "https://latenightlinux.com/linux-dev-time-episode-165/",
-          "audio": null,
-          "duration": null
         }
       ],
       "frequency": "daily",
       "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2027-01-01",
-      "episode_count": 1082,
+      "episode_count": 1083,
       "average_duration": null,
       "status": "active",
       "community_rating": 4.6,
@@ -3116,11 +3116,46 @@
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
       "last_episode": "2027-01-01",
-      "last_episode_title": "GPU publics : faut-il reprendre le calcul sous 20 % ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPU-publics--faut-il-reprendre-le-calcul-sous-20-e3vi2b1",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761377/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F1d752d0a-fb54-e917-f2ac-82684da57feb.mp3",
+      "last_episode_title": "PaperCut : migrer sans filet ou couper l'accès web ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PaperCut--migrer-sans-filet-ou-couper-laccs-web-e3vi2lk",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fc9a872f6-cdc0-bc9f-0863-291cb0e82ae3.mp3",
       "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "PaperCut : migrer sans filet ou couper l'accès web ?",
+          "published": "2027-01-01",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PaperCut--migrer-sans-filet-ou-couper-laccs-web-e3vi2lk",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fc9a872f6-cdc0-bc9f-0863-291cb0e82ae3.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Domaine public 2027 : refaire l'œuvre ou payer le master ?",
+          "published": "2027-01-01",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Domaine-public-2027--refaire-luvre-ou-payer-le-master-e3vi2k4",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761668/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fd13dadba-0151-0126-53e3-b59749366a9e.mp3",
+          "duration": 7
+        },
+        {
+          "title": "CoDiet : quand l'IA causale prend un ratio pour une cause",
+          "published": "2027-01-01",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CoDiet--quand-lIA-causale-prend-un-ratio-pour-une-cause-e3vi2ir",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761627/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fd804aa3f-b943-b0d5-6b62-30ef6e7cf903.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Raisonnement IA : réfléchir plus ou payer pour relire ?",
+          "published": "2027-01-01",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Raisonnement-IA--rflchir-plus-ou-payer-pour-relire-e3vi2ec",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761484/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F27978ef0-406d-d0e9-acbf-eeb5623bf983.mp3",
+          "duration": 8
+        },
+        {
+          "title": "Stellantis vend à Samsung SDI : l'usine EV vire au stockage",
+          "published": "2027-01-01",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Stellantis-vend--Samsung-SDI--lusine-EV-vire-au-stockage-e3vi2cn",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761431/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F6a5068e0-39e1-0621-eb6d-cdf767323c67.mp3",
+          "duration": 7
+        },
         {
           "title": "GPU publics : faut-il reprendre le calcul sous 20 % ?",
           "published": "2027-01-01",
@@ -3155,49 +3190,14 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Banques-vs-agents-IA--qui-paie-quand-laccs-drape-e3vg7qc",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132701452/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F9877d5f1-ebeb-8f4a-beb1-e6237bfdac7d.mp3",
           "duration": 7
-        },
-        {
-          "title": "Hôpital connecté : 14 min gagnées, 179 alertes par lit ?",
-          "published": "2026-12-31",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Hpital-connect--14-min-gagnes--179-alertes-par-lit-e3vg41r",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132697595/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F23660e9e-95e9-63cf-c473-eaa442bfb35c.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Recrutement tech : traces d'agents, preuve ou privilège ?",
-          "published": "2026-12-31",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Recrutement-tech--traces-dagents--preuve-ou-privilge-e3vg3k7",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132697159/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2Fa393d3c1-c84d-2f2d-25d8-8d198f770599.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Google Green Light : fluidifier le trafic ou choisir sa ville ?",
-          "published": "2026-12-31",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Google-Green-Light--fluidifier-le-trafic-ou-choisir-sa-ville-e3vg3s6",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132697414/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2Fe10d4cc8-862f-3ca1-8d7b-6934cb716f1b.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Archives publiques : accès libre ou extraction illimitée ?",
-          "published": "2026-12-31",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Archives-publiques--accs-libre-ou-extraction-illimite-e3vdjdj",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132615027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F9ce6bb41-0d5c-2f0c-ed78-32fcc9158fe4.mp3",
-          "duration": 7
-        },
-        {
-          "title": "Robert Morris : Du premier ver Internet à l'empire Y Combinator",
-          "published": "2026-12-31",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Robert-Morris--Du-premier-ver-Internet--lempire-Y-Combinator-e3qcftu",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127335806/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-12%2Fa296bc73-b8ab-bf37-b6e3-11ad5c0c9d2e.mp3",
-          "duration": 13
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2027-01-01",
-      "episode_count": 1635,
-      "average_duration": 8,
+      "episode_count": 1640,
+      "average_duration": 7,
       "status": "active",
       "community_rating": null,
       "community_rating_count": null,
@@ -3572,9 +3572,7 @@
       "platform": "Spotify for Creators",
       "hosting_platform": "Spotify for Creators",
       "listening_platforms": [
-        "Spotify",
-        "YouTube",
-        "Podcast Addict"
+        "YouTube"
       ],
       "topics": [
         "Cybersécurité"
@@ -6441,12 +6439,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2026-12-31",
-      "last_episode_title": "How Traffic Analysis Can Identify Tor Sessions | Paper Breakdown #27 | CyberPodcast",
-      "last_episode_url": "https://www.youtube.com/watch?v=-pFy1kDs2-c",
+      "last_episode": "2027-01-01",
+      "last_episode_title": "Agentic AI Threats in Cybersecurity | Podcast #19 | OWASP AI Security | CyberPodcast",
+      "last_episode_url": "https://www.youtube.com/watch?v=UbtpcNHbNro",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "Agentic AI Threats in Cybersecurity | Podcast #19 | OWASP AI Security | CyberPodcast",
+          "published": "2027-01-01",
+          "url": "https://www.youtube.com/watch?v=UbtpcNHbNro",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "How Traffic Analysis Can Identify Tor Sessions | Paper Breakdown #27 | CyberPodcast",
           "published": "2026-12-31",
@@ -6507,13 +6512,6 @@
           "title": "Tor: The Second-Generation Onion Router Explained | Paper Breakdown #26 | CyberPodcast",
           "published": "2026-12-24",
           "url": "https://www.youtube.com/watch?v=zVA701FAbqA",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "OWASP Agentic AI Security Framework Breakdown",
-          "published": "2026-12-24",
-          "url": "https://www.youtube.com/shorts/vcgZe0vHI4k",
           "audio": null,
           "duration": null
         }
@@ -7784,7 +7782,7 @@
       ],
       "website": "https://techcafe.fr",
       "rss": "https://feeds.audiomeans.fr/feed/d6ddb849-3100-43b2-91a5-93f54fe4c4b5.xml",
-      "youtube": "https://www.youtube.com/live/3fMksgWgZiA",
+      "youtube": "https://youtu.be/JDfBou9dRPA",
       "spotify": "https://open.spotify.com/show/1MidB71rbYIRDIrcej073j",
       "apple_podcast": "https://podcasts.apple.com/us/podcast/tech-caf%C3%A9-tech-ia/id916491698?uo=4",
       "linkedin": null,
@@ -7796,12 +7794,19 @@
       "image": "https://static.audiomeans.fr/img/podcast/6babef68-0aa0-4a2a-879a-97ff3bd55131.jpg",
       "author": "Guillaume Vendé",
       "description": "Tech Café : votre veille sur les nouvelles technologies chaque semaine",
-      "last_episode": "2026-12-29",
-      "last_episode_title": "Des agents IA partout : et après ? (crossover Niptech x Vulgarisateur Apple et Compagnie)",
-      "last_episode_url": "https://techcafe.fr/2026-2027-apres-les-agents-ia-partout-crossover-niptech-x-vulgarisateur-apple-et-compagnie/",
-      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/b070082f-3641-4897-8efc-9bc034360283.mp3?_=1798476547",
-      "last_episode_duration": 74,
+      "last_episode": "2027-01-01",
+      "last_episode_title": "Wonderhop : daily game créé en 2 semaines avec 250K joueurs par jour",
+      "last_episode_url": "https://techcafe.fr/wonderhop-daily-game-cree-en-2-semaines-avec-250k-joueurs-par-jour/",
+      "last_episode_audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/5ae5ee07-c220-43e7-baf9-68196e8d4e65.mp3?_=1798577103",
+      "last_episode_duration": 34,
       "episodes": [
+        {
+          "title": "Wonderhop : daily game créé en 2 semaines avec 250K joueurs par jour",
+          "published": "2027-01-01",
+          "url": "https://techcafe.fr/wonderhop-daily-game-cree-en-2-semaines-avec-250k-joueurs-par-jour/",
+          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/5ae5ee07-c220-43e7-baf9-68196e8d4e65.mp3?_=1798577103",
+          "duration": 34
+        },
         {
           "title": "Des agents IA partout : et après ? (crossover Niptech x Vulgarisateur Apple et Compagnie)",
           "published": "2026-12-29",
@@ -7864,20 +7869,13 @@
           "url": "https://techcafe.fr/ia-de-la-semaine-retour-des-navettes-et-disparition-des-etoiles/",
           "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/4739f187-7767-40fa-9ff1-f197e7ac3a7e.mp3?_=1795616436",
           "duration": 80
-        },
-        {
-          "title": "Saint Jensen revient",
-          "published": "2026-11-25",
-          "url": "https://techcafe.fr/saint-jensen-revient/",
-          "audio": "https://audio.audiomeans.fr/file/EnfpQtbvlS/675cbe89-6641-4b5f-ae6c-5f491ee65f76.mp3?_=1795563564",
-          "duration": 84
         }
       ],
       "frequency": "weekly",
       "frequency_days": 4,
       "first_seen": "2026-11-09",
       "updated_at": "2027-01-01",
-      "episode_count": 571,
+      "episode_count": 572,
       "average_duration": 86,
       "status": "active",
       "community_rating": 4.6,
@@ -10013,12 +10011,19 @@
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818",
       "author": "Latent.Space",
       "description": "The main Latent Space podcast: AI engineering, Forward Deployed Engineering, AI for science, and ⚡ Lightning episodes. Other feeds: Engineering and FDE: https://podcast.latent.space/eng.xml; Science…",
-      "last_episode": "2026-12-30",
-      "last_episode_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-      "last_episode_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
-      "last_episode_audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c8ba-140d-704f-a67c-a9a497a23fd3/01a2c8ba-15f4-7446-83fb-541ba506353a.mp3",
-      "last_episode_duration": 87,
+      "last_episode": "2026-12-31",
+      "last_episode_title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "last_episode_url": "https://latent.space/p/2026-recap",
+      "last_episode_audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2ce05-ad66-75b9-b1f7-30f7b7935193/01a2ce83-694b-7001-baa9-6ed2652ac275.mp3",
+      "last_episode_duration": 56,
       "episodes": [
+        {
+          "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+          "published": "2026-12-31",
+          "url": "https://latent.space/p/2026-recap",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2ce05-ad66-75b9-b1f7-30f7b7935193/01a2ce83-694b-7001-baa9-6ed2652ac275.mp3",
+          "duration": 56
+        },
         {
           "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
           "published": "2026-12-30",
@@ -10081,21 +10086,14 @@
           "url": "https://latent.space/p/harbor",
           "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3",
           "duration": 57
-        },
-        {
-          "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
-          "published": "2026-12-13",
-          "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
-          "audio": "https://podcast.latent.space/audio/c6005rsvdAg.m4a",
-          "duration": 33
         }
       ],
       "frequency": "daily",
       "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2027-01-01",
-      "episode_count": 323,
-      "average_duration": 78,
+      "episode_count": 324,
+      "average_duration": 76,
       "status": "active",
       "community_rating": 4.5,
       "community_rating_count": 110,
@@ -10107,6 +10105,7 @@
         "YouTube"
       ],
       "topics": [
+        "IA",
         "LLM"
       ],
       "tags": [

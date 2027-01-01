@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T08:49:22.203689+00:00",
+  "generated_at": "2027-01-01T17:02:03.315689+00:00",
   "total": 86,
-  "total_episodes": 26521,
+  "total_episodes": 26529,
   "with_rss": 86,
   "with_image": 86,
   "with_audio": 84,
@@ -39,12 +39,12 @@
   },
   "by_listening_platform": {
     "Apple Podcasts": 51,
-    "Spotify": 57,
+    "Spotify": 56,
     "YouTube": 53,
     "Amazon Music": 20,
     "Pocket Casts": 26,
     "Castbox": 19,
-    "Podcast Addict": 35,
+    "Podcast Addict": 34,
     "Deezer": 5
   },
   "by_taxonomy": {

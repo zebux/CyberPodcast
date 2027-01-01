@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:32:25.422569+00:00",
+  "generated_at": "2027-01-01T08:49:22.203689+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -1148,12 +1148,19 @@
       "image": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/9/9b74150b-3553-49dc-8332-f89bbbba9f92/cover.jpg?v=1",
       "author": "Software Defined Talk LLC",
       "description": "A podcast about Enterprise Software and Cloud Computing that doesn't take itself too seriously.",
-      "last_episode": "2026-12-25",
-      "last_episode_title": "Episode 604: Silly Season",
-      "last_episode_url": "https://www.softwaredefinedtalk.com/604",
-      "last_episode_audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/e516a232-474f-49a0-ad49-8908f747386f.mp3",
-      "last_episode_duration": 66,
+      "last_episode": "2027-01-01",
+      "last_episode_title": "Episode 605: 2026 Year in Review",
+      "last_episode_url": "https://www.softwaredefinedtalk.com/605",
+      "last_episode_audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/f04e837b-341e-4fd1-bd8e-c4b60c0994c2.mp3",
+      "last_episode_duration": 68,
       "episodes": [
+        {
+          "title": "Episode 605: 2026 Year in Review",
+          "published": "2027-01-01",
+          "url": "https://www.softwaredefinedtalk.com/605",
+          "audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/f04e837b-341e-4fd1-bd8e-c4b60c0994c2.mp3",
+          "duration": 68
+        },
         {
           "title": "Episode 604: Silly Season",
           "published": "2026-12-25",
@@ -1216,20 +1223,13 @@
           "url": "https://www.softwaredefinedtalk.com/596",
           "audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/507dca71-275e-44da-9316-33ced4a6c4b1.mp3",
           "duration": 56
-        },
-        {
-          "title": "Episode 595: The Silent Disco",
-          "published": "2026-10-23",
-          "url": "https://www.softwaredefinedtalk.com/595",
-          "audio": "https://aphid.fireside.fm/d/1437767933/9b74150b-3553-49dc-8332-f89bbbba9f92/227d0b46-eba1-4c8a-ac6b-62ce0484fbfa.mp3",
-          "duration": 74
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2027-01-01",
-      "episode_count": 551,
+      "episode_count": 552,
       "average_duration": 61,
       "status": "active",
       "community_rating": 4.7,
@@ -2412,7 +2412,7 @@
       "average_duration": 23,
       "status": "archived",
       "community_rating": 4.6,
-      "community_rating_count": 451,
+      "community_rating_count": 450,
       "platform": "Riverside",
       "hosting_platform": "Riverside",
       "listening_platforms": [
@@ -3115,12 +3115,33 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2026-12-31",
-      "last_episode_title": "Mémoire des agents : purger ou garder un épisode suspect ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mmoire-des-agents--purger-ou-garder-un-pisode-suspect-e3vg7td",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132701549/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F0c1bc414-4b95-85ed-9c27-3955918adc08.mp3",
+      "last_episode": "2027-01-01",
+      "last_episode_title": "GPU publics : faut-il reprendre le calcul sous 20 % ?",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPU-publics--faut-il-reprendre-le-calcul-sous-20-e3vi2b1",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761377/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F1d752d0a-fb54-e917-f2ac-82684da57feb.mp3",
       "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "GPU publics : faut-il reprendre le calcul sous 20 % ?",
+          "published": "2027-01-01",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPU-publics--faut-il-reprendre-le-calcul-sous-20-e3vi2b1",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761377/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F1d752d0a-fb54-e917-f2ac-82684da57feb.mp3",
+          "duration": 7
+        },
+        {
+          "title": "PDP-1 : figer le code historique ou le faire rejouer ?",
+          "published": "2027-01-01",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PDP-1--figer-le-code-historique-ou-le-faire-rejouer-e3vi29j",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761331/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fd93f8892-71f1-4f20-1804-546a2dd84955.mp3",
+          "duration": 8
+        },
+        {
+          "title": "George Sand : le prix de la liberté",
+          "published": "2027-01-01",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/George-Sand--le-prix-de-la-libert-e3tvvbi",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/131119922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F18eae7d5-3962-d596-253b-7bc32640de13.mp3",
+          "duration": 15
+        },
         {
           "title": "Mémoire des agents : purger ou garder un épisode suspect ?",
           "published": "2026-12-31",
@@ -3169,34 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Robert-Morris--Du-premier-ver-Internet--lempire-Y-Combinator-e3qcftu",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127335806/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-12%2Fa296bc73-b8ab-bf37-b6e3-11ad5c0c9d2e.mp3",
           "duration": 13
-        },
-        {
-          "title": "SK hynix : 10 Md$ en Bourse sans sortir du même cycle ?",
-          "published": "2026-12-30",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/SK-hynix--10-Md-en-Bourse-sans-sortir-du-mme-cycle-e3vda0f",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132605391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fd635d948-446a-f9ed-5c8b-ba793212f5c4.mp3",
-          "duration": 8
-        },
-        {
-          "title": "K-agent : standard ouvert ou péage d'accès aux paiements ?",
-          "published": "2026-12-30",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/K-agent--standard-ouvert-ou-page-daccs-aux-paiements-e3vd9uc",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132605324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F632c1924-8fe6-bea5-9e5a-a56572bfc825.mp3",
-          "duration": 8
-        },
-        {
-          "title": "Colorado et IA : diligence globale ou devoirs ciblés ?",
-          "published": "2026-12-30",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Colorado-et-IA--diligence-globale-ou-devoirs-cibls-e3vd6ul",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132602261/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F42ecc72a-054f-285d-fede-91e241c8c924.mp3",
-          "duration": 7
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2027-01-01",
-      "episode_count": 1632,
+      "episode_count": 1635,
       "average_duration": 8,
       "status": "active",
       "community_rating": null,
@@ -3352,12 +3352,19 @@
       "image": "https://image.ausha.co/hNH1ZYD9kDdqrWgFHAufGnZUjq7wpZN8gNVJdajQ_1400x1400.jpeg?t=1795087059",
       "author": "Fabrice De Paepe",
       "description": "🔐 Normes. Risques. Gouvernance. Sans prise de tête. Bienvenue dans Compliance Without Coma®, le podcast qui parle de sécurité de l’information, de conformité, de risques et de normes… sans jargon et…",
-      "last_episode": "2026-12-25",
-      "last_episode_title": "Fraude bancaire : en une nuit, ses comptes se vident | Murphy Stepniak EP92",
-      "last_episode_url": "https://podcast.ausha.co/compliance-without-coma/fraude-bancaire-en-une-nuit-ses-comptes-se-vident-murphy-stepniak-ep92",
-      "last_episode_audio": "https://audio.ausha.co/A8wxYFM434kE.mp3?t=1797870934",
-      "last_episode_duration": 31,
+      "last_episode": "2027-01-01",
+      "last_episode_title": "votre message d’absence facilite-t-il la fraude au président ? | EP93",
+      "last_episode_url": "https://podcast.ausha.co/compliance-without-coma/votre-message-d-absence-facilite-t-il-la-fraude-au-president-ep93",
+      "last_episode_audio": "https://audio.ausha.co/nZlKjiLOOPKD.mp3?t=1798643878",
+      "last_episode_duration": 15,
       "episodes": [
+        {
+          "title": "votre message d’absence facilite-t-il la fraude au président ? | EP93",
+          "published": "2027-01-01",
+          "url": "https://podcast.ausha.co/compliance-without-coma/votre-message-d-absence-facilite-t-il-la-fraude-au-president-ep93",
+          "audio": "https://audio.ausha.co/nZlKjiLOOPKD.mp3?t=1798643878",
+          "duration": 15
+        },
         {
           "title": "Fraude bancaire : en une nuit, ses comptes se vident | Murphy Stepniak EP92",
           "published": "2026-12-25",
@@ -3420,20 +3427,13 @@
           "url": "https://podcast.ausha.co/compliance-without-coma/votre-ciso-a-t-il-le-pouvoir-d-influencer-les-decisions-strategiques-ep84",
           "audio": "https://audio.ausha.co/5Aw9nImZlMN8.mp3?t=1793290206",
           "duration": 28
-        },
-        {
-          "title": "Analyse de risques : tu utilises peut-être le mauvais mot | EP83",
-          "published": "2026-10-23",
-          "url": "https://podcast.ausha.co/compliance-without-coma/analyse-de-risques-tu-utilises-peut-etre-le-mauvais-mot-ep83",
-          "audio": "https://audio.ausha.co/Oqg9RizzGE0Q.mp3?t=1792666819",
-          "duration": 19
         }
       ],
       "frequency": "weekly",
       "frequency_days": 7,
       "first_seen": "2026-11-09",
       "updated_at": "2027-01-01",
-      "episode_count": 93,
+      "episode_count": 94,
       "average_duration": 11,
       "status": "active",
       "community_rating": null,

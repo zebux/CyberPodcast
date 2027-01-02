@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:01:27.483672+00:00",
+  "generated_at": "2027-01-02T10:01:30.051170+00:00",
   "site": "https://cyberpodcast.fr/",
   "count": 86,
   "podcasts": [
@@ -3115,12 +3115,26 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45600851/45600851-1782690960738-15065aee3b296.jpg",
       "author": "Franck Dubray - Dragonfly",
       "description": "Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.",
-      "last_episode": "2027-01-01",
-      "last_episode_title": "AfriCC : 254 langues sur le papier, combien utilisables ?",
-      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/AfriCC--254-langues-sur-le-papier--combien-utilisables-e3viean",
-      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132773655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F4313cf8d-2785-1623-f5d8-ba93c2f3416c.mp3",
+      "last_episode": "2027-01-02",
+      "last_episode_title": "Agents IA : quand l'horloge commune crée l'embouteillage",
+      "last_episode_url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA--quand-lhorloge-commune-cre-lembouteillage-e3viecj",
+      "last_episode_audio": "https://anchor.fm/s/11065f6ec/podcast/play/132773715/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F6a5d0b12-3183-b29c-2b94-dfcc87128d9b.mp3",
       "last_episode_duration": 7,
       "episodes": [
+        {
+          "title": "Agents IA : quand l'horloge commune crée l'embouteillage",
+          "published": "2027-01-02",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA--quand-lhorloge-commune-cre-lembouteillage-e3viecj",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132773715/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F6a5d0b12-3183-b29c-2b94-dfcc87128d9b.mp3",
+          "duration": 7
+        },
+        {
+          "title": "Mary Anning, la fille qui fouillait la falaise",
+          "published": "2027-01-02",
+          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Mary-Anning--la-fille-qui-fouillait-la-falaise-e3qgd9i",
+          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/127464178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-14%2Fd45d491c-6907-1afc-c8e1-f6dd062dd926.mp3",
+          "duration": 15
+        },
         {
           "title": "AfriCC : 254 langues sur le papier, combien utilisables ?",
           "published": "2027-01-01",
@@ -3176,27 +3190,13 @@
           "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Stellantis-vend--Samsung-SDI--lusine-EV-vire-au-stockage-e3vi2cn",
           "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761431/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F6a5068e0-39e1-0621-eb6d-cdf767323c67.mp3",
           "duration": 7
-        },
-        {
-          "title": "GPU publics : faut-il reprendre le calcul sous 20 % ?",
-          "published": "2027-01-01",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/GPU-publics--faut-il-reprendre-le-calcul-sous-20-e3vi2b1",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761377/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F1d752d0a-fb54-e917-f2ac-82684da57feb.mp3",
-          "duration": 7
-        },
-        {
-          "title": "PDP-1 : figer le code historique ou le faire rejouer ?",
-          "published": "2027-01-01",
-          "url": "https://podcasters.spotify.com/pod/show/franck-dubray/episodes/PDP-1--figer-le-code-historique-ou-le-faire-rejouer-e3vi29j",
-          "audio": "https://anchor.fm/s/11065f6ec/podcast/play/132761331/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fd93f8892-71f1-4f20-1804-546a2dd84955.mp3",
-          "duration": 8
         }
       ],
       "frequency": "daily",
       "frequency_days": 1,
       "first_seen": "2026-11-16",
       "updated_at": "2027-01-02",
-      "episode_count": 1643,
+      "episode_count": 1645,
       "average_duration": 7,
       "status": "active",
       "community_rating": null,
@@ -6439,12 +6439,19 @@
       "image": "https://yt3.googleusercontent.com/mT90k8OvBssPq6NZlakPUIMW9M6QYXsVNITjaUAsKDxurQwRdsl2MkDCqxf8oGsRS9FngBdFmw=s900-c-k-c0x00ffffff-no-rj",
       "author": "CyberPodcast",
       "description": "CyberPodcast is dedicated to vulnerability research, CVE analysis, bug bounty hunting, and offensive security. From real-world case studies to emerging threats, each episode provides a technical yet accessible look into the cybersecurity landscape.",
-      "last_episode": "2027-01-01",
-      "last_episode_title": "Agentic AI Threats in Cybersecurity | Podcast #19 | OWASP AI Security | CyberPodcast",
-      "last_episode_url": "https://www.youtube.com/watch?v=UbtpcNHbNro",
+      "last_episode": "2027-01-02",
+      "last_episode_title": "How an AI Agent Can Be Tricked by a Document",
+      "last_episode_url": "https://www.youtube.com/shorts/99NhnlS77Cs",
       "last_episode_audio": null,
       "last_episode_duration": null,
       "episodes": [
+        {
+          "title": "How an AI Agent Can Be Tricked by a Document",
+          "published": "2027-01-02",
+          "url": "https://www.youtube.com/shorts/99NhnlS77Cs",
+          "audio": null,
+          "duration": null
+        },
         {
           "title": "Agentic AI Threats in Cybersecurity | Podcast #19 | OWASP AI Security | CyberPodcast",
           "published": "2027-01-01",
@@ -6505,13 +6512,6 @@
           "title": "Agentic AI Threats and Mitigations | Podcast #18 | OWASP AI Security | CyberPodcast",
           "published": "2026-12-25",
           "url": "https://www.youtube.com/watch?v=qkSqcsZtgCA",
-          "audio": null,
-          "duration": null
-        },
-        {
-          "title": "Tor: The Second-Generation Onion Router Explained | Paper Breakdown #26 | CyberPodcast",
-          "published": "2026-12-24",
-          "url": "https://www.youtube.com/watch?v=zVA701FAbqA",
           "audio": null,
           "duration": null
         }
@@ -7391,7 +7391,7 @@
       "rss": "https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml",
       "youtube": "https://www.youtube.com/channel/UCsrTQc8637V2oWINnTptb_A",
       "spotify": "https://open.spotify.com/show/7nda7u8PGTU2AfpLZ9ZR9Z",
-      "apple_podcast": "https://podcasts.apple.com/fr/podcast/ifttd-if-this-then-dev/id1471506605?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/fr/podcast/ifttd-if-this-then-dev/id1471506605",
       "linkedin": null,
       "deezer": "https://www.deezer.com/fr/show/396442",
       "pocket_casts": null,
@@ -8322,7 +8322,7 @@
       "rss": "https://softwareengineeringdaily.com/category/podcast/feed",
       "youtube": "https://www.youtube.com/@SoftwareDaily",
       "spotify": "https://open.spotify.com/show/6UCtBYL29hwhw4YbTdX83N",
-      "apple_podcast": "https://podcasts.apple.com/us/podcast/software-engineering-daily/id1019576853?uo=4",
+      "apple_podcast": "https://podcasts.apple.com/us/podcast/software-engineering-daily/id1019576853",
       "linkedin": null,
       "deezer": null,
       "pocket_casts": null,
@@ -8413,7 +8413,7 @@
       "frequency_days": 2,
       "first_seen": "2026-11-09",
       "updated_at": "2027-01-02",
-      "episode_count": 104,
+      "episode_count": 100,
       "average_duration": 53,
       "status": "active",
       "community_rating": 4.4,

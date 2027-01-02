@@ -2453,11 +2453,21 @@ podcasts:
   author: Franck Dubray - Dragonfly
   description: Le podcast qui utilise l'IA comme prisme pour lire le monde et notre histoire.
   last_episode: '2027-01-02'
-  last_episode_title: 'Agents IA : quand l''horloge commune crée l''embouteillage'
-  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA--quand-lhorloge-commune-cre-lembouteillage-e3viecj
-  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132773715/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F6a5d0b12-3183-b29c-2b94-dfcc87128d9b.mp3
-  last_episode_duration: 7
+  last_episode_title: 'National Grid : 15 ans de garanties, bouclier ou filtre ?'
+  last_episode_url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/National-Grid--15-ans-de-garanties--bouclier-ou-filtre-e3vkmhu
+  last_episode_audio: https://anchor.fm/s/11065f6ec/podcast/play/132847614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2Fc26d21b9-b831-d609-7711-45fccd6fd23d.mp3
+  last_episode_duration: 8
   episodes:
+  - title: 'National Grid : 15 ans de garanties, bouclier ou filtre ?'
+    published: '2027-01-02'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/National-Grid--15-ans-de-garanties--bouclier-ou-filtre-e3vkmhu
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132847614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2Fc26d21b9-b831-d609-7711-45fccd6fd23d.mp3
+    duration: 8
+  - title: 'Audit d''agents : volume de fautes ou angles morts ?'
+    published: '2027-01-02'
+    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Audit-dagents--volume-de-fautes-ou-angles-morts-e3vkie2
+    audio: https://anchor.fm/s/11065f6ec/podcast/play/132843394/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2Ffa74aeca-3cd3-f6dd-e349-adaf8bb9ce9f.mp3
+    duration: 8
   - title: 'Agents IA : quand l''horloge commune crée l''embouteillage'
     published: '2027-01-02'
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Agents-IA--quand-lhorloge-commune-cre-lembouteillage-e3viecj
@@ -2498,21 +2508,11 @@ podcasts:
     url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/CoDiet--quand-lIA-causale-prend-un-ratio-pour-une-cause-e3vi2ir
     audio: https://anchor.fm/s/11065f6ec/podcast/play/132761627/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fd804aa3f-b943-b0d5-6b62-30ef6e7cf903.mp3
     duration: 7
-  - title: 'Raisonnement IA : réfléchir plus ou payer pour relire ?'
-    published: '2027-01-01'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Raisonnement-IA--rflchir-plus-ou-payer-pour-relire-e3vi2ec
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132761484/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F27978ef0-406d-d0e9-acbf-eeb5623bf983.mp3
-    duration: 8
-  - title: 'Stellantis vend à Samsung SDI : l''usine EV vire au stockage'
-    published: '2027-01-01'
-    url: https://podcasters.spotify.com/pod/show/franck-dubray/episodes/Stellantis-vend--Samsung-SDI--lusine-EV-vire-au-stockage-e3vi2cn
-    audio: https://anchor.fm/s/11065f6ec/podcast/play/132761431/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F6a5068e0-39e1-0621-eb6d-cdf767323c67.mp3
-    duration: 7
   frequency: daily
   frequency_days: 1
   first_seen: '2026-11-16'
   updated_at: '2027-01-02'
-  episode_count: 1645
+  episode_count: 1647
   average_duration: 7
   status: active
   community_rating: null
@@ -3665,7 +3665,7 @@ podcasts:
   average_duration: 30
   status: active
   community_rating: 4.8
-  community_rating_count: 33
+  community_rating_count: 34
   platform: Ausha
   hosting_platform: Ausha
   listening_platforms:
@@ -3704,12 +3704,17 @@ podcasts:
   image: https://assets.pippa.io/shows/cover/1674833453387-607221ff6e38325df8065612bd1abca8.jpeg
   author: PEC
   description: Les fake news, le cyber harcèlement, les 10% de femmes dans la cyber, des réseaux sociaux rachetés par des milliardaires et tes goûts, mieux connus par Google que ton mec ou ta meuf... Pourquoi ?…
-  last_episode: '2026-10-06'
-  last_episode_title: Entreprendre dans la cyber ! 💼👔
-  last_episode_url: https://shows.acast.com/la-matrice-a-bugge/episodes/entreprendre-dans-la-cyber
-  last_episode_audio: https://sphinx.acast.com/p/open/s/63d3ee76c552d9001143c7c9/e/6ac4b592aef0446505ac7bb3/media.mp3
-  last_episode_duration: 28
+  last_episode: '2027-01-02'
+  last_episode_title: Stéréotypes, rôles modèles et autocensure dans la cybersécurité
+  last_episode_url: https://shows.acast.com/la-matrice-a-bugge/episodes/stereotypes-roles-modeles-et-autocensure-dans-la-cybersecuri
+  last_episode_audio: https://sphinx.acast.com/p/open/s/63d3ee76c552d9001143c7c9/e/6b3667b9d9839decffdec530/media.mp3
+  last_episode_duration: 46
   episodes:
+  - title: Stéréotypes, rôles modèles et autocensure dans la cybersécurité
+    published: '2027-01-02'
+    url: https://shows.acast.com/la-matrice-a-bugge/episodes/stereotypes-roles-modeles-et-autocensure-dans-la-cybersecuri
+    audio: https://sphinx.acast.com/p/open/s/63d3ee76c552d9001143c7c9/e/6b3667b9d9839decffdec530/media.mp3
+    duration: 46
   - title: Entreprendre dans la cyber ! 💼👔
     published: '2026-10-06'
     url: https://shows.acast.com/la-matrice-a-bugge/episodes/entreprendre-dans-la-cyber
@@ -3755,17 +3760,12 @@ podcasts:
     url: https://shows.acast.com/la-matrice-a-bugge/episodes/on-a-interviewe-le-ministre-du-numerique
     audio: https://sphinx.acast.com/p/open/s/63d3ee76c552d9001143c7c9/e/69bfbad31861d127d54a88ae/media.mp3
     duration: 12
-  - title: 'De la Science-Fiction à la Réalité : Démystifier l’IA 🤖🦾'
-    published: '2023-09-29'
-    url: https://shows.acast.com/la-matrice-a-bugge/episodes/de-la-science-fiction-a-la-realite-demystifier-lia
-    audio: https://sphinx.acast.com/p/open/s/63d3ee76c552d9001143c7c9/e/6512f98906d89d001073e513/media.mp3
-    duration: 65
   frequency: irregular
   frequency_days: 124
   first_seen: '2026-11-09'
   updated_at: '2027-01-02'
-  episode_count: 13
-  average_duration: 37
+  episode_count: 14
+  average_duration: 40
   status: active
   community_rating: null
   community_rating_count: null
@@ -5815,7 +5815,7 @@ podcasts:
   rss: https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml
   youtube: https://www.youtube.com/channel/UCsrTQc8637V2oWINnTptb_A
   spotify: https://open.spotify.com/show/7nda7u8PGTU2AfpLZ9ZR9Z
-  apple_podcast: https://podcasts.apple.com/fr/podcast/ifttd-if-this-then-dev/id1471506605
+  apple_podcast: https://podcasts.apple.com/fr/podcast/ifttd-if-this-then-dev/id1471506605?uo=4
   linkedin: null
   deezer: https://www.deezer.com/fr/show/396442
   pocket_casts: null
@@ -6550,7 +6550,7 @@ podcasts:
   rss: https://softwareengineeringdaily.com/category/podcast/feed
   youtube: https://www.youtube.com/@SoftwareDaily
   spotify: https://open.spotify.com/show/6UCtBYL29hwhw4YbTdX83N
-  apple_podcast: https://podcasts.apple.com/us/podcast/software-engineering-daily/id1019576853
+  apple_podcast: https://podcasts.apple.com/us/podcast/software-engineering-daily/id1019576853?uo=4
   linkedin: null
   deezer: null
   pocket_casts: null
@@ -6620,7 +6620,7 @@ podcasts:
   frequency_days: 2
   first_seen: '2026-11-09'
   updated_at: '2027-01-02'
-  episode_count: 100
+  episode_count: 104
   average_duration: 53
   status: active
   community_rating: 4.4
@@ -6934,7 +6934,7 @@ podcasts:
   average_duration: 59
   status: active
   community_rating: 4.6
-  community_rating_count: 246
+  community_rating_count: 247
   platform: Spreaker
   hosting_platform: Spreaker
   listening_platforms:
